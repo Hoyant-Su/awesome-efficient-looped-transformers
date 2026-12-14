@@ -1,0 +1,7204 @@
+[
+  {
+    "id": "2612.17080",
+    "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+    "authors": [
+      "Jiayu Qin",
+      "Shipeng Bai",
+      "You Wu",
+      "Hong Liu",
+      "Xili Wang",
+      "Pingwei Sun",
+      "Jianchao Tan",
+      "Jiacheng Li",
+      "He Zhang",
+      "Yifan Lu",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "date": "2026-12-10",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Early exit",
+      "Retrofit"
+    ],
+    "note": "LoopExit: exits prefill midway and shares midpoint KV, cutting prefill compute and persistent KV nearly in half with no added parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.17080"
+    }
+  },
+  {
+    "id": "2612.15928",
+    "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+    "authors": [
+      "Guanxiong Luo",
+      "Qianjun Zheng",
+      "Tianchi Yu",
+      "Junqing Ma"
+    ],
+    "date": "2026-12-10",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization",
+      "Distillation",
+      "RL post-training"
+    ],
+    "note": "LoopBit: distills a dense checkpoint into a shared ternary core plus per-pass 16-bit low-rank corrections; 1.42 GB, 5.9x smaller than bf16.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.15928"
+    }
+  },
+  {
+    "id": "2612.15467",
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "authors": [
+      "Yongjun He",
+      "Boran Han",
+      "Annan Yu",
+      "Yu Huang",
+      "Xiyuan Zhang",
+      "Bernie Wang",
+      "Shuai Zhang"
+    ],
+    "date": "2026-12-09",
+    "venue": null,
+    "category": "serving",
+    "tags": [
+      "Serving",
+      "Scheduling",
+      "Elastic depth"
+    ],
+    "note": "Per-depth LoRA adapters plus loop-level scheduling serve mixed compute budgets at up to 2.36x throughput.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.15467"
+    }
+  },
+  {
+    "id": "2612.15005",
+    "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+    "authors": [
+      "Zhaoxu Ding",
+      "Yuan Hua",
+      "Zhijie Jian",
+      "Ziyi Cheng",
+      "Jilin Zhang",
+      "Hong Chen"
+    ],
+    "date": "2026-12-09",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Activation sparsity",
+      "Training-free"
+    ],
+    "note": "Training-free activation sparsity that reuses cached inputs across loops; 1.2-1.5x faster decoding on Huginn.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.15005"
+    }
+  },
+  {
+    "id": "2612.14712",
+    "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
+    "authors": [
+      "Ziqi Wei",
+      "Kexin Huang",
+      "Leheng Sheng",
+      "Junkang Wu",
+      "Jiancan Wu",
+      "Xiang Wang"
+    ],
+    "date": "2026-12-09",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Token-level depth",
+      "KV cache"
+    ],
+    "note": "Trains the exit head on the exact mixture likelihood; exits stay faithful under exit-depth KV reuse.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.14712",
+      "github": "https://github.com/weizq7/dmo"
+    }
+  },
+  {
+    "id": "2612.14519",
+    "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+    "authors": [
+      "Farshad Noravesh",
+      "Gholamreza Haffari",
+      "Mohammad Sajjad Ghaemi",
+      "Lay-Ki Soon",
+      "Arghya Pal"
+    ],
+    "date": "2026-12-09",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Early exit",
+      "Science"
+    ],
+    "note": "Looped SMILES generator with a parameter-free early-stop rule; 7.1x fewer parameters, 70% less VRAM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.14519"
+    }
+  },
+  {
+    "id": "2612.13385",
+    "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+    "authors": [
+      "Boyi Zeng",
+      "Jianyu Wei",
+      "Bo Yang",
+      "Zekang Li",
+      "Shijie Cao",
+      "Zhouhan Lin",
+      "Fuli Luo"
+    ],
+    "date": "2026-12-08",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis"
+    ],
+    "note": "Loop vs depth upcycling; looped model uses 11-36% fewer generated tokens per rollout.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.13385"
+    }
+  },
+  {
+    "id": "2612.12434",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "authors": [
+      "Jiahao Zhang",
+      "Shiyu Jiang",
+      "Xinyue Xu",
+      "Jiayuan Ding",
+      "Hao Wang",
+      "Mohsen Guizani",
+      " Fakhreddine",
+      " Karray",
+      "Le Song",
+      "Chenglong Li",
+      "Adrian Weller",
+      "Yanjun Li",
+      "Lijie Hu"
+    ],
+    "date": "2026-12-08",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Science"
+    ],
+    "note": "Looped RNA foundation model that beats a 40B baseline with about 1/260 of the parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.12434",
+      "github": "https://github.com/mbzuai-pai/RiboLoop",
+      "hf": "https://huggingface.co/collections/mbzuai-pai-lab/riboloop-foundation-models",
+      "project": "https://pa-interp.github.io/riboloop/"
+    }
+  },
+  {
+    "id": "2612.12433",
+    "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+    "authors": [
+      "Qizhuo Xie",
+      "Fang Niu",
+      "Jiaxuan He",
+      "Hui Qiu",
+      "Qi Zheng",
+      "Xiangyu Wu",
+      "Bin Chong",
+      "Tieke He"
+    ],
+    "date": "2026-12-08",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Theory"
+    ],
+    "note": "Theory of freezing context KV across loops: later loops become linear in sequence length, at an expressivity cost.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.12433"
+    }
+  },
+  {
+    "id": "2612.12385",
+    "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+    "authors": [
+      "Yucheng Zhang",
+      "Yuhang Zhou",
+      "Bo Peng",
+      "Yifan Wu",
+      "Zhuokai Zhao",
+      "Serena Li",
+      "Bruno Ribeiro",
+      "Lizhu Zhang",
+      "Mingyi Wang"
+    ],
+    "date": "2026-12-08",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Distillation"
+    ],
+    "note": "Student-aware distillation from large teachers into looped LMs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.12385"
+    }
+  },
+  {
+    "id": "2612.12107",
+    "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+    "authors": [
+      "Yuqing Liu",
+      "Huiyuan Chen",
+      "Jingru Cheng",
+      "Geo Zhang",
+      "Philip S. Yu"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Recommendation"
+    ],
+    "note": "Shared blocks plus per-depth low-rank adapters cut recommender encoder parameters by about 58% or more.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.12107",
+      "github": "https://github.com/KevinC2015/RecScale"
+    }
+  },
+  {
+    "id": "2612.11715",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Huachen Gao",
+      "Baorui Ma",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Memory",
+      "Vision"
+    ],
+    "note": "Compact working memory replaces full global attention in looped 3D reconstruction.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.11715",
+      "github": "https://github.com/Inception3D/LoopViM",
+      "project": "https://rover-xingyu.github.io/LoopViM"
+    }
+  },
+  {
+    "id": "2612.11533",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Haiquan Lu",
+      "Zigeng Chen",
+      "Xinchao Wang"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "KV cache"
+    ],
+    "note": "Shallow pass of the target itself drafts token blocks while reading the final-loop KV cache.",
+    "must_read": 4,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.11533",
+      "github": "https://github.com/haiquanlu/LoopMax",
+      "hf": "https://huggingface.co/collections/haiquanlu/loopmax"
+    }
+  },
+  {
+    "id": "2612.10865",
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+    "authors": [
+      "Linfei Pan",
+      "Samuel Rota Bulò",
+      "Nikhil Keetha",
+      "Duncan Zauss",
+      "Yuchen Zhang",
+      "Manuel Lopez-Antequera",
+      "Peter Hedman",
+      "Peter Kontschieder",
+      "Johannes Schönberger"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Retrofit",
+      "Adaptive depth"
+    ],
+    "note": "LoopMap: loops pretrained VGGT at test time, trained at random depths with single-pass memory and input-adaptive iterations.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.10865",
+      "github": "https://github.com/facebookresearch/loopmap",
+      "project": "https://facebookresearch.github.io/loopmap/",
+      "hf": "https://huggingface.co/facebook/loopmap"
+    }
+  },
+  {
+    "id": "2612.10823",
+    "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+    "authors": [
+      "Bochong Zhang",
+      "Peng-Tao Jiang",
+      "Chengcheng Liu",
+      "Bo Li",
+      "Bin Li",
+      "Xuhui Fan",
+      "Chi-Man Pun",
+      "Xiaodong Cun"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Pruning",
+      "Diffusion"
+    ],
+    "note": "Prunes a pretrained DiT and re-executes kept blocks with learned repeat counts.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.10823",
+      "project": "https://tiny-loop.github.io",
+      "github": "https://github.com/GVCLab/TinyLoop"
+    }
+  },
+  {
+    "id": "2612.10513",
+    "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+    "authors": [
+      "Muhan Xiao",
+      "Shijian Li"
+    ],
+    "date": "2026-12-07",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "MoE"
+    ],
+    "note": "Lossless, budget-aware draft-forest verification for looped MoE models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.10513",
+      "github": "https://github.com/Susuguro/LoopSeer"
+    }
+  },
+  {
+    "id": "2612.10105",
+    "title": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+    "authors": [
+      "Guang Yang",
+      "Fengchen Liu"
+    ],
+    "date": "2026-12-06",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization",
+      "MoE"
+    ],
+    "note": "One shared latent base per token plus small FP8 residuals per loop.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.10105"
+    }
+  },
+  {
+    "id": "2612.09152",
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "authors": [
+      "Chao Liu",
+      "Yinhan Zhang",
+      "Yi He",
+      "Yue Ma",
+      "Anyi Rao",
+      "Yeying Jin"
+    ],
+    "date": "2026-12-05",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Diffusion"
+    ],
+    "note": "Detailed image windows get more loops in training-free 2K-4K generation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.09152",
+      "project": "https://loophr.github.io"
+    }
+  },
+  {
+    "id": "2612.09015",
+    "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+    "authors": [
+      "Leo Zhu",
+      "Abhinav Shrivastava",
+      "Anirud Aggarwal"
+    ],
+    "date": "2026-12-05",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Retrofit"
+    ],
+    "note": "JELLO: evolutionary search over which blocks of a pretrained DiT to loop, when and how often, coupled with weight adaptation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.09015",
+      "project": "https://jello-diffusion.github.io/"
+    }
+  },
+  {
+    "id": "2612.08874",
+    "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+    "authors": [
+      "Taehwan Park",
+      "Joonha Park",
+      "Jaeyun Shim",
+      "Seonjin Na",
+      "Taesik Gong"
+    ],
+    "date": "2026-12-05",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Edge",
+      "Speculative decoding"
+    ],
+    "note": "Lossless looped decoding speedup on smartphone NPUs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.08874"
+    }
+  },
+  {
+    "id": "2612.07682",
+    "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+    "authors": [
+      "Jakob Sturm",
+      "Altin Azizi",
+      "Andre Luckow",
+      "Georg Groh"
+    ],
+    "date": "2026-12-04",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Retrieval",
+      "Distillation"
+    ],
+    "note": "Loop2Vec: turns looped LLMs into reasoning retrievers, using the loop instead of generated thinking tokens.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.07682"
+    }
+  },
+  {
+    "id": "2612.07005",
+    "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+    "authors": [
+      "Xinyu Nan",
+      "Zinan Wang",
+      "He Huang",
+      "Zhiyuan Lin",
+      "Zhenzhe Sun",
+      "Peng Geng"
+    ],
+    "date": "2026-12-04",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Depth looping for memory-bound decode in causal encoder-decoders with a reduced KV footprint.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.07005"
+    }
+  },
+  {
+    "id": "2612.06316",
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "authors": [
+      "Haodi Weng",
+      "Bohan Li",
+      "Tong Zhao",
+      "Dongcheng Luo",
+      "Zhenxin Diao",
+      "Xiwu Chen",
+      "Feiyang Tan",
+      "Hangning Zhou",
+      "Hao Zhao"
+    ],
+    "date": "2026-12-03",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Embodied"
+    ],
+    "note": "Selectively looped perception encoder and trajectory decoder for driving.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.06316",
+      "github": "https://github.com/AFARI-Research/LoopDrive",
+      "project": "https://victorvv-1024.github.io/LoopDrive/"
+    }
+  },
+  {
+    "id": "2612.05572",
+    "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+    "authors": [
+      "Zhe Dong",
+      "Guanyu Cai",
+      "Jiliang Wang"
+    ],
+    "date": "2026-12-03",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Edge",
+      "Speculative decoding"
+    ],
+    "note": "Training-free mobile-NPU runtime for self-speculative decoding.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.05572"
+    }
+  },
+  {
+    "id": "2612.04990",
+    "title": "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning",
+    "authors": [
+      "Haowen Chen",
+      "Han Li",
+      "Junyu Zhong",
+      "Guozhang Chen"
+    ],
+    "date": "2026-12-03",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Adaptive depth"
+    ],
+    "note": "Cascade of TRM experts routed by CLS geometry; 55% fewer recurrent steps than a flat 64-step run.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.04990"
+    }
+  },
+  {
+    "id": "2612.04683",
+    "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+    "authors": [
+      "Jonathan Williams",
+      "Wenhao Chai",
+      "Esin Türeci",
+      "Karthik R. Narasimhan"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis",
+      "Parallel loops"
+    ],
+    "note": "Two parallel final-loop branches beat one extra loop at equal training cost, with 14-29% less time per token.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.04683"
+    }
+  },
+  {
+    "id": "2612.03907",
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "authors": [
+      "Wenjun Feng",
+      "Yifei Shen",
+      "Hao Liu",
+      "Jinbo Sun",
+      "Haoxiang Guan",
+      "Guang Liang",
+      "Xiaoqian Cheng",
+      "Zhouchen Lin",
+      "Bin Shao",
+      "Jiyan He"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis"
+    ],
+    "note": "Looped stack with cross-token feedback, measured in FLOP savings.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.03907",
+      "hf": "https://huggingface.co/zgcagi/Recurloop-1.3B",
+      "github": "https://github.com/zgcagi/Recurloop"
+    }
+  },
+  {
+    "id": "2612.03418",
+    "title": "LoopD: Diffusion Drafting for Looped Language Models",
+    "authors": [
+      "Wanqi Yang",
+      "Shiwei Liu"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "LoRA-adapts one shallow loop into a diffusion drafter.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.03418"
+    }
+  },
+  {
+    "id": "2612.03102",
+    "title": "BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision",
+    "authors": [
+      "Zhuoran Zheng"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Param sharing"
+    ],
+    "note": "BiLoopFormer: runs one shared stack forward under a prefix mask and backward under a suffix mask.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.03102"
+    }
+  },
+  {
+    "id": "2612.03067",
+    "title": "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models",
+    "authors": [
+      "Boshi Zhang",
+      "SiYuan Ma",
+      "Yudong Gao",
+      "Yutian Zhang",
+      "Fenghua Zhang",
+      "Xiaojin Huang",
+      "Runhan Huang"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "RL post-training"
+    ],
+    "note": "Reward fine-tune at shallow depth, deploy at full depth.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.03067",
+      "github": "https://github.com/DocZbs/ShallowTraining",
+      "project": "https://doczbs.github.io/ShallowTraining/"
+    }
+  },
+  {
+    "id": "2612.02990",
+    "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+    "authors": [
+      "Zhenhe Wu",
+      "Weihua He",
+      "Xinlai Kang",
+      "Yaping Jin",
+      "Haoyu Wang",
+      "Hanlin Xu",
+      "Weizhe Lin",
+      "Yonghan Dong",
+      "Yihang Lou",
+      "Xianjie Wu",
+      "Yaoyuan Wang",
+      "Jie Hu",
+      "Hanting Chen"
+    ],
+    "date": "2026-12-02",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Cross-loop mean at full width plus low-rank contrast codes per loop.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.02990"
+    }
+  },
+  {
+    "id": "2612.02451",
+    "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+    "authors": [
+      "Shangye Song",
+      "Yun Sing Koh",
+      "Xinyu Zhang"
+    ],
+    "date": "2026-12-01",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Caching",
+      "Diffusion"
+    ],
+    "note": "Training-free cache for looped DiTs; 3.52x on Looped-DiT B/16.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.02451",
+      "project": "https://wrecklong.github.io/LoopCache/"
+    }
+  },
+  {
+    "id": "2612.02014",
+    "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+    "authors": [
+      "BoHao Chen"
+    ],
+    "date": "2026-12-01",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Training cost"
+    ],
+    "note": "Architectural Post-Training: rewires a pretrained model into a looped reasoner by iterating a frozen middle core and training only inserted modules.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.02014"
+    }
+  },
+  {
+    "id": "2612.00989",
+    "title": "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers",
+    "authors": [
+      "Peihao Yang",
+      "Bo Gao",
+      "Teng Ma",
+      "Tinghe Zhu",
+      "Zheng Liu",
+      "Tao Ma"
+    ],
+    "date": "2026-12-01",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Analysis"
+    ],
+    "note": "How draft depth sets the speedup of native self-speculation in vLLM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.00989"
+    }
+  },
+  {
+    "id": "2611.41903",
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "authors": [
+      "Shu Han",
+      "Bohan Li",
+      "Shuaiwei Wang",
+      "Gen Li",
+      "Hangyu Li",
+      "Yu Dong",
+      "Ji Wu",
+      "Hao Zhao",
+      "Xiaopeng Li"
+    ],
+    "date": "2026-11-30",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Embodied",
+      "Diffusion",
+      "Elastic depth"
+    ],
+    "note": "Looped dual-stream DiT world model: 35.7% fewer parameters, and two-loop inference cuts latency 25.7%.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.41903"
+    }
+  },
+  {
+    "id": "2611.41582",
+    "title": "Mixture of Looped Modalities",
+    "authors": [
+      "Pedro M. P. Curvo",
+      "Mohammad Mahdi Derakhshani",
+      "Gertjan J. Burghouts",
+      "Jan-Willem van de Meent",
+      "Cees G. M. Snoek"
+    ],
+    "date": "2026-11-30",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth",
+      "Multimodal"
+    ],
+    "note": "Each modality takes its own number of loops.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.41582"
+    }
+  },
+  {
+    "id": "2611.41178",
+    "title": "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction",
+    "authors": [
+      "Guanfeng Tang",
+      "Renkai Luo",
+      "Cheng Dai",
+      "Siming Li",
+      "Hao Zhao"
+    ],
+    "date": "2026-11-30",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Param sharing"
+    ],
+    "note": "Looped feed-forward 4D driving reconstruction with 6.4% of the baseline parameters and a 3.45x speedup.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.41178",
+      "github": "https://github.com/Crist-123/IGGLoop"
+    }
+  },
+  {
+    "id": "2611.41108",
+    "title": "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop",
+    "authors": [
+      "Yang Chen",
+      "Kaitai Shen",
+      "Xuemei Zhou",
+      "Teng Long",
+      "Vincent Tao Hu"
+    ],
+    "date": "2026-11-30",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Training-free"
+    ],
+    "note": "Evolutionary search over loop programs for frozen models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.41108",
+      "github": "https://github.com/vibe-hust/elp_code",
+      "project": "https://vibe-hust.github.io/elp_page/"
+    }
+  },
+  {
+    "id": "2611.40542",
+    "title": "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video",
+    "authors": [
+      "Joungbin An",
+      "Mi Luo",
+      "Kristen Grauman"
+    ],
+    "date": "2026-11-30",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Multimodal"
+    ],
+    "note": "Loops question tokens over a cached video and learns when to stop.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.40542",
+      "project": "https://vision.cs.utexas.edu/projects/vloop",
+      "github": "https://github.com/jbistanbul/vloop"
+    }
+  },
+  {
+    "id": "2611.40037",
+    "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Ziyang Ma",
+      "Zihong Zhang",
+      "Tinghao Dong",
+      "Zuchao Li",
+      "Lefei Zhang"
+    ],
+    "date": "2026-11-29",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Training-free drafting from early-loop logits and n-gram history.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.40037",
+      "github": "https://github.com/whucs21Mzy/loopahead"
+    }
+  },
+  {
+    "id": "2611.39694",
+    "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+    "authors": [
+      "Dehong Zheng",
+      "Tong Zhu",
+      "Yunkai Chai",
+      "Xiaoyang Chen",
+      "Zefeng He",
+      "Zhe Xu",
+      "Xuyang Hu",
+      "Xinyu Zhang",
+      "Zongliang Wu",
+      "Zhongzhi Zhang",
+      "Yafu Li",
+      "Yu Cheng"
+    ],
+    "date": "2026-11-29",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "TALA: keys and values built from one token latent shared across layers and recursions.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.39694",
+      "github": "https://github.com/ddshif/TALA"
+    }
+  },
+  {
+    "id": "2611.39471",
+    "title": "Intelligence per Iteration: Auditing the Inference Cost of Looped Models on Edge Devices",
+    "authors": [
+      "Steven Kolawole",
+      "Pearse Jim",
+      "Opegbemi M. Busoye",
+      "Virginia Smith"
+    ],
+    "date": "2026-11-29",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Edge",
+      "Analysis"
+    ],
+    "note": "Audits seven looped models on 47 edge devices; per-iteration energy predicts run cost.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.39471",
+      "github": "https://github.com/stevenkolawole/firstlight"
+    }
+  },
+  {
+    "id": "2611.38273",
+    "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+    "authors": [
+      "Jiajun Fan",
+      "Ziwen Wang",
+      "Neil He",
+      "Changyi Yang",
+      "Qinglong Zheng",
+      "Andy Mao",
+      "Xi Zhu",
+      "Zetian Li",
+      "Tong Wei",
+      "Xianrui Zhong",
+      "Xizheng Yu",
+      "Kaiqu Liang",
+      "Ruihan Guo",
+      "Chaoran Cheng",
+      "Yanchuan Tang",
+      "Zhenyu Zhang",
+      "Xu Huang",
+      "Ge Liu"
+    ],
+    "date": "2026-11-27",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Training-free"
+    ],
+    "note": "Builds looped Transformers from pretrained ones by weight rewriting, no training.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.38273"
+    }
+  },
+  {
+    "id": "2611.37142",
+    "title": "Towards One-Loop Inference for Looped Language Models",
+    "authors": [
+      "Yifei Zhao",
+      "Ying Tang"
+    ],
+    "date": "2026-11-27",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "A light predictor maps the first loop's state to the final one.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.37142"
+    }
+  },
+  {
+    "id": "2611.36567",
+    "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+    "authors": [
+      "Yiran Xu",
+      "Yawen Luo",
+      "Hanwen Jiang",
+      "Chongjian Ge",
+      "Zefan Cai"
+    ],
+    "date": "2026-11-26",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis",
+      "Param sharing"
+    ],
+    "note": "Structured-residual pretraining recipe; compute-matched tests show sharing pays more in vision than in language.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.36567"
+    }
+  },
+  {
+    "id": "2611.36219",
+    "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
+    "authors": [
+      "Jingpeng Yang",
+      "Yikun Wang",
+      "Panjun Liu",
+      "Xinyao Zhuang",
+      "Weiye Xu",
+      "Jiajun Deng",
+      "Wengang Zhou",
+      "Houqiang Li"
+    ],
+    "date": "2026-11-26",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Early exit",
+      "Embodied"
+    ],
+    "note": "3B looped world action model with a learned exit gate per denoising step.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.36219",
+      "project": "https://looped-wam.github.io/",
+      "github": "https://github.com/Looped-WAM/Looped-WAM"
+    }
+  },
+  {
+    "id": "2611.35712",
+    "title": "Looped Transformers: Architecture, Training, and Inference",
+    "authors": [
+      "Minh Le",
+      "Truong Giang Doan",
+      "Bao-Ngoc Dao",
+      "Minh Chu Xuan",
+      "Binh Anh Nguyen",
+      "Pham Chau Long",
+      "Huy Huu Nguyen",
+      "Quyen Tran",
+      "Quan Dao",
+      "Yong Liu",
+      "Dimitris N. Metaxas",
+      "Jieyang Chen",
+      "Yingyan Celine Lin",
+      "Linh Ngo Van"
+    ],
+    "date": "2026-11-26",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Survey"
+    ],
+    "note": "Unified analysis of looped Transformers along architecture, training and inference, and of when recurrence improves quality or efficiency.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.35712",
+      "github": "https://github.com/ngocdaobao/A-Literature-Review-of-Looped-Transformers"
+    }
+  },
+  {
+    "id": "2611.34923",
+    "title": "Mixture-of-Loops Transformer",
+    "authors": [
+      "Lianghui Zhu",
+      "Shijie Wang",
+      "Xinggang Wang",
+      "Jinze Bai",
+      "Bo Wang",
+      "Xiang Bai"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "KV cache"
+    ],
+    "note": "Attention reads keys and values across depths and loops; looped encoder with a run-once decoder.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.34923",
+      "github": "https://github.com/hustvl/MoLT"
+    }
+  },
+  {
+    "id": "2611.34821",
+    "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "authors": [
+      "Zichen Tian",
+      "Yudong Lu",
+      "Xuansheng Wu",
+      "Na Zou",
+      "Xia Hu",
+      "Guanchu Wang",
+      "Qianru Sun"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis",
+      "Negative result"
+    ],
+    "note": "Controls matched on parameters, FLOPs and KV cache: revisiting parameters alone buys little.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.34821",
+      "github": "https://github.com/datamllab/LoopTitan",
+      "project": "https://datamllab.github.io/LoopTitan/",
+      "hf": "https://huggingface.co/NaturalScale"
+    }
+  },
+  {
+    "id": "2611.34492",
+    "title": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
+    "authors": [
+      "Runguo Li",
+      "Dezhen Lu",
+      "Zixiang Ni"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Warm-starts each token's recurrent state from the previous token's exit state.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.34492"
+    }
+  },
+  {
+    "id": "2611.34276",
+    "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+    "authors": [
+      "Shipeng Bai",
+      "Jiayu Qin",
+      "Hong Liu",
+      "Xili Wang",
+      "Jianchao Tan",
+      "Jiacheng Li",
+      "He Zhang",
+      "Yifan Lu",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law",
+      "MoE"
+    ],
+    "note": "Looped MoE under matched budgets, up to 69B.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.34276",
+      "github": "https://github.com/lxi01766/Scaling-Looped-MoE-Language-Models-under-Matched-Budgets-Information-Flow-and-Parameter-Allocation"
+    }
+  },
+  {
+    "id": "2611.34199",
+    "title": "Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers",
+    "authors": [
+      "Gen Li",
+      "Fan Luo",
+      "Mengjun Lin",
+      "Shu Han",
+      "Bohan Li",
+      "Hao Zhao"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Embodied",
+      "Diffusion"
+    ],
+    "note": "Loop4D: 4D VAEs with looped diffusion transformers for embodied world modeling.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.34199"
+    }
+  },
+  {
+    "id": "2611.33952",
+    "title": "DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers",
+    "authors": [
+      "Xinlai Kang",
+      "Zhenhe Wu",
+      "Haoyu Wang",
+      "Weihua He",
+      "Yaping Jin",
+      "Jie Hu",
+      "Hanting Chen"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE"
+    ],
+    "note": "DuoMI: mutual-information regularizers on routing so looped MoE rounds reuse experts well.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.33952"
+    }
+  },
+  {
+    "id": "2611.33948",
+    "title": "Where to Approximate: Understanding and Accelerating Looped Multi-View Reconstruction",
+    "authors": [
+      "Siyuan Zhang",
+      "Yuhan Chen",
+      "Yangyang Ning",
+      "Nan Wang",
+      "Jun Yan"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Approximation",
+      "Vision"
+    ],
+    "note": "Later loop steps absorb errors; per-step approximation schedule for looped reconstruction.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.33948"
+    }
+  },
+  {
+    "id": "2611.33896",
+    "title": "Looped Models are Fast Multi-Token Predictors",
+    "authors": [
+      "Ayhan Suleymanzade",
+      "Sean McLeish",
+      "Sehoon Kim",
+      "Jinwoo Kim",
+      "Antoine Bosselut"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "One loop drafts a block of mask tokens in parallel via LoRA; lossless.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.33896",
+      "github": "https://github.com/MisakiTaro0414/floodgates"
+    }
+  },
+  {
+    "id": "2611.33722",
+    "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
+    "authors": [
+      "Minseok seo",
+      "Hee-Seon Kim",
+      "Changick Kim"
+    ],
+    "date": "2026-11-25",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Distillation"
+    ],
+    "note": "Distills the final loop into early loops and trains an exit gate, label-free.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.33722",
+      "project": "https://msseok96-cpu.github.io/FLUENT/"
+    }
+  },
+  {
+    "id": "2611.32175",
+    "title": "LoopFit: Retrofitting Pretrained Diffusion Transformers with Recurrent Refinement",
+    "authors": [
+      "Xiaocheng Lu",
+      "Haoxi Li",
+      "Dazhao Du",
+      "Tao Han",
+      "Jian Liu",
+      "Hao Chen",
+      "Bohai Gu",
+      "Siyu Yan",
+      "Jingcai Guo",
+      "Jie Zhang",
+      "Song Guo"
+    ],
+    "date": "2026-11-24",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Retrofit",
+      "Vision"
+    ],
+    "note": "LoopFit: retrofits pretrained DiTs with recurrent refinement; a noise-dependent depth schedule uses four passes at high noise and one at low.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.32175"
+    }
+  },
+  {
+    "id": "2611.32067",
+    "title": "LoopDVR: Looped Transformer for Efficient Dense Visual Recognition",
+    "authors": [
+      "Sirui Liang",
+      "Xuanlong Yu",
+      "Longfei Liu",
+      "Xiaodong Cun",
+      "Xi Shen"
+    ],
+    "date": "2026-11-24",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Retrofit",
+      "Vision"
+    ],
+    "note": "Converts pretrained ViT detectors and segmenters into looped networks with loop adapters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.32067",
+      "github": "https://github.com/Intellindust-AI-Lab/LoopDVR",
+      "project": "https://siruuui.github.io/LoopDVR/"
+    }
+  },
+  {
+    "id": "2611.31977",
+    "title": "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
+    "authors": [
+      "Chenru Wang",
+      "Shengwei An"
+    ],
+    "date": "2026-11-24",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Distillation",
+      "Diffusion"
+    ],
+    "note": "Distills a pretrained DiT into a looped student with adjustable depth.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.31977",
+      "github": "https://github.com/WinterCCC/Distill-to-Loop",
+      "project": "https://winterccc.github.io/dooop",
+      "hf": "https://huggingface.co/ShimaRinC/Distill-to-Loop"
+    }
+  },
+  {
+    "id": "2611.31513",
+    "title": "How to build and train your recurrent-depth model: A fixed-point perspective",
+    "authors": [
+      "Thomas Pethick"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Truncated BP"
+    ],
+    "note": "Fixed-point account of why truncated backprop works, plus a tailored optimizer.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.31513",
+      "github": "https://github.com/tmpethick/sparrow"
+    }
+  },
+  {
+    "id": "2611.31481",
+    "title": "SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers",
+    "authors": [
+      "Tianyi Zhao",
+      "Ke Wan",
+      "Chen Chen"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth",
+      "KV cache"
+    ],
+    "note": "Learns to freeze settled positions while keeping their KV attendable.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.31481"
+    }
+  },
+  {
+    "id": "2611.31094",
+    "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+    "authors": [
+      "Xuanlei Zhao",
+      "Hailun Xu",
+      "Kai Wang",
+      "Yang Luo",
+      "Yingxuan Ren",
+      "Zirui Zhu",
+      "Yuxuan Lou",
+      "Kun Xu",
+      "Yan Wang",
+      "Kanchan Sarkar",
+      "Yang You"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit"
+    ],
+    "note": "Looped layers attend over earlier loop outputs through trainable loop-aware keys.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.31094",
+      "github": "https://github.com/NUS-HPC-AI-Lab/LoopRes"
+    }
+  },
+  {
+    "id": "2611.30844",
+    "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+    "authors": [
+      "Lernie Li",
+      "Yuanliu Liu",
+      "Pengfei Xiong",
+      "Wei Zhang"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Diffusion",
+      "MoE"
+    ],
+    "note": "Low-noise denoising steps get more loop passes.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.30844",
+      "github": "https://github.com/OneBoxCream/DyLoMo-DiT",
+      "project": "https://oneboxcream.github.io/DyLoMo-DiT/",
+      "hf": "https://huggingface.co/OneCreamBox"
+    }
+  },
+  {
+    "id": "2611.30581",
+    "title": "A Pipeline-Parallel System for Depth-Recurrent Models",
+    "authors": [
+      "Yunjia Xi",
+      "Jiarui Qin",
+      "Di Yin",
+      "Xing Sun"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Systems"
+    ],
+    "note": "Pipeline-parallel training that schedules repeated visits to a shared stack without duplicating weights.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.30581"
+    }
+  },
+  {
+    "id": "2611.30205",
+    "title": "PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency",
+    "authors": [
+      "Runguo Li",
+      "Dezhen Lu"
+    ],
+    "date": "2026-11-23",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Serving"
+    ],
+    "note": "Exact self-speculation that stays efficient under concurrent requests.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.30205"
+    }
+  },
+  {
+    "id": "2611.29704",
+    "title": "Loop-Count Schedules in Looped Transformers: An Empirical Study",
+    "authors": [
+      "Konstantin Kolokolov"
+    ],
+    "date": "2026-11-22",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Elastic depth",
+      "Analysis"
+    ],
+    "note": "How the training loop-count schedule shapes what each pass does.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.29704",
+      "github": "https://github.com/kvoyager/gatedloop-transformer"
+    }
+  },
+  {
+    "id": "2611.29462",
+    "title": "MoR4Rec: Mixture-of-Recursion for Sequential Recommendation",
+    "authors": [
+      "Tiwari Ankit Satyaprakash",
+      "Adamya Shyam",
+      "Vikas Kumar",
+      "Bharti Rana",
+      "Venkateswara Rao Kagita"
+    ],
+    "date": "2026-11-22",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Token-level depth",
+      "KV cache",
+      "Recommendation"
+    ],
+    "note": "Item-wise adaptive recursion depth for sequential recommendation, with KV sharing across recursion steps.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.29462"
+    }
+  },
+  {
+    "id": "2611.29180",
+    "title": "loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning",
+    "authors": [
+      "Xiangjing An",
+      "Zhibin Jiao",
+      "Aiting Chen"
+    ],
+    "date": "2026-11-22",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Param sharing",
+      "Adaptive depth"
+    ],
+    "note": "Weight-tied looped decoder on frozen DINOv2: 72.5% fewer parameters than a 6-layer decoder, with ACT halting.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.29180",
+      "github": "https://github.com/axjing/loopxDINO"
+    }
+  },
+  {
+    "id": "2611.29092",
+    "title": "One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon",
+    "authors": [
+      "Mohamed Amine Bergach"
+    ],
+    "date": "2026-11-21",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization",
+      "Edge"
+    ],
+    "note": "Calibration-free 2-3 bit KV compression for a looped MoE on Apple Silicon.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.29092",
+      "github": "https://github.com/aminems/inkling-1m-mlx"
+    }
+  },
+  {
+    "id": "2611.28774",
+    "title": "R2WM: Recursive Reasoning Wireless Model for Long-Horizon mmWave Beam Prediction",
+    "authors": [
+      "Yunxiao Tian",
+      "Li Qiao",
+      "Ziwei Wan",
+      "Andrey Ivanov",
+      "Zhen Gao"
+    ],
+    "date": "2026-11-21",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Wireless",
+      "Param sharing"
+    ],
+    "note": "R2WM: a shared causal-attention backbone applied recursively for mmWave beam prediction.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.28774"
+    }
+  },
+  {
+    "id": "2611.28603",
+    "title": "Bridging Teacher-Student Capability Gaps with Recurrent Computation",
+    "authors": [
+      "Zeyi Huang",
+      "Jiuxiang Gu",
+      "Eli Shechtman",
+      "Yong Jae Lee",
+      "Zongze Wu"
+    ],
+    "date": "2026-11-21",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Distillation"
+    ],
+    "note": "Recurrent students keep improving at a fixed backbone size.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.28603"
+    }
+  },
+  {
+    "id": "inkling-2-mini",
+    "title": "Inkling 2 Mini (with the variable-loop TML-d24-varloop-research)",
+    "authors": [
+      "Thinking Machines Lab"
+    ],
+    "date": "2026-11-20",
+    "venue": "Release post",
+    "category": "foundations",
+    "tags": [
+      "Param sharing",
+      "MoE",
+      "Elastic depth"
+    ],
+    "note": "Open-weight 26.4B looped MoE whose middle 12 of 24 layers run three times per token; a companion varloop model runs one to five loops.",
+    "links": {
+      "paper": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "project": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+      "hf": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    }
+  },
+  {
+    "id": "2611.26275",
+    "title": "dLoop: Looped Diffusion Language Models via Recurrent Latent Refinement",
+    "authors": [
+      "Handa Li",
+      "Pengxiang Li",
+      "Mingyu Cao",
+      "Xilu Wang",
+      "Li Shen",
+      "Da Li",
+      "Lu Yin"
+    ],
+    "date": "2026-11-19",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Retrofit"
+    ],
+    "note": "Retrofits a diffusion LM with a shared loop block; better accuracy per forward pass than Fast-dLLM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.26275"
+    }
+  },
+  {
+    "id": "2611.25595",
+    "title": "LoopedWAM: Looped World Action Models for Elastic Inference",
+    "authors": [
+      "Anh Dao",
+      "Xinxin Liu",
+      "Hang Yu",
+      "Jeffrey A Chan Santiago",
+      "Yuzhang Shang"
+    ],
+    "date": "2026-11-19",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Elastic depth",
+      "Embodied"
+    ],
+    "note": "World action model that loops a shared 6-block core.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.25595",
+      "github": "https://github.com/anhdao69/LoopedWAM",
+      "project": "https://anhdao69.github.io/LoopedWAM",
+      "hf": "https://huggingface.co/anhdao69/LoopedWAM"
+    }
+  },
+  {
+    "id": "2611.25369",
+    "title": "Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models",
+    "authors": [
+      "Kun Zhou",
+      "Wenmian Yang",
+      "Zhensheng Wang",
+      "Yanzeng Li",
+      "Weijia Jia"
+    ],
+    "date": "2026-11-19",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Multimodal"
+    ],
+    "note": "Shares visual KV across groups of recurrent steps, roughly halving prefix KV memory in a looped VLM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.25369"
+    }
+  },
+  {
+    "id": "2611.24576",
+    "title": "Late Entry in Looped Language Models",
+    "authors": [
+      "Ziqi Jin",
+      "Jiaxi Li",
+      "Weiwen Xu",
+      "Aixin Sun"
+    ],
+    "date": "2026-11-18",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Late entry",
+      "KV cache"
+    ],
+    "note": "Entering at the final K of T passes beats matched early exit.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.24576",
+      "github": "https://github.com/Xalp/LateComer",
+      "project": "https://xalp.net/late-entry/",
+      "hf": "https://huggingface.co/collections/Xalphinions/late-entry"
+    }
+  },
+  {
+    "id": "2611.24301",
+    "title": "LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Zizhuo Fu",
+      "Haochen Huang",
+      "Shengxuan Qiu",
+      "Linye Wei",
+      "Ziyu Tang",
+      "Runsheng Wang",
+      "Meng Li"
+    ],
+    "date": "2026-11-18",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "KV cache"
+    ],
+    "note": "Lossless long-context self-speculation with loop-specific KV handling.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.24301",
+      "github": "https://github.com/zZzZ9zZ9/LoopCache"
+    }
+  },
+  {
+    "id": "2611.22757",
+    "title": "LoopPrune: Recurrent Pruning for Looped Diffusion Transformers",
+    "authors": [
+      "Weizhong Huang",
+      "Huaijia Kou",
+      "Yan Zhang",
+      "Fei Chao",
+      "Xiawu Zheng",
+      "Liujuan Cao"
+    ],
+    "date": "2026-11-17",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Pruning",
+      "Diffusion"
+    ],
+    "note": "One pruning mask shared by every loop position of a looped DiT.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.22757",
+      "github": "https://github.com/MAC-AutoML/LoopPrune",
+      "project": "https://mac-automl.github.io/LoopPrune/"
+    }
+  },
+  {
+    "id": "2611.22728",
+    "title": "LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models",
+    "authors": [
+      "Weizhong Huang",
+      "Zhicheng Liu",
+      "Yan Zhang",
+      "Fei Chao",
+      "Xiawu Zheng",
+      "Liujuan Cao"
+    ],
+    "date": "2026-11-17",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Token compression",
+      "Multimodal"
+    ],
+    "note": "Training-free visual token compression for looped VLMs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.22728",
+      "github": "https://github.com/MAC-AutoML/LoopZip",
+      "project": "https://mac-automl.github.io/LoopZip/"
+    }
+  },
+  {
+    "id": "2611.22426",
+    "title": "InfuseLoop: Cross-Trajectory Latent Injection for Scalable Parallel Looped Transformers",
+    "authors": [
+      "Zhaofeng Sun",
+      "Lanxiang Hu",
+      "Yu-Yang Qian",
+      "Jiaqi Leng",
+      "Yuanbo Yang",
+      "Chi Zhang",
+      "Youyou Lu",
+      "Peng Zhao",
+      "Hao Zhang"
+    ],
+    "date": "2026-11-17",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Parallel loops"
+    ],
+    "note": "Injects computed states from later token trajectories into parallel loops.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.22426",
+      "github": "https://github.com/thuEcstasy/InfuseLoop"
+    }
+  },
+  {
+    "id": "2611.19896",
+    "title": "LoopSkim: Lossless Multi-Depth Speculative Decoding for Looped Language Models",
+    "authors": [
+      "Muhan Xiao",
+      "Shijian Li"
+    ],
+    "date": "2026-11-15",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Every intermediate loop readout checks prompt-lookup drafts; lossless.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.19896"
+    }
+  },
+  {
+    "id": "2611.19649",
+    "title": "LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers",
+    "authors": [
+      "Siqi Zhu",
+      "Suozhi Huang",
+      "Yi Zhao",
+      "Jiaxuan You"
+    ],
+    "date": "2026-11-14",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Merges suffix-lookup drafts and shallow-loop predictions into one draft tree.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.19649"
+    }
+  },
+  {
+    "id": "2611.19446",
+    "title": "Architectures and KV Replay for Depth-Recurrent Language Models",
+    "authors": [
+      "Lucia Licakova",
+      "Niklas Schmidinger",
+      "Lukas Hauzenberger",
+      "Sebastian Böck",
+      "Sepp Hochreiter"
+    ],
+    "date": "2026-11-14",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Compares architectures and KV replay for cutting per-iteration cache.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.19446"
+    }
+  },
+  {
+    "id": "2611.18113",
+    "title": "Folding Language Models into Themselves",
+    "authors": [
+      "Ziyang Zhang",
+      "Yubin Jing",
+      "Yuyao Li",
+      "Haofan Wang",
+      "Yichen Gong"
+    ],
+    "date": "2026-11-13",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Compression"
+    ],
+    "note": "Folds adjacent pretrained layers into one shared block with SVD-initialized per-step LoRA.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.18113",
+      "github": "https://github.com/myboker/concertina"
+    }
+  },
+  {
+    "id": "2611.14947",
+    "title": "One Block Is Enough: LoopMR for Accelerated MRI Reconstruction",
+    "authors": [
+      "Yimeng He",
+      "Yibin Xie",
+      "Yi Zheng",
+      "Yifan Gao",
+      "Lixia Wang",
+      "Yin-Chen Hsu",
+      "Yufeng Wang",
+      "Meng Lu",
+      "Debiao Li",
+      "Xiuzhen Huang"
+    ],
+    "date": "2026-11-11",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Vision"
+    ],
+    "note": "One shared Restormer block for accelerated MRI reconstruction.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.14947",
+      "github": "https://github.com/hym97/LoopMR"
+    }
+  },
+  {
+    "id": "2611.13378",
+    "title": "Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders",
+    "authors": [
+      "Jiaqi Leng",
+      "Minshen Zhang",
+      "Zhaofeng Sun",
+      "Yu-Yang Qian",
+      "Peng Zhao",
+      "Hao Zhang"
+    ],
+    "date": "2026-11-09",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Looped encoder settles to a fixed point so only last-round KV is cached.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.13378"
+    }
+  },
+  {
+    "id": "2611.11275",
+    "title": "WiFo-R: Wireless Foundation Model with Recurrent Channel Representation",
+    "authors": [
+      "Xuanyu Liu",
+      "Keyi Cao",
+      "Xiang Cheng"
+    ],
+    "date": "2026-11-08",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Wireless",
+      "Elastic depth"
+    ],
+    "note": "WiFo-R: parameter-shared recurrent updates give channel representations with selectable capacity.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.11275"
+    }
+  },
+  {
+    "id": "2611.08977",
+    "title": "Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model",
+    "authors": [
+      "William Xingxu Chen",
+      "Alexi Gladstone",
+      "Zeyu Michael Li",
+      "Heng Ji",
+      "Yilun Du"
+    ],
+    "date": "2026-11-06",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth",
+      "Test-time scaling"
+    ],
+    "note": "Energy-Based Reasoners: looped updates as gradient descent on a learned energy that also signals when to stop.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.08977"
+    }
+  },
+  {
+    "id": "2611.08236",
+    "title": "Beyond Quadratic Attention: Separable Gaussian Operators for ODE Vision Transformers",
+    "authors": [
+      "Carlos Boned Riera",
+      "David Romero Sanchez",
+      "Oriol Ramos Terrades"
+    ],
+    "date": "2026-11-05",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Linear attention"
+    ],
+    "note": "SSoG: separable Gaussian operators replace quadratic attention in continuous-depth ViTs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.08236"
+    }
+  },
+  {
+    "id": "2611.07736",
+    "title": "Extending Reasoning in Typed Decision Models via Looping",
+    "authors": [
+      "David Berghaus",
+      "Arber Zela",
+      "Behzad Shomali",
+      "Markus Frey",
+      "Mehdi Ali",
+      "Rafet Sifa",
+      "Volkan Cevher"
+    ],
+    "date": "2026-11-05",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Adaptive depth"
+    ],
+    "note": "RELOAD: fine-tunes a damped loop over the middle block of a pretrained decision model, with a light controller choosing the loop count.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.07736"
+    }
+  },
+  {
+    "id": "2611.07226",
+    "title": "Loopback Transformer: Towards a Unified View of Residual Looped Transformers",
+    "authors": [
+      "Xuan Ouyang",
+      "Zefan Cai",
+      "Chenlong Zhang",
+      "Cheng Luo",
+      "Ke Wan",
+      "Junjie Hu"
+    ],
+    "date": "2026-11-04",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Stores per-application updates rather than full outputs across loops.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.07226",
+      "github": "https://github.com/yancyou/Loopback",
+      "project": "https://yancyou.github.io/Loopback_page/"
+    }
+  },
+  {
+    "id": "2611.07211",
+    "title": "Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers",
+    "authors": [
+      "Zhixu Du",
+      "Yuhan Cheng",
+      "Hai \"Helen\" Li",
+      "Yiran Chen"
+    ],
+    "date": "2026-11-04",
+    "venue": null,
+    "category": "serving",
+    "tags": [
+      "Scheduling"
+    ],
+    "note": "Fewer core loops for prefill than decode, and batches only tokens still recurring; vLLM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.07211"
+    }
+  },
+  {
+    "id": "2611.06835",
+    "title": "LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models",
+    "authors": [
+      "Lele Yang",
+      "Muxi Diao",
+      "Zhonghao Yan",
+      "Jiankang Chen",
+      "Bin Wen",
+      "Tingting Gao",
+      "Wentao Zhang",
+      "Kongming Liang",
+      "Zhanyu Ma",
+      "Weiran Xu"
+    ],
+    "date": "2026-11-04",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Each token publishes its KV entry only on its first visit.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.06835"
+    }
+  },
+  {
+    "id": "2611.06206",
+    "title": "Loop Before You Leap: What Recurrent Depth Can and Cannot Buy in Data-Limited Pretraining",
+    "authors": [
+      "Daichi Hotta",
+      "Yohei Kobashi",
+      "Takeshi Kojima",
+      "Yusuke Iwasawa",
+      "Yutaka Matsuo"
+    ],
+    "date": "2026-11-04",
+    "venue": "Second BabyLM Workshop 2026",
+    "category": "scaling",
+    "tags": [
+      "Cost analysis"
+    ],
+    "note": "Loop vs compute-matched deep model under a 100M-word budget.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.06206"
+    }
+  },
+  {
+    "id": "2611.05304",
+    "title": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
+    "authors": [
+      "Minsoo Cheong",
+      "Sungjoo Yoo"
+    ],
+    "date": "2026-11-03",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization"
+    ],
+    "note": "Vector-quantizes KV jointly across loop steps to under 1 bit.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.05304",
+      "github": "https://github.com/mscheong01/LoopVQ"
+    }
+  },
+  {
+    "id": "2611.05234",
+    "title": "ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals",
+    "authors": [
+      "Yuekun Yao",
+      "Yupei Du",
+      "Dawei Zhu",
+      "Huan Sun"
+    ],
+    "date": "2026-11-03",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Open looped LMs up to 1.2B with attention over earlier depth blocks instead of residuals.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.05234",
+      "github": "https://github.com/OSU-NLP-Group/ARLoop"
+    }
+  },
+  {
+    "id": "2611.05150",
+    "title": "What Sets the Serving Speed of Looped Language Models? Measurements and Optimizations Graded by Exactness",
+    "authors": [
+      "Dezhen Lu",
+      "Runguo Li",
+      "Zixiang Ni",
+      "Yuchen Tang",
+      "Xingquan Kong",
+      "Jiaxing Yang",
+      "Jiarui Guo",
+      "Lingxiang Gao"
+    ],
+    "date": "2026-11-03",
+    "venue": null,
+    "category": "serving",
+    "tags": [
+      "Serving",
+      "Analysis"
+    ],
+    "note": "Measures what sets serving speed for Ouro and Huginn; grades optimizations by exactness.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.05150"
+    }
+  },
+  {
+    "id": "2611.04137",
+    "title": "LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers",
+    "authors": [
+      "Tianle Zhou",
+      "Yang Zhang",
+      "Tianyu Wu",
+      "Zhuohan Wang",
+      "William Nixon",
+      "Juncheng Yang"
+    ],
+    "date": "2026-11-03",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization",
+      "Serving"
+    ],
+    "note": "Per (loop, layer) plan of 4-bit, 2-bit or final-loop reuse, in one vLLM kernel.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.04137"
+    }
+  },
+  {
+    "id": "2611.03998",
+    "title": "Dory1.0-4B: A Looped Normalized-GPT",
+    "authors": [
+      "Maxim Fishman",
+      "Simeng Sun",
+      "Shantanu Acharya",
+      "Faisal Ladhak",
+      "Brian Chmiel",
+      "Santiago Akle Serano",
+      "Ron Banner",
+      "Boris Ginsburg",
+      "Krishna C. Puvvada"
+    ],
+    "date": "2026-11-02",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Param sharing",
+      "KV cache",
+      "Elastic depth"
+    ],
+    "note": "4B looped nGPT that caches only last-loop KV, so the footprint equals a non-looped model; quantized checkpoints released.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.03998",
+      "hf": "https://huggingface.co/collections/nvidia/nemotron-labs-dory"
+    }
+  },
+  {
+    "id": "2611.02333",
+    "title": "When Does Adaptive Halting Win? Selection Rules Matter in Looped Language Models",
+    "authors": [
+      "Mahesh Reddy Pagadala"
+    ],
+    "date": "2026-11-02",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Compares a stability probe against Ouro's native exit gate.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.02333",
+      "github": "https://github.com/lonewolf15116/lookahead-halting"
+    }
+  },
+  {
+    "id": "2610.42030",
+    "title": "There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?",
+    "authors": [
+      "Rhea Sanjay Sukthanker",
+      "Pashmina Cameron"
+    ],
+    "date": "2026-10-30",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis",
+      "Negative result"
+    ],
+    "note": "When does looping a trained model pay for its inference compute?",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.42030"
+    }
+  },
+  {
+    "id": "2610.41825",
+    "title": "Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn",
+    "authors": [
+      "Dezhen Lu",
+      "Runguo Li",
+      "Zixiang Ni",
+      "Yuchen Tang",
+      "Xingquan Kong",
+      "Jiaxing Yang",
+      "Jiarui Guo",
+      "Lingxiang Gao"
+    ],
+    "date": "2026-10-30",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization",
+      "Analysis"
+    ],
+    "note": "Where KV quantization error concentrates in Ouro and Huginn.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.41825"
+    }
+  },
+  {
+    "id": "2610.41819",
+    "title": "ElTab: Elastically Looped Tabular Transformers",
+    "authors": [
+      "Mieszko Komisarczyk",
+      "Saurabh Mathur",
+      "Maurice Kraus",
+      "Sriraam Natarajan",
+      "Kristian Kersting"
+    ],
+    "date": "2026-10-30",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Elastic depth",
+      "Tabular"
+    ],
+    "note": "Early-exit supervision at sampled depths with self-distillation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.41819"
+    }
+  },
+  {
+    "id": "2610.41720",
+    "title": "UpLoop: Training Looped Transformers via Upcycling at No Extra Pretraining Compute",
+    "authors": [
+      "Cheng Liang",
+      "Tengfei Zhang",
+      "Ya Zhang",
+      "Yanfeng Wang",
+      "Zhouhan Lin"
+    ],
+    "date": "2026-10-30",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Grows a shallow model by layer copying and spends the saved FLOPs on looping.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.41720"
+    }
+  },
+  {
+    "id": "2610.40325",
+    "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
+    "authors": [
+      "Chanakya Ekbote",
+      "Artidoro Pagnoni",
+      "Devendra Singh Sachan",
+      "Shruti Bhosale",
+      "Mike Lewis",
+      "Maryam Fazel-Zarandi",
+      "Shashank Rajput",
+      "Sujan Kumar Gonugondla"
+    ],
+    "date": "2026-10-29",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law",
+      "Parallel loops"
+    ],
+    "note": "Full-stack looping wins at fixed parameters, middle-block looping under tight budgets.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.40325"
+    }
+  },
+  {
+    "id": "2610.38822",
+    "title": "CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening",
+    "authors": [
+      "Wenyu Du",
+      "Stephen Chung"
+    ],
+    "date": "2026-10-28",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Training-free: copies suffixes from context and screens them at shallow depth.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.38822",
+      "github": "https://github.com/dualverse-ai/copyloop"
+    }
+  },
+  {
+    "id": "2610.38422",
+    "title": "Deeper Backpropagation or More Updates? Training Looped Language Models Across Budgets",
+    "authors": [
+      "Jiarun Shen",
+      "Xiao Li"
+    ],
+    "date": "2026-10-28",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Truncated BP"
+    ],
+    "note": "4- vs 8-iteration backprop windows at matched training time.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.38422"
+    }
+  },
+  {
+    "id": "2610.37903",
+    "title": "Think Twice: The Metis-1.6 Technical Report",
+    "authors": [
+      "Giulianno Vollmer"
+    ],
+    "date": "2026-10-27",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "MoE",
+      "Param sharing"
+    ],
+    "note": "Metis-1.6: hybrid Mamba-2 and attention MoE stacks run twice per token (2.94B and 10.23B parameters).",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.37903",
+      "hf": "https://huggingface.co/Lernex"
+    }
+  },
+  {
+    "id": "2610.37833",
+    "title": "Depth through Recurrence: Towards Ultra-Efficient On-Device ASR",
+    "authors": [
+      "Chen Feng",
+      "Tianyi Xu",
+      "Ramchalam Kinattinkara Ramakrishnan",
+      "Yicheng Lin",
+      "Shaojie Zhuo",
+      "Zhaocong Yuan",
+      "Chenzheng Su",
+      "Xiaopeng Zhang"
+    ],
+    "date": "2026-10-27",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Distillation",
+      "Edge",
+      "Speech"
+    ],
+    "note": "Deep ASR encoders distilled into a few shared recurrent Conformer blocks.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.37833"
+    }
+  },
+  {
+    "id": "2610.35556",
+    "title": "LoopFold: Parallelizing Recurrent Depth in Looped Transformers",
+    "authors": [
+      "Feichen Song",
+      "Boyi Zeng",
+      "Yiqin Hao",
+      "Shixiang Song",
+      "He Li",
+      "Yizhou Yang",
+      "Zitong Wang",
+      "Yifan Liu",
+      "Ziwei He",
+      "Zhouhan Lin"
+    ],
+    "date": "2026-10-26",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Parallel loops"
+    ],
+    "note": "Predictor starts later loops before earlier ones finish; a corrector refines them.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.35556"
+    }
+  },
+  {
+    "id": "2610.34563",
+    "title": "Recursive CLIP: Vision-Language Distillation with Looped Transformer Blocks",
+    "authors": [
+      "Szymon Mazurek",
+      "Alberto Presta",
+      "Michał Byra"
+    ],
+    "date": "2026-10-25",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Distillation",
+      "Vision"
+    ],
+    "note": "CLIP encoders from looped blocks; one block looped 12 times halves parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.34563",
+      "github": "https://github.com/SamsungLabs/Recursive-CLIP-Vision-Language-Distillation-with-Looped-Transformer-Blocks"
+    }
+  },
+  {
+    "id": "2610.34436",
+    "title": "Recency Is the Wrong Axis: A Negative Result on Windowed Deepest-Plane KV Caching in Looped Language Models",
+    "authors": [
+      "Dezhen Lu",
+      "Runguo Li",
+      "Zixiang Ni",
+      "Yuchen Tang",
+      "Xingquan Kong",
+      "Jiaxing Yang",
+      "Jiarui Guo"
+    ],
+    "date": "2026-10-25",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Negative result"
+    ],
+    "note": "Negative result: keeping full-depth KV for recent positions is the wrong axis; the cost of plane sharing depends on how far late loops have converged.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.34436"
+    }
+  },
+  {
+    "id": "2610.34427",
+    "title": "ScaleRLT: Exact Log-Probabilities and Fast Deferred Rollouts for Reinforcement Learning on Looped Transformers",
+    "authors": [
+      "Dezhen Lu",
+      "Zixiang Ni",
+      "Runguo Li"
+    ],
+    "date": "2026-10-25",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "RL post-training"
+    ],
+    "note": "Exact log-probabilities and batched deferred loops make GRPO on Ouro fast.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.34427"
+    }
+  },
+  {
+    "id": "2610.34157",
+    "title": "LoopGR: Parameter-Efficient Scaling for Generative Recommendation via Recurrent Depth",
+    "authors": [
+      "Huizhe Zhang",
+      "Yudong Li",
+      "Liang Chen",
+      "Chengxiang Zhuo",
+      "Zang Li"
+    ],
+    "date": "2026-10-25",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Recommendation"
+    ],
+    "note": "Recurrent depth for generative recommendation, with distillation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.34157"
+    }
+  },
+  {
+    "id": "2610.33517",
+    "title": "One Model, Two Paths: Balancing Single-Pass and Looped Performance in Language Models",
+    "authors": [
+      "Jiarun Shen",
+      "Lei Zhao",
+      "Xiao Li"
+    ],
+    "date": "2026-10-24",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Elastic depth"
+    ],
+    "note": "Adapts a pretrained model to serve both single-pass and looped inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.33517"
+    }
+  },
+  {
+    "id": "2610.33360",
+    "title": "LSTM-Style Looped Transformers with Shared KV Caches",
+    "authors": [
+      "Andreas Kirsch"
+    ],
+    "date": "2026-10-23",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Param sharing"
+    ],
+    "note": "LSTM-style gated carry with one donor KV cache shared by all core blocks.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.33360"
+    }
+  },
+  {
+    "id": "2610.33288",
+    "title": "Tiny Recursive Policy: Recursive Latent Refinement for Visuomotor Control",
+    "authors": [
+      "Hakan Aktas",
+      "Cengiz Oztireli"
+    ],
+    "date": "2026-10-23",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Embodied",
+      "Param sharing"
+    ],
+    "note": "Tiny Recursive Policy: recursive latent refinement with persistent state for behaviour cloning.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.33288"
+    }
+  },
+  {
+    "id": "2610.32492",
+    "title": "Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping",
+    "authors": [
+      "Yudong Zhang",
+      "Wei Ding",
+      "Kaili Zheng",
+      "Yuchen Ding",
+      "Zhenyu Zhang"
+    ],
+    "date": "2026-10-23",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Elastic depth",
+      "MoE"
+    ],
+    "note": "Runs a growing prefix of middle layers twice to offer five depth budgets from one set of weights.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.32492",
+      "github": "https://github.com/btzyd/Accordion-Loop",
+      "hf": "https://huggingface.co/collections/btzyd/accordion",
+      "project": "https://btzyd.github.io/Accordion/"
+    }
+  },
+  {
+    "id": "2610.32246",
+    "title": "Do Halting Heads Really Save Compute in Looped Language Models?",
+    "authors": [
+      "Tsung-Han Wu",
+      "Minsuk Heo",
+      "Kenny Tan"
+    ],
+    "date": "2026-10-23",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Negative result"
+    ],
+    "note": "Mixture-loss halting heads still run almost all iterations.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.32246"
+    }
+  },
+  {
+    "id": "2610.31633",
+    "title": "BeNice! Closing Looping's Inference-Memory Gap via KV-Sharing",
+    "authors": [
+      "Hayden Prairie",
+      "Jacob M. Ryan",
+      "Taylor Berg-Kirkpatrick",
+      "Daniel Y. Fu"
+    ],
+    "date": "2026-10-22",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Reuses the final recurrence's KV for all earlier recurrences.",
+    "must_read": 8,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.31633",
+      "github": "https://github.com/sandyresearch/parcae"
+    }
+  },
+  {
+    "id": "2610.30128",
+    "title": "Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation",
+    "authors": [
+      "Zhanshuo Cao",
+      "Jiakai Tang",
+      "Yuqi Zhou",
+      "Sunhao Dai",
+      "Jun Xu"
+    ],
+    "date": "2026-10-21",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Recommendation",
+      "Token-level depth"
+    ],
+    "note": "LoopRec: item-level adaptive recursion for sequential recommendation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.30128",
+      "github": "https://github.com/Elpmis117/LoopRec"
+    }
+  },
+  {
+    "id": "2610.30066",
+    "title": "Looped Uniform Diffusion Language Models",
+    "authors": [
+      "Saiteja Utpala",
+      "Chieh-Hsin Lai",
+      "Yuki Mitsufuji",
+      "Praneeth Vepakomma"
+    ],
+    "date": "2026-10-21",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Diffusion"
+    ],
+    "note": "Loops a two-block slice of a uniform-diffusion denoiser.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.30066",
+      "github": "https://github.com/SaitejaUtpala/looped_udlm",
+      "hf": "https://huggingface.co/saitejautpala/looped_udlm"
+    }
+  },
+  {
+    "id": "2610.28871",
+    "title": "How Much Gradient Does Truncated Backprop Lose in Looped Transformers?",
+    "authors": [
+      "Aur Shalev Merin"
+    ],
+    "date": "2026-10-20",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Truncated BP",
+      "Analysis"
+    ],
+    "note": "Measures the gradient lost to truncation; does not beat measurement-free rules.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.28871",
+      "github": "https://github.com/Aur-Shalev-Merin/lost-gradient-looped-transformers"
+    }
+  },
+  {
+    "id": "2610.28489",
+    "title": "Asymmetric Looped Transformers: Fixed Global Representations for an Iterative Decoder",
+    "authors": [
+      "Cheng Liang",
+      "Tengfei Zhang",
+      "Wenjie DU",
+      "Jianyu Wu",
+      "Changlian Ma",
+      "Shuchen Pu",
+      "Ya Zhang",
+      "Yanfeng Wang",
+      "Zhouhan Lin"
+    ],
+    "date": "2026-10-20",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Compute allocation"
+    ],
+    "note": "Encodes context once and loops only the state-refinement part.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.28489"
+    }
+  },
+  {
+    "id": "2610.27598",
+    "title": "Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE",
+    "authors": [
+      "Ermo Hua",
+      "Xiangyu Hong",
+      "Baiting Wu",
+      "Che Jiang",
+      "Haozheng Hou",
+      "Yicheng Gu",
+      "Hanjing Wang",
+      "Qirui Zeng",
+      "Ming Zhang",
+      "Ning Ding",
+      "Qipeng Guo",
+      "Youbang Sun",
+      "Biqing Qi",
+      "Bowen Zhou"
+    ],
+    "date": "2026-10-20",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE",
+      "Param sharing"
+    ],
+    "note": "Meta Expert: experts shared across layers instead of per-layer local experts.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.27598"
+    }
+  },
+  {
+    "id": "2610.26747",
+    "title": "recAMPLIFY: Large-Scale Pretraining of Recursive Protein Language Models",
+    "authors": [
+      "Saurav Jha",
+      "Qianli Liao",
+      "Robert Vernon",
+      "Sarath Chandar",
+      "Quentin Fournier"
+    ],
+    "date": "2026-10-19",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Science",
+      "Test-time scaling"
+    ],
+    "note": "recAMPLIFY: a weight-tied core refines residue states over an adjustable number of cycles in a masked protein LM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.26747",
+      "github": "https://github.com/chandar-lab/AMPLIFY/tree/recamplify",
+      "hf": "https://huggingface.co/chandar-lab/recamplify"
+    }
+  },
+  {
+    "id": "2610.26030",
+    "title": "Truncate or Not? A Scaling Study of Looped Transformers with Truncated Backpropagation",
+    "authors": [
+      "Xuyuan Xiong",
+      "Siyu Chen",
+      "Zihan Shao",
+      "Yue Su",
+      "Weiyang Jin",
+      "Ping Luo",
+      "Zhuoran Yang",
+      "Xihui Liu"
+    ],
+    "date": "2026-10-19",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Truncated BP",
+      "Scaling law"
+    ],
+    "note": "Scaling study of forward vs backpropagated loops over ~600 runs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.26030",
+      "github": "https://github.com/xjxyys/Truncate-or-Not"
+    }
+  },
+  {
+    "id": "2610.25646",
+    "title": "Spherical Fixed-Point Reasoners: Adaptive Loop Halting on the Hypersphere",
+    "authors": [
+      "Arber Zela",
+      "Artavazd Maranjyan",
+      "Pol Puigdemont",
+      "David Berghaus",
+      "Valentyn Boreiko",
+      "Volkan Cevher"
+    ],
+    "date": "2026-10-19",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Fixed-point halting on the hypersphere allocates test-time compute better than FPRM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.25646",
+      "github": "https://github.com/arberzela/sfprm"
+    }
+  },
+  {
+    "id": "2610.25004",
+    "title": "UpLoop: Upcycling Large Language Models with Gated Loop",
+    "authors": [
+      "Tieyuan Chen",
+      "Huabin Liu",
+      "Yingtao Zhang",
+      "Shijie Li",
+      "Tengyu Pan",
+      "Weiyao Lin",
+      "Jianguo Li"
+    ],
+    "date": "2026-10-18",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Speculative decoding",
+      "KV cache"
+    ],
+    "note": "Upcycles pretrained LLMs with a gated loop; over 2x speedup from self-speculation and KV sharing.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.25004"
+    }
+  },
+  {
+    "id": "2610.24998",
+    "title": "Block Recursive Transformers for Structured Parameter Sharing",
+    "authors": [
+      "Josep Marques",
+      "Hyunyoung A. Cho",
+      "Youngeun Kim",
+      "Youjia Zhang",
+      "Aecheon Jung",
+      "Kyuhong Shim",
+      "Sungeun Hong"
+    ],
+    "date": "2026-10-18",
+    "venue": "Findings of EMNLP 2026",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Core split into contiguous blocks that are each looped before moving on.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.24998",
+      "project": "https://aim-skku.github.io/BRT/"
+    }
+  },
+  {
+    "id": "2610.23036",
+    "title": "Towards Looped Models Done Right, Part I: Topology, Input Injection, Recurrent-State Design",
+    "authors": [
+      "Benhao Huang",
+      "Chufan Shi",
+      "Junlin Chen",
+      "Shicheng Wen",
+      "Zhengzhong Liu",
+      "Eric Xing",
+      "Xuezhe Ma"
+    ],
+    "date": "2026-10-16",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Analysis",
+      "MoE"
+    ],
+    "note": "Isolates recurrence placement, input injection and state design at matched parameters, depth and tokens, then transfers the findings to MoE.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.23036",
+      "github": "https://github.com/ifm-ai/xllm-loop"
+    }
+  },
+  {
+    "id": "2610.22075",
+    "title": "Retrofitting Recurrent Vision-Language Models from Pretrained Backbones",
+    "authors": [
+      "Madhav Iyengar",
+      "Andreas Geiger",
+      "Hilde Kühne"
+    ],
+    "date": "2026-10-15",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Distillation",
+      "Multimodal"
+    ],
+    "note": "Prunes TinyLLaVA's language backbone, loops an 8-layer core and recovers it by distillation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.22075",
+      "project": "https://madhavesdios.github.io/recurrent-vlms"
+    }
+  },
+  {
+    "id": "2610.21594",
+    "title": "LoopAhead: Speculating Ahead for Faster Decoding in Looped Language Models",
+    "authors": [
+      "Zixuan Liu",
+      "Nan Xue",
+      "Rui Bao",
+      "Yuhang Xu",
+      "Xiaofeng Cao",
+      "Jiangchao Yao",
+      "Zhiyong Chen"
+    ],
+    "date": "2026-10-15",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Light drafter predicts future tokens from early-loop states of a frozen looped LM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.21594",
+      "github": "https://github.com/zixuan264/LoopAhead"
+    }
+  },
+  {
+    "id": "2610.20951",
+    "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+    "authors": [
+      "Dingjie Song",
+      "Zhiling Yan",
+      "Yuxuan Zhang",
+      "Lichao Sun"
+    ],
+    "date": "2026-10-14",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Learned stopper chooses loop depth per question for decision tasks.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.20951",
+      "github": "https://github.com/OpenLAIR/lev",
+      "project": "https://openlair.github.io/lev/",
+      "hf": "https://huggingface.co/collections/songdj/lev"
+    }
+  },
+  {
+    "id": "2610.19975",
+    "title": "LatentLoop: Scaling Looped MoE Models with Asymmetric Compute Allocation",
+    "authors": [
+      "Zefeng He",
+      "Yunkai Chai",
+      "Xiaoyang Chen",
+      "Tong Zhu",
+      "Zongliang Wu",
+      "Yun Luo",
+      "Yafu Li",
+      "Yu Cheng"
+    ],
+    "date": "2026-10-14",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE",
+      "Compute allocation"
+    ],
+    "note": "First visit to the looped block runs on a 2x-compressed sequence, the second at full resolution.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.19975",
+      "github": "https://github.com/lcqysl/LatentLoop",
+      "project": "https://latentloop-project.github.io/"
+    }
+  },
+  {
+    "id": "2610.18547",
+    "title": "Input-Conditioned Search for Efficient Test-Time Scaling of Recursive Reasoners",
+    "authors": [
+      "Haochen Shi",
+      "Tianwen Fu",
+      "Qianggang Ding",
+      "Yinhan Lu",
+      "Yizhan Li",
+      "Huan Zhang",
+      "Yajie Zhao",
+      "Xingdi Yuan",
+      "Hengyang Lu",
+      "Bang Liu"
+    ],
+    "date": "2026-10-13",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Test-time scaling",
+      "Compute allocation"
+    ],
+    "note": "Input-conditioned search over diverse latent trajectories for cheaper test-time scaling of recursive reasoners.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.18547"
+    }
+  },
+  {
+    "id": "2610.18174",
+    "title": "Looped Reasoning Finishes Earlier Than You Think",
+    "authors": [
+      "Sumin Park",
+      "T. Konstantin Rusch"
+    ],
+    "date": "2026-10-13",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "QRR: halting rule that ignores slowly decaying oscillatory modes.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.18174",
+      "github": "https://github.com/camail-official/Quotient_Recurrent_Reasoner_QRR"
+    }
+  },
+  {
+    "id": "2610.16415",
+    "title": "Chain Dimension Scaling: Communication-Efficient Loop-Style Scaling for Industrial Short-Video Ranking",
+    "authors": [
+      "Zhimeng Jiang",
+      "Yuening Li",
+      "Ruixiao Sun",
+      "Yuanzhen Lin",
+      "Kun Jin",
+      "Chuan He",
+      "Liang Liu"
+    ],
+    "date": "2026-10-12",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Recommendation",
+      "Param sharing"
+    ],
+    "note": "Chain Dimension Scaling: one feature-interaction block applied repeatedly as a parameter-free scaling axis for ranking.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.16415"
+    }
+  },
+  {
+    "id": "2610.16368",
+    "title": "LoopQuant: Accurate and Efficient Post-Training Quantization for Looped Transformers",
+    "authors": [
+      "Zhixiong Zhao",
+      "Zukang Xu",
+      "Xing Hu",
+      "Lifeng Liu",
+      "Guangyu Sun",
+      "Dawei Yang"
+    ],
+    "date": "2026-10-12",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization"
+    ],
+    "note": "Loop-shared transforms with loop-wise activation precision.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.16368",
+      "github": "https://github.com/Kishon-zzx/LoopQuant"
+    }
+  },
+  {
+    "id": "2610.14998",
+    "title": "Recurrent In-Context Learning for Tabular Foundation Models",
+    "authors": [
+      "Tejas Vaidhya",
+      "Gaurav Sahu",
+      "Ishita Sanjay Hiremath",
+      "Irina Rish"
+    ],
+    "date": "2026-10-10",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Tabular"
+    ],
+    "note": "Four tied blocks looped in place of twelve untied ones.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.14998"
+    }
+  },
+  {
+    "id": "2610.14252",
+    "title": "Adaptive-Depth Is a Finishing Stage",
+    "authors": [
+      "Andrei Piterbarg",
+      "Sean McLeish",
+      "Dhruv Pai",
+      "Benjamin Keigwin"
+    ],
+    "date": "2026-10-09",
+    "venue": "AXIOM Workshop @ NeurIPS 2026",
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Fixed depth for most of training; sample depths only in a short finishing stage.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.14252"
+    }
+  },
+  {
+    "id": "2610.13106",
+    "title": "Scaling RNA Foundation Models through Iterative Refinement",
+    "authors": [
+      "Pengan Chen",
+      "Liang Hong",
+      "Xinyuan Liu",
+      "Han Huang",
+      "Ziqian Lin",
+      "Jiayang Chen",
+      "Yimin Fan",
+      "Jiyue Jiang",
+      "Yu Li"
+    ],
+    "date": "2026-10-09",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Science",
+      "Elastic depth"
+    ],
+    "note": "Eco-RNA: an 80M RNA foundation model whose shared core sets inference depth after training.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.13106"
+    }
+  },
+  {
+    "id": "2610.13041",
+    "title": "RAMP: Recurrent Adaptive Mixed Precision for Efficient Prefill in Recurrent-Depth Language Models",
+    "authors": [
+      "Ke Wan",
+      "Chen Chen"
+    ],
+    "date": "2026-10-09",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Mixed precision"
+    ],
+    "note": "RAMP: runs early recurrent iterations at lower precision; later ones damp the error.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.13041"
+    }
+  },
+  {
+    "id": "2610.12582",
+    "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
+    "authors": [
+      "Faisal Ladhak",
+      "Shantanu Acharya",
+      "Santiago Akle Serano",
+      "Simeng Sun",
+      "Boris Ginsburg",
+      "Krishna C Puvvada"
+    ],
+    "date": "2026-10-08",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Elastic depth"
+    ],
+    "note": "Trains looped LMs across mixed loop counts without a one-loop penalty.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.12582"
+    }
+  },
+  {
+    "id": "2610.12448",
+    "title": "One Block, Multiple Depths: Recurrent Vision Transformers with Depth-Programmed Experts",
+    "authors": [
+      "Adrian Bulat",
+      "Yassine Ouali",
+      "Georgios Tzimiropoulos"
+    ],
+    "date": "2026-10-08",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Vision"
+    ],
+    "note": "One block at every depth with depth-specific FFNs merged from a shared expert bank.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.12448"
+    }
+  },
+  {
+    "id": "2610.11472",
+    "title": "From Chain-of-Thought to Loops: Non-Autoregressive Latent Reasoning via Looped Transformers",
+    "authors": [
+      "Gerard Grau García",
+      "Arnau Padrés Masdemont",
+      "Niccolò Grillo",
+      "Jordi Ros-Giralt",
+      "Arash Behboodi",
+      "Victor Conchello Vendrell"
+    ],
+    "date": "2026-10-08",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Latent reasoning"
+    ],
+    "note": "LLoCoT: replaces left-to-right latent reasoning with a few looped refinements of a compact latent workspace.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.11472"
+    }
+  },
+  {
+    "id": "2610.10381",
+    "title": "ResidualQuant: KV Cache Quantization for Looped Transformers with 2-Bit Residuals",
+    "authors": [
+      "Heejun Kim",
+      "Junyoung Lee",
+      "SangLyul Cho",
+      "Dongsu Han",
+      "Insu Han",
+      "Sehoon Kim"
+    ],
+    "date": "2026-10-07",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization"
+    ],
+    "note": "Final-loop KV as anchor, other loops as 2-bit residuals.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.10381",
+      "github": "https://github.com/heejunkim00/ResidualQuant",
+      "project": "https://seal-kaist.github.io/projects/ResidualQuant"
+    }
+  },
+  {
+    "id": "2610.09013",
+    "title": "Enabling Dynamic Computation in Looped LMs",
+    "authors": [
+      "Aayush Mishra",
+      "Arnau Padrés Masdemont",
+      "Victor Conchello Vendrell",
+      "Jordi Ros Giralt",
+      "Arash Behboodi",
+      "Fabio Valerio Massoli"
+    ],
+    "date": "2026-10-06",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "KV cache"
+    ],
+    "note": "Ragged KV: makes early exit in Ouro-style models actually save compute.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.09013"
+    }
+  },
+  {
+    "id": "2610.07940",
+    "title": "Hybrid Latent Attention for Looped Language Models",
+    "authors": [
+      "Yuhan Chen",
+      "Siyuan Zhang",
+      "Nan Wang",
+      "Feiyang Kang",
+      "Ruoxi Jia"
+    ],
+    "date": "2026-10-06",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Exact KV for recent tokens, compact latents for older ones.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.07940"
+    }
+  },
+  {
+    "id": "2610.06833",
+    "title": "Towards Looped Models Done Right, Part II: Rethinking at Fixed Points",
+    "authors": [
+      "Benhao Huang",
+      "Chufan Shi",
+      "Junlin Chen",
+      "Shicheng Wen",
+      "Zhengzhong Liu",
+      "Eric Xing",
+      "Xuezhe Ma"
+    ],
+    "date": "2026-10-05",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Truncated BP",
+      "KV cache",
+      "Distillation"
+    ],
+    "note": "Near fixed points the path matters less: truncated backprop, terminal KV sharing, a student that prefills up to 1.79x faster, and 2x faster RL updates.",
+    "must_read": 7,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.06833",
+      "github": "https://github.com/ifm-ai/xllm-loop"
+    }
+  },
+  {
+    "id": "2610.05538",
+    "title": "LiFT: Loop Flow Transformers",
+    "authors": [
+      "Mohammad Mahdi Derakhshani",
+      "Pedro M. P. Curvo",
+      "Gertjan J. Burghouts",
+      "Jan-Willem van de Meent",
+      "Cees G. M. Snoek"
+    ],
+    "date": "2026-10-04",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Elastic depth"
+    ],
+    "note": "LiFT: a looped DiT core trained with depth-indexed straight-path targets, so it can loop past its training depth.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.05538"
+    }
+  },
+  {
+    "id": "2610.05265",
+    "title": "Loopy: Low-Bit Quantization Framework for Looped Language Models",
+    "authors": [
+      "Zeyu Li",
+      "Yipu Zhang",
+      "Jintao Cheng",
+      "Xin Li",
+      "Wei Zhnag"
+    ],
+    "date": "2026-10-04",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization"
+    ],
+    "note": "Low-bit PTQ choosing one shared rotation and scaling for the recurrent core.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.05265"
+    }
+  },
+  {
+    "id": "2610.05109",
+    "title": "LoopMoEVR: Loop-Based Degradation-Aware Mixture-of-Experts for Unified UHD Video Restoration",
+    "authors": [
+      "Yucheng Xin",
+      "Runci Bai",
+      "Yongcong Wang",
+      "Guangwei Gao",
+      "Jiao Liu",
+      "Dianjie Lu",
+      "Linwei Fan",
+      "Zhuoran Zheng"
+    ],
+    "date": "2026-10-04",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "MoE"
+    ],
+    "note": "LoopMoEVR: a looped mixture-of-experts model for unified UHD video restoration.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.05109"
+    }
+  },
+  {
+    "id": "2610.04198",
+    "title": "ALoDLM: Adaptively Looped Diffusion Language Models",
+    "authors": [
+      "Liancheng Fang",
+      "Zhuowei Li",
+      "Youngeun Kim",
+      "Tianchen Zhao",
+      "Rajat Koner",
+      "Jiaye Wu",
+      "Linghan Xu",
+      "Xuanbai Chen",
+      "Xiang Xu",
+      "Zheng Zhang",
+      "Jakub Zablocki",
+      "Nishant Sankaran",
+      "Yifan Xing"
+    ],
+    "date": "2026-10-03",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Diffusion"
+    ],
+    "note": "Inner loop per denoising step; confident tokens commit early.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.04198",
+      "github": "https://github.com/amazon-science/ALoDLM",
+      "hf": "https://huggingface.co/amazon/ALoDLM-8B",
+      "project": "https://alo-dlm.github.io"
+    }
+  },
+  {
+    "id": "2610.02383",
+    "title": "The Surprising Effectiveness of Shared Memory in Looped Transformers",
+    "authors": [
+      "Giovanni Monea",
+      "Keshav Ramji",
+      "Yousef El-Kurdi",
+      "Luis A. Lastras",
+      "Yoav Artzi",
+      "Nathan Godey",
+      "Ramón Fernandez Astudillo"
+    ],
+    "date": "2026-10-01",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Only the first recursion writes the KV cache; later ones read it.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.02383"
+    }
+  },
+  {
+    "id": "2610.02185",
+    "title": "Decoding Looped Transformers Better for (Almost) Free",
+    "authors": [
+      "Weihao Liu",
+      "Huangjie Zheng",
+      "Tianrong Chen",
+      "Rohit Dilip",
+      "Richard He Bai",
+      "Yizhu Jiao",
+      "Yuyang Wang",
+      "Ruixiang Zhang"
+    ],
+    "date": "2026-10-01",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Contrastive decoding",
+      "Training-free"
+    ],
+    "note": "LoopCD: contrasts the final loop with an earlier loop of the same model, at the cost of one extra output pass.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.02185"
+    }
+  },
+  {
+    "id": "2610.01926",
+    "title": "LAST: Looped Audio Spectrogram Transformer",
+    "authors": [
+      "Haider Al-Tahan",
+      "Sean O'Brien",
+      "Anastasia Razdaibiedina",
+      "N. Apurva Ratan Murty"
+    ],
+    "date": "2026-10-01",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "KV cache",
+      "Speech"
+    ],
+    "note": "After the first pass, only the class token is updated against cached KV.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.01926"
+    }
+  },
+  {
+    "id": "2610.01153",
+    "title": "Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts",
+    "authors": [
+      "Di He",
+      "Pengxiang Li",
+      "Da Chang",
+      "Qingyan Meng",
+      "Lu Yin",
+      "Shiwei Liu"
+    ],
+    "date": "2026-10-01",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE"
+    ],
+    "note": "LOOM: recipe for looping MoE LMs more than twice.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.01153",
+      "github": "https://github.com/hed-ucas/LOOM"
+    }
+  },
+  {
+    "id": "2610.00673",
+    "title": "Closing the Loop: Practical Training Recipes for Looped Language Models",
+    "authors": [
+      "Andrei Marchenko",
+      "Viacheslav Bezrukov",
+      "Oleg Kashurin",
+      "Inessa Fedorova",
+      "Dmitry Bocharov",
+      "Yuliana Shakhvalieva",
+      "Maria Tikhonova",
+      "Valerii Ternovskii"
+    ],
+    "date": "2026-09-30",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "From-scratch looped LM recipe at 310B tokens instead of Ouro's 7.7T.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.00673",
+      "github": "https://github.com/ai-forever/OrbitLM",
+      "hf": "https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking"
+    }
+  },
+  {
+    "id": "2610.00541",
+    "title": "Random Recursive Models",
+    "authors": [
+      "Jama Hussein Mohamud",
+      "Mirco Ravanelli"
+    ],
+    "date": "2026-09-30",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Random Recursive Model: samples one of L pooled layers at each of T recursive steps.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.00541"
+    }
+  },
+  {
+    "id": "2609.40316",
+    "title": "Scaling Laws for Looped Mixture of Experts",
+    "authors": [
+      "Yanbei Chen",
+      "Anirudh Goyal",
+      "Raghuraman Krishnamoorthi"
+    ],
+    "date": "2026-09-30",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law",
+      "MoE"
+    ],
+    "note": "Joint law over recurrence, MoE sparsity, model size and data.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.40316"
+    }
+  },
+  {
+    "id": "2609.40305",
+    "title": "Looped Diffusion Transformer",
+    "authors": [
+      "Yong Xien Chng",
+      "Tianyi Chen",
+      "Wenwen Tong",
+      "Haiwen Diao",
+      "Zhongang Cai",
+      "Lei Yang",
+      "Ziwei Liu",
+      "Lewei Lu",
+      "Dahua Lin",
+      "Gao Huang"
+    ],
+    "date": "2026-09-30",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Diffusion"
+    ],
+    "note": "Loops a shared middle group of MMDiT blocks inside each denoising step.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.40305",
+      "github": "https://github.com/OpenSenseNova/Looped-DiT"
+    }
+  },
+  {
+    "id": "2609.39277",
+    "title": "A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models",
+    "authors": [
+      "Steven Kolawole",
+      "Pearse Jim",
+      "Opegbemi M. Busoye",
+      "Glory Bagai",
+      "Virginia Smith"
+    ],
+    "date": "2026-09-30",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Compression",
+      "Analysis"
+    ],
+    "note": "Why compressed looped models collapse, across 30+ models from five families.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.39277"
+    }
+  },
+  {
+    "id": "2609.38426",
+    "title": "LoopVL: Recurrent Visual Intelligence",
+    "authors": [
+      "Zhe Qian",
+      "Ziyang Gong",
+      "Zhongxing Xu",
+      "Hehan Li",
+      "Zhonghua Wang",
+      "Hanmeng Liu",
+      "Liwei Qian",
+      "Xin Pei",
+      "Peizhi Xu",
+      "Fei Luo",
+      "Mingxuan Wang",
+      "Xue Yang",
+      "Shiwei liu",
+      "Yanbiao Ma",
+      "Junchi Yan",
+      "Jungong Han"
+    ],
+    "date": "2026-09-29",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Multimodal",
+      "Param sharing"
+    ],
+    "note": "LoopVL: a vision-language model with module-level and model-level loops, trained from scratch.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.38426"
+    }
+  },
+  {
+    "id": "2609.37818",
+    "title": "Thinking in Depth, Speaking Directly: Recurrent Latent Reasoning for Paralinguistically Grounded Spoken Dialogue",
+    "authors": [
+      "Shengbo Cai",
+      "Yuxiang Wang",
+      "Jingran Xie",
+      "Zhisheng Zhang",
+      "Shun Lei",
+      "Di Cao",
+      "Teddy Sun",
+      "Zhiyong Wu"
+    ],
+    "date": "2026-09-29",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Speech"
+    ],
+    "note": "LoopSLM: reuses a decoder block for latent reasoning in spoken dialogue instead of generating explicit CoT.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.37818"
+    }
+  },
+  {
+    "id": "2609.37432",
+    "title": "Looped Actor: Depth-Recurrent Reasoning Models for Reinforcement Learning",
+    "authors": [
+      "T. Konstantin Rusch",
+      "Tim Seyde",
+      "Jared Boyer",
+      "Zach J. Patterson",
+      "Daniela Rus"
+    ],
+    "date": "2026-09-29",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "RL",
+      "Adaptive depth"
+    ],
+    "note": "Looped Actor: depth-recurrent policies with dynamic halting for reinforcement learning.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.37432",
+      "github": "https://github.com/camail-official/LoopedActor"
+    }
+  },
+  {
+    "id": "2609.36653",
+    "title": "Scheduling Recursive Reasoning in Looped Transformers",
+    "authors": [
+      "Boyuan Wang",
+      "Chengyao Yu",
+      "Jiaxi Ren",
+      "Hongxin Wei",
+      "Bingyi Jing",
+      "Yuxin Tao"
+    ],
+    "date": "2026-09-29",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Scheduling"
+    ],
+    "note": "TAPS: online step-size scheduler, no retraining.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.36653"
+    }
+  },
+  {
+    "id": "2609.36108",
+    "title": "LoopICL: Looping a single transformer block to solve tabular tasks",
+    "authors": [
+      "Amir Rezaei Balef",
+      "Katharina Eggensperger"
+    ],
+    "date": "2026-09-28",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Early exit",
+      "Tabular"
+    ],
+    "note": "Single looped block with a learned exit gate for tabular ICL.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.36108",
+      "github": "https://github.com/amirbalef/loopicl"
+    }
+  },
+  {
+    "id": "2609.35751",
+    "title": "How to Loop MoE: Flatten the Experts, Untie the Attention",
+    "authors": [
+      "Shouren Wang",
+      "Chuang Ma",
+      "Mohsen Hariri",
+      "Debargha Ganguly",
+      "Wang Yang",
+      "Xiaoqing Tong",
+      "Qianying Liu",
+      "Xiaotian Han",
+      "Vipin Chaudhary"
+    ],
+    "date": "2026-09-28",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE"
+    ],
+    "note": "Foil: fewer expert layers with more experts each, per-pass attention, shared experts and routers.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.35751",
+      "github": "https://github.com/SR-A-W/how-to-loop-moe"
+    }
+  },
+  {
+    "id": "2609.35748",
+    "title": "Improving Test-Time Scaling with Adaptive Looped Transformers",
+    "authors": [
+      "Yichen You",
+      "Tianyu Fu",
+      "Aosong Feng",
+      "Xingtai Lv",
+      "Xuefei Ning",
+      "Ning Ding",
+      "Yu Wang"
+    ],
+    "date": "2026-09-28",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth",
+      "Test-time scaling"
+    ],
+    "note": "TaH2: measures accuracy gain per doubling of decoding FLOPs and post-trains for it.",
+    "must_read": 6,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.35748",
+      "github": "https://github.com/thu-nics/TaH"
+    }
+  },
+  {
+    "id": "2609.34538",
+    "title": "Shallow Queries, Mature Values: Depth-Asynchronous Self-Speculation for Looped Transformers",
+    "authors": [
+      "Guanghao Li",
+      "Zihan Su",
+      "Hao Yu",
+      "Jinyang Jiang",
+      "Tao Ren",
+      "Zehao Li",
+      "Feng Lu",
+      "Ming Tang",
+      "Chun Yuan"
+    ],
+    "date": "2026-09-28",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Exploits queries and keys converging earlier than values.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.34538"
+    }
+  },
+  {
+    "id": "2609.34488",
+    "title": "FlexLoop: Depth-Elastic Looped Policies for Adaptive Test-Time Computation in Deep RL",
+    "authors": [
+      "Xun Wang",
+      "Ruishuo Chen",
+      "Yu Chen",
+      "Zhuoran Li",
+      "Longbo Huang"
+    ],
+    "date": "2026-09-28",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "RL",
+      "Elastic depth"
+    ],
+    "note": "FlexLoop: makes looped RL policies reliable across recurrent depths for adjustable test-time compute.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.34488"
+    }
+  },
+  {
+    "id": "2610.08830",
+    "title": "MoR-MLLM: Mixture of Recursions for Efficient Multimodal Large Language Models",
+    "authors": [
+      "Pengcheng Zheng",
+      "Chaoning Zhang",
+      "Jiaxin Yan",
+      "Sihan Cao",
+      "Jianwei Zhang",
+      "Xudong Wang",
+      "Jiaquan Zhang",
+      "Jewon Lee",
+      "Tae-Ho Kim",
+      "Yang Yang",
+      "Heng Tao Shen"
+    ],
+    "date": "2026-09-27",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Token-level depth",
+      "Multimodal"
+    ],
+    "note": "Replaces grouped middle layers of a Phi-2 MLLM with routed recursive blocks.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.08830"
+    }
+  },
+  {
+    "id": "2609.33306",
+    "title": "LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking",
+    "authors": [
+      "Liang Peng",
+      "Chenxiao Li",
+      "Libo Zhang",
+      "Xingping Dong",
+      "Heng Fan"
+    ],
+    "date": "2026-09-27",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Vision"
+    ],
+    "note": "Parameter-efficient tracking with shared looped blocks.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.33306"
+    }
+  },
+  {
+    "id": "2609.30820",
+    "title": "Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness",
+    "authors": [
+      "Nux Li"
+    ],
+    "date": "2026-09-25",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization",
+      "Analysis"
+    ],
+    "note": "Two PTQ failure modes: feedback exposure and calibration blindness.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.30820"
+    }
+  },
+  {
+    "id": "2609.29812",
+    "title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+    "authors": [
+      "Wanqi Yang",
+      "Shiwei Liu"
+    ],
+    "date": "2026-09-24",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization"
+    ],
+    "note": "Training-free token-sparse updates, loop-aware sparse attention and KV-residual quantization.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.29812",
+      "github": "https://github.com/Superone77/FlashLoop",
+      "project": "https://superone77.github.io/FlashLoop/"
+    }
+  },
+  {
+    "id": "2609.29768",
+    "title": "Depth through recurrence: Looped transformers for flow-matching TTS",
+    "authors": [
+      "Jiabao Ai",
+      "Peng Han",
+      "Yuchen Song",
+      "Zhengjun Yue"
+    ],
+    "date": "2026-09-24",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Speech"
+    ],
+    "note": "Nine blocks applied twice: 47% fewer parameters for flow-matching TTS.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.29768",
+      "project": "https://jiabaoai67.github.io/loop-f5/"
+    }
+  },
+  {
+    "id": "2609.27373",
+    "title": "Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models",
+    "authors": [
+      "Ke Wan",
+      "Chen Chen"
+    ],
+    "date": "2026-09-23",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "WISE: attention support stabilizes before hidden states; training-free working-set inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.27373",
+      "github": "https://github.com/tbn5pj/WISE_code"
+    }
+  },
+  {
+    "id": "2609.25778",
+    "title": "Statistical Gains from Looped Estimation under Parameter Budgets",
+    "authors": [
+      "Xinyu Tian",
+      "Xiaotong Shen"
+    ],
+    "date": "2026-09-22",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Theory"
+    ],
+    "note": "Risk bounds for looped estimation under a parameter budget.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.25778"
+    }
+  },
+  {
+    "id": "2609.23033",
+    "title": "WaveFront Decoding: Parallelized Self-Speculative Decoding for Looped Language Models",
+    "authors": [
+      "Hyeongju Ha",
+      "Jae-Joon Kim"
+    ],
+    "date": "2026-09-19",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Parallel loops"
+    ],
+    "note": "Batches tokens at different positions and recurrence depths.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.23033",
+      "github": "https://github.com/summerbro-hhj/wavefront-decoding"
+    }
+  },
+  {
+    "id": "2609.19818",
+    "title": "CoReLoop: Parameter-Efficient Controlled Recurrent Refinement for Audio Deepfake Detection",
+    "authors": [
+      "Kunyu Feng",
+      "Yuxiang Wang",
+      "Li Wang",
+      "Wan Lin",
+      "Zhizheng Wu"
+    ],
+    "date": "2026-09-17",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Speech",
+      "Retrofit"
+    ],
+    "note": "CoReLoop: controlled recurrent refinement on a frozen SSL deepfake detector.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.19818"
+    }
+  },
+  {
+    "id": "2609.19107",
+    "title": "How Model Growth, Recursion, and Boundary Operators Influence Scaling Exponents",
+    "authors": [
+      "Zixi Chen",
+      "Akshay Vegesna",
+      "Samip Dahal",
+      "Andrew Gordon Wilson"
+    ],
+    "date": "2026-09-16",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law"
+    ],
+    "note": "How growth, recursion and boundary operators move the scaling exponent.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.19107",
+      "github": "https://github.com/qlabs-eng/scaling-exponents"
+    }
+  },
+  {
+    "id": "2609.17184",
+    "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+    "authors": [
+      "SangLyul Cho",
+      "Langqing Cui",
+      "Sehoon Kim",
+      "Dongsu Han",
+      "Insu Han"
+    ],
+    "date": "2026-09-15",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Training-free pipelined self-speculation from intermediate loop states.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.17184",
+      "github": "https://github.com/kaist-flexml-lab/loopspec",
+      "project": "https://langq1225.github.io/loopspec/"
+    }
+  },
+  {
+    "id": "2609.15160",
+    "title": "T-LoopFormer: Token-Level Elastic-Depth Looped Transformers with Dynamic Routing",
+    "authors": [
+      "Mingqian Yu",
+      "Wenpeng Zhang",
+      "Shaobo Cui",
+      "Peilin Zhao"
+    ],
+    "date": "2026-09-14",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth",
+      "KV cache"
+    ],
+    "note": "Per-token recursion depth with recursion-wise KV caches.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.15160",
+      "github": "https://github.com/YuMingQian1234/T-LoopFormer"
+    }
+  },
+  {
+    "id": "2609.11516",
+    "title": "LoopVAE: Recurrent Depth Across Scales for Visual Tokenization",
+    "authors": [
+      "Zhiying Lu"
+    ],
+    "date": "2026-09-10",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Param sharing"
+    ],
+    "note": "LoopVAE: a shared core reused within and across scales; about 65% fewer parameters than reference VAEs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.11516"
+    }
+  },
+  {
+    "id": "2609.09691",
+    "title": "Looped GPT-BERT: Trading Parameters for Computation in Small Language Modeling",
+    "authors": [
+      "Tingshuo Fan",
+      "Hongtao Mu",
+      "Tianyu Zhou",
+      "Hansen Liu",
+      "Tao Ji"
+    ],
+    "date": "2026-09-09",
+    "venue": "Second BabyLM Workshop 2026",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Four layers traversed twelve times; trades parameters for computation in small LMs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.09691",
+      "github": "https://github.com/Survivor613/BabyLM-2026",
+      "hf": "https://huggingface.co/Survivor613/BabyLM2026-Strict-Small-looped_GPT-BERT"
+    }
+  },
+  {
+    "id": "2609.03379",
+    "title": "RecurTrace: Adaptive Latent Reasoning with Loop-Time Memory",
+    "authors": [
+      "Yuxiang Wang",
+      "Kunyu Feng",
+      "Yingda Shen",
+      "Haoning Xu",
+      "Junyu Wang",
+      "Zhizheng Wu"
+    ],
+    "date": "2026-09-03",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth"
+    ],
+    "note": "Loop-time attention with oracle-distilled halting on a weight-tied Qwen3 block.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.03379",
+      "github": "https://github.com/JensenYX/RecurTrace"
+    }
+  },
+  {
+    "id": "2609.01343",
+    "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+    "authors": [
+      "Shaowen Wang",
+      "Ge Zhang",
+      "Kairong Luo",
+      "Yuhao Wu",
+      "Shaofan Liu",
+      "Jiaheng Liu",
+      "Wenhao Huang",
+      "Shen Yan",
+      "Jian Li"
+    ],
+    "date": "2026-09-01",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law",
+      "MoE"
+    ],
+    "note": "Compute-matched MoE that applies its middle half twice.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.01343"
+    }
+  },
+  {
+    "id": "2608.29160",
+    "title": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
+    "authors": [
+      "Yuanyi Yan",
+      "Xinzhe Rao",
+      "Canyu Shen",
+      "Yang Chen",
+      "Yunlu Chen",
+      "Meng Tang",
+      "Teng Long",
+      "Vincent Tao Hu"
+    ],
+    "date": "2026-08-29",
+    "venue": "AAAI 2027",
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Training-free"
+    ],
+    "note": "Training-free looping inside a frozen flow-matching denoiser, choosing which tokens, layers and timesteps get repeated updates.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.29160"
+    }
+  },
+  {
+    "id": "2608.26973",
+    "title": "Squeezing More from Limited Data with Recursive Transformers",
+    "authors": [
+      "Serdar Gülbahar",
+      "Lukas Edman",
+      "Alexander Fraser"
+    ],
+    "date": "2026-08-27",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "One causal block reused at fixed depth with factorized embeddings.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.26973",
+      "github": "https://github.com/serdardoesml/recursive-lm"
+    }
+  },
+  {
+    "id": "2608.18230",
+    "title": "Allocating Recurrent Compute in Looped Language Models",
+    "authors": [
+      "Ruhai Lin",
+      "Yiyang Guo",
+      "Rui-Jie Zhu",
+      "Hao Ye",
+      "Jason K. Eshraghian"
+    ],
+    "date": "2026-08-18",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Compute allocation"
+    ],
+    "note": "Loops the token mixer but runs the dense FFN once per block.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.18230"
+    }
+  },
+  {
+    "id": "2608.15062",
+    "title": "Gated Recurrent Transformers: Expressive Depth through Recurrent Modulation",
+    "authors": [
+      "Amr Hegazy",
+      "Amr Alanwar",
+      "Mostafa Elhoushi"
+    ],
+    "date": "2026-08-15",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Prelude, gated shared core and coda; a light update gate modulates each recurrence.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.15062",
+      "github": "https://github.com/Amr-Hegazy1/gated-recurrent-transformer",
+      "hf": "https://huggingface.co/collections/Amr-Hegazy/gated-recurrent-transformer-grt"
+    }
+  },
+  {
+    "id": "2608.13987",
+    "title": "Nanbeige4.2-3B on Apple Silicon: Fixing Deployment Bugs and Decreasing Looped Transformer Memory Overhead",
+    "authors": [
+      "John T. Halloran"
+    ],
+    "date": "2026-08-14",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Edge",
+      "Memory"
+    ],
+    "note": "Deployment fixes and lower looped-model memory overhead for Nanbeige4.2-3B on Apple Silicon.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.13987",
+      "github": "https://github.com/johnhalloran321/Nanbeige4.2-3B-mps-fix"
+    }
+  },
+  {
+    "id": "2608.13517",
+    "title": "Mimir: A Sub-2B Hierarchical Reasoning Model Trained on Permissible Data Punches Above Its Weight Class",
+    "authors": [
+      "Peter Schneider-Kamp",
+      "Jacob Nielsen",
+      "Gianluca Barmina",
+      "Danial Namazifard",
+      "Annemette Brok Pirchert",
+      "Kenneth Enevoldsen",
+      "Lukas Galke Poech"
+    ],
+    "date": "2026-08-13",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Mimir: a 1.78B HRM-Text recurrent-depth model trained from scratch on permissible data.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.13517"
+    }
+  },
+  {
+    "id": "2608.13141",
+    "title": "MergeOver: Post-Training Token Merging for Recursive Vision Transformers",
+    "authors": [
+      "Junseo Kim",
+      "Uraz Odyurt",
+      "Amirreza Yousefzadeh"
+    ],
+    "date": "2026-08-13",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Token merging",
+      "Vision"
+    ],
+    "note": "Post-training token merging for a weight-shared recursive ViT.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.13141"
+    }
+  },
+  {
+    "id": "2608.09444",
+    "title": "Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching",
+    "authors": [
+      "Kristian Schwethelm",
+      "Daniel Rueckert",
+      "Georgios Kaissis"
+    ],
+    "date": "2026-08-10",
+    "venue": null,
+    "category": "serving",
+    "tags": [
+      "Batching"
+    ],
+    "note": "Continuous depth batching for adaptive-depth looped LMs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.09444",
+      "github": "https://github.com/InferMatrixLab/vllm-rlt/tree/vllm-rlt-plugin2"
+    }
+  },
+  {
+    "id": "2608.04879",
+    "title": "Training Crossroads for Recurrent Vision Transformers: Recurrence, Neural ODEs, and Deep Supervision",
+    "authors": [
+      "Grzegorz Gruszczynski",
+      "Pawel Olszowiec",
+      "Michal Byra",
+      "Grzegorz Stefanski",
+      "Alberto Presta"
+    ],
+    "date": "2026-08-05",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Cost analysis"
+    ],
+    "note": "Compares recurrence, neural-ODE training and deep supervision for a single-block recurrent ViT at matched FLOPs and memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.04879"
+    }
+  },
+  {
+    "id": "2608.11233",
+    "title": "Retrofitting Recurrent Depth into a Pretrained Language Model: Installation, Extrapolation, Transfer, and Retention at Two Parameter Budgets",
+    "authors": [
+      "Mark Shapiro"
+    ],
+    "date": "2026-07-31",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit"
+    ],
+    "note": "Installs a weight-tied middle block in Qwen2.5-0.5B at two parameter budgets.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2608.11233",
+      "github": "https://github.com/mshapiro123/recurrent-qwen-svgd"
+    }
+  },
+  {
+    "id": "2607.22083",
+    "title": "Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model",
+    "authors": [
+      "Chen Yang",
+      "Chengrui Huang",
+      "Fufeng Lan",
+      "Hanhui Chen",
+      "Hao Zhou",
+      "Huatong Song",
+      "Jiaqi Cao",
+      "Jiaying Zhu",
+      "Jinlin Niu",
+      "Kai Wang",
+      "Lisheng Huang",
+      "Qiliang Liang",
+      "Ran Le",
+      "Ruixiang Feng",
+      "Shuang Sun",
+      "Tao Gu",
+      "Tao Zhang",
+      "Tianyu Luo",
+      "Yang Song",
+      "Yun Xing",
+      "Yuntao Wen",
+      "Ziyao Xu",
+      "Zongchao Chen",
+      "Zongqiang Li"
+    ],
+    "date": "2026-07-24",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "3B agentic model pretrained from scratch on 28T tokens with a looped Transformer that reuses its layer stack.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.22083",
+      "hf": "https://huggingface.co/Nanbeige/Nanbeige4.2-3B"
+    }
+  },
+  {
+    "id": "2607.16051",
+    "title": "Loop the Loopies!",
+    "authors": [
+      "Zitian Gao",
+      "Yilong Chen",
+      "Yihao Xiao",
+      "Xinyu Yang",
+      "Ran Tao",
+      "Joey Zhou",
+      "Bryan Dai"
+    ],
+    "date": "2026-07-17",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "MoE",
+      "Cost analysis"
+    ],
+    "note": "Looped MoE series against compute-matched vanilla baselines.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.16051"
+    }
+  },
+  {
+    "id": "2607.15456",
+    "title": "Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers",
+    "authors": [
+      "James O' Neill",
+      "Fergal Reid"
+    ],
+    "date": "2026-07-16",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "Cross-loop KV compression from low-rank recurrence structure.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.15456"
+    }
+  },
+  {
+    "id": "2607.14427",
+    "title": "Per-Token Fixed-Point Convergence in Depth-Recurrent Transformers",
+    "authors": [
+      "Joe Logan"
+    ],
+    "date": "2026-07-15",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth",
+      "Analysis"
+    ],
+    "note": "Per-token convergence as an exit signal; reports a wall-clock bracket, not a realized speedup.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.14427",
+      "github": "https://github.com/jlognn/depth-recurrent-convergence"
+    }
+  },
+  {
+    "id": "2607.20519",
+    "title": "Adaptive Depth in Looped Transformers: Diagnosing Learned Halting Gates and Trajectory Readouts",
+    "authors": [
+      "Andrei Cristian Popescu",
+      "Haitz Sáez de Ocáriz Borde",
+      "Pietro Liò"
+    ],
+    "date": "2026-07-08",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Analysis"
+    ],
+    "note": "Diagnoses what learned halting gates actually learn.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.20519"
+    }
+  },
+  {
+    "id": "polymorphic-universal-transformer",
+    "title": "Polymorphic Universal Transformer",
+    "authors": [
+      "Yilong Chen",
+      "Zitian Gao",
+      "Yihao Xiao",
+      "Jason Klein Liu",
+      "Xinyu Yang",
+      "Yifan Luo",
+      "Haoming Luo",
+      "Zhengmao Ye",
+      "Tingwen Liu",
+      "Ran Tao",
+      "Bryan Dai"
+    ],
+    "date": "2026-07-02",
+    "venue": "ACL 2026",
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth"
+    ],
+    "note": "Conditional sparse subspaces and uncertainty-aware depth scheduling.",
+    "links": {
+      "paper": "https://aclanthology.org/2026.acl-long.1809/",
+      "openreview": "https://openreview.net/forum?id=oNM8WcHyRo"
+    }
+  },
+  {
+    "id": "2607.00774",
+    "title": "Soft Mixture-of-Recursions: Going Deeper with Recursive Vision Transformers",
+    "authors": [
+      "Sang In Lee",
+      "Jihun Park"
+    ],
+    "date": "2026-07-01",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Token-level depth",
+      "Vision"
+    ],
+    "note": "Token-wise soft mixtures over recursion depths in a recursive ViT.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.00774"
+    }
+  },
+  {
+    "id": "2606.31796",
+    "title": "CHERRY: Compressed Hierarchical Experts with Recurrent Representational Yield",
+    "authors": [
+      "Dohyeon Kwon",
+      "Youngjin Park"
+    ],
+    "date": "2026-06-30",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Compression"
+    ],
+    "note": "Compresses 48 layers to 6 and restores depth by recurrent unrolling.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.31796"
+    }
+  },
+  {
+    "id": "2606.31779",
+    "title": "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers",
+    "authors": [
+      "Ying Fan",
+      "Anej Svete",
+      "Kangwook Lee"
+    ],
+    "date": "2026-06-30",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Latent reasoning"
+    ],
+    "note": "LOTUS: looped transformers for latent chain-of-thought, replacing decoded reasoning tokens with recurrent hidden-state computation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.31779",
+      "github": "https://github.com/yingfan-bot/lotus"
+    }
+  },
+  {
+    "id": "2606.29983",
+    "title": "Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping",
+    "authors": [
+      "Hsun-Yu Kuo",
+      "El Mahdi Chayti",
+      "Patrik Reizinger",
+      "Wieland Brendel",
+      "Martin Jaggi"
+    ],
+    "date": "2026-06-29",
+    "venue": "NeurIPS 2026",
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Learned stochastic stopping; argues when to stop is a training-time design choice.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.29983",
+      "github": "https://github.com/Hsun-Yu/looped_stopping"
+    }
+  },
+  {
+    "id": "2607.16237",
+    "title": "Quantizing Recursive Reasoning Models",
+    "authors": [
+      "Thorir Mar Ingolfsson",
+      "Wajeeha Tahir",
+      "Anna Tegon",
+      "Lionnus Kesting",
+      "Gamze İslamoğlu",
+      "Luca Benini"
+    ],
+    "date": "2026-06-25",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization"
+    ],
+    "note": "Quantization error accumulates at every recursive step.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2607.16237"
+    }
+  },
+  {
+    "id": "2606.26488",
+    "title": "What Survives When You Compress a Recursive Reasoner for the Edge?",
+    "authors": [
+      "Pearse Jim",
+      "Steven Kolawole",
+      "Opegbemi Matthias Busoye",
+      "Glory Bagai",
+      "Virginia Smith"
+    ],
+    "date": "2026-06-25",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Compression",
+      "Negative result"
+    ],
+    "note": "Naive INT4, pruning and distillation keep cell accuracy but collapse puzzle accuracy in TRM/HRM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.26488"
+    }
+  },
+  {
+    "id": "2606.18208",
+    "title": "Looped World Models",
+    "authors": [
+      "Hongyuan Adam Lu",
+      "Z. L. Victor Wei",
+      "Qun Zhang",
+      "Jinrui Zeng",
+      "Bowen Cao",
+      "Lingwei Meng",
+      "Mocheng Li",
+      "Zezhong Wang",
+      "Haonan Yin",
+      "Naifu Xue",
+      "Minyu Chen",
+      "Cenyuan Zhang",
+      "Zefan Zhang",
+      "Hao Wei",
+      "Jiawei Zhou",
+      "Haoran Xu",
+      "Hao Yang",
+      "Ronglai Zuo",
+      "Tongda Xu",
+      "Yonghao Li",
+      "Jian Chen",
+      "Hebin Wang",
+      "Zeyu Gao",
+      "Yang Li",
+      "Wei Zhao",
+      "Qimin Zhong",
+      "Siqi Liu",
+      "Yumeng Zhang",
+      "Leyan Cui",
+      "Zhangyu Wang",
+      "Wai Lam"
+    ],
+    "date": "2026-06-16",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Embodied",
+      "Adaptive depth"
+    ],
+    "note": "LoopWM: a parameter-shared block refines latent environment states with adaptive depth; up to 100x parameter efficiency.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.18208"
+    }
+  },
+  {
+    "id": "2606.18206",
+    "title": "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
+    "authors": [
+      "Sajad Movahedi",
+      "Vera Milovanović",
+      "Shlomo Libo Feigin",
+      "Alexander Theus",
+      "Thomas Hofmann",
+      "Valentina Boeva",
+      "T. Konstantin Rusch",
+      "Antonio Orvieto"
+    ],
+    "date": "2026-06-16",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Fixed-point convergence as the halting signal.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.18206",
+      "github": "https://github.com/nilskiKonjIzDunava/fprm",
+      "hf": "https://huggingface.co/fixed-point-reasoners/fprm"
+    }
+  },
+  {
+    "id": "2606.18023",
+    "title": "LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling",
+    "authors": [
+      "Jian Yang",
+      "Shawn Guo",
+      "Wei Zhang",
+      "Tianyu Zheng",
+      "Yaxin Du",
+      "Haau-Sing Li",
+      "Jiajun Wu",
+      "Yue Song",
+      "Yan Xing",
+      "Qingsong Cai",
+      "Zelong Huang",
+      "Chuan Hao",
+      "Ran Tao",
+      "Xianglong Liu",
+      "Wayne Xin Zhao",
+      "Mingjie Tang",
+      "Weifeng Lv",
+      "Ming Zhou",
+      "Bryan Dai"
+    ],
+    "date": "2026-06-16",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Parallel loops"
+    ],
+    "note": "Loop-count selection in PLT coder models; two loops carry most of the gain.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.18023",
+      "hf": "https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2",
+      "github": "https://github.com/CSJianYang/LoopCoder"
+    }
+  },
+  {
+    "id": "2606.18022",
+    "title": "Recursive Scaling in Masked Diffusion Models",
+    "authors": [
+      "Alba Carballo-Castro",
+      "Julianna Piskorz",
+      "Paulius Rauba",
+      "Mihaela van der Schaar",
+      "Pascal Frossard"
+    ],
+    "date": "2026-06-16",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Param sharing"
+    ],
+    "note": "R-MDM: a shared denoiser applied L times per step matches larger non-recursive models at matched FLOPs and needs fewer denoising steps.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.18022"
+    }
+  },
+  {
+    "id": "2606.09357",
+    "title": "Rethinking Depth: A study of the Recursive-Transformer for Speech Recognition",
+    "authors": [
+      "Thomas Rolland",
+      "Carlos Carvalho",
+      "Alberto Abad"
+    ],
+    "date": "2026-06-08",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Speech"
+    ],
+    "note": "Study of layer-sharing encoders for speech recognition.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.09357"
+    }
+  },
+  {
+    "id": "2606.08357",
+    "title": "Forward-Free Diffusion Language Models with BPTT-Free Looped Refinement",
+    "authors": [
+      "Haotian Sun",
+      "Rushi Qiang",
+      "Yuqian Zheng",
+      "Bo Dai"
+    ],
+    "date": "2026-06-06",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Diffusion",
+      "Truncated BP"
+    ],
+    "note": "FReDA: a forward-free diffusion LM trained with looped refinement that avoids backprop through time.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.08357"
+    }
+  },
+  {
+    "id": "edge-recvit-efficient-vision-transformer-via-semantic-refined-dynamic-recursion",
+    "title": "Edge-RecViT: Efficient Vision Transformer via Semantic-Refined Dynamic Recursion",
+    "authors": [
+      "YiZhou Li",
+      "Jinyi Xu",
+      "Mingyu Yin",
+      "Xianyi Zhao"
+    ],
+    "date": "2026-06-05",
+    "venue": "CVPR 2026",
+    "category": "beyond",
+    "tags": [
+      "Token-level depth",
+      "Vision"
+    ],
+    "note": "Edge-aware token ranker allocates per-token recursion depth.",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Edge-RecViT_Efficient_Vision_Transformer_via_Semantic-Refined_Dynamic_Recursion_CVPR_2026_paper.html",
+      "github": "https://github.com/RicardoLee510520/Edge-RecViT"
+    }
+  },
+  {
+    "id": "2606.06574",
+    "title": "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs",
+    "authors": [
+      "Ziyue Li",
+      "Yang Li",
+      "Tianyi Zhou"
+    ],
+    "date": "2026-06-04",
+    "venue": "ICML 2026",
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Adaptive depth"
+    ],
+    "note": "Learns input-specific programs that skip or repeat pretrained layers.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.06574",
+      "openreview": "https://openreview.net/forum?id=pl10b6EQAN",
+      "github": "https://github.com/tianyi-lab/PoLar"
+    }
+  },
+  {
+    "id": "2606.04678",
+    "title": "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers",
+    "authors": [
+      "Yacouba Kaloga",
+      "Shashi Kumar",
+      "Shakeel A. Sheikh",
+      "Driss Khalil",
+      "Petr Motlicek",
+      "Ina Kodrasi"
+    ],
+    "date": "2026-06-03",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Test-time scaling",
+      "Speech"
+    ],
+    "note": "Depth-conditioned looped ASR encoder.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.04678",
+      "github": "https://github.com/idiap/LARM"
+    }
+  },
+  {
+    "id": "2606.04438",
+    "title": "LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling",
+    "authors": [
+      "Wenkai Chen",
+      "Tianshu Li",
+      "Wenyong Huang",
+      "Yichun Yin",
+      "Lifeng Shang",
+      "Chengwei Qin"
+    ],
+    "date": "2026-06-03",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE"
+    ],
+    "note": "Looped MoE LM with iteration-conditioned modulation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.04438"
+    }
+  },
+  {
+    "id": "2606.01495",
+    "title": "CART: Context-Anchored Recurrent Transformer -- A Parameter-Efficient Architecture with Learned Stability",
+    "authors": [
+      "Chad A. Capps"
+    ],
+    "date": "2026-05-31",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Negative result"
+    ],
+    "note": "Single shared core anchored to precomputed KV; mostly negative result at parameter parity.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.01495",
+      "github": "https://github.com/ccapps42/CART"
+    }
+  },
+  {
+    "id": "2605.31215",
+    "title": "Fixed-Point Masked Generative Modeling",
+    "authors": [
+      "Andrea Miele",
+      "Yiming Qin",
+      "Alba Carballo-Castro",
+      "Justin Deschenaux",
+      "Pascal Frossard"
+    ],
+    "date": "2026-05-29",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Diffusion"
+    ],
+    "note": "Fixed-point solver over shared attention layers with solver-state reuse.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.31215",
+      "github": "https://github.com/andreamiele/fp-mgm"
+    }
+  },
+  {
+    "id": "2605.30215",
+    "title": "Déjà View: Looping Transformers for Multi-View 3D Reconstruction",
+    "authors": [
+      "Alessandro Burzio",
+      "Tobias Fischer",
+      "Sven Elflein",
+      "Qunjie Zhou",
+      "Riccardo de Lutio",
+      "Jiawei Ren",
+      "Jiahui Huang",
+      "Shengyu Huang",
+      "Marc Pollefeys",
+      "Laura Leal-Taixé",
+      "Zan Gojcic",
+      "Haithem Turki"
+    ],
+    "date": "2026-05-28",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Elastic depth",
+      "Vision"
+    ],
+    "note": "One looped block for multi-view 3D reconstruction with a tunable loop count.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.30215",
+      "github": "https://github.com/nv-tlabs/dvlt",
+      "project": "https://research.nvidia.com/labs/dvl/projects/dvlt/"
+    }
+  },
+  {
+    "id": "2605.30202",
+    "title": "A Dual-Path Architecture for Scaling Compute and Capacity in LLMs",
+    "authors": [
+      "Markus Frey",
+      "Behzad Shomali",
+      "Joachim Koehler",
+      "Mehdi Ali"
+    ],
+    "date": "2026-05-28",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Cost analysis"
+    ],
+    "note": "Dual-path block: a deep sublayer re-applied K times next to a wide sublayer, separating compute from capacity at fixed FLOPs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.30202"
+    }
+  },
+  {
+    "id": "2606.00114",
+    "title": "Recursive Vision Transformer with Dynamic Depth and Width Adjustment for Resource-Efficient Image Semantic Communication",
+    "authors": [
+      "Zhilong Zhang",
+      "Xinhui Zhang",
+      "Gongyu Jin",
+      "Sihua Wang",
+      "Danpu Liu",
+      "Changchuan Yin"
+    ],
+    "date": "2026-05-27",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Vision"
+    ],
+    "note": "Recursive ViT with dynamic depth and width for semantic communication.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2606.00114"
+    }
+  },
+  {
+    "id": "2605.26106",
+    "title": "Looped Diffusion Language Models",
+    "authors": [
+      "Sanghyun Lee",
+      "Chunsan Hong",
+      "Seungryong Kim",
+      "Jonghyun Lee",
+      "Jongho Park",
+      "Dongmin Park"
+    ],
+    "date": "2026-05-25",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Training cost"
+    ],
+    "note": "LoopMDM: looping early-middle layers of a masked diffusion LM improves training efficiency and gives a loop-count knob at inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.26106"
+    }
+  },
+  {
+    "id": "2605.23872",
+    "title": "Training-Free Looped Transformers",
+    "authors": [
+      "Lizhang Chen",
+      "Jonathan Li",
+      "Chen Liang",
+      "Ni Lao",
+      "Qiang Liu"
+    ],
+    "date": "2026-05-22",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Training-free"
+    ],
+    "note": "Inference-time wrapper loops a mid-stack block of a frozen checkpoint.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.23872"
+    }
+  },
+  {
+    "id": "2605.20670",
+    "title": "LT2: Linear-Time Looped Transformers",
+    "authors": [
+      "Chunyuan Deng",
+      "Yizhe Zhang",
+      "Rui-Jie Zhu",
+      "Yuanyuan Xu",
+      "Jiarui Liu",
+      "T. S. Eugene Ng",
+      "Hanjie Chen"
+    ],
+    "date": "2026-05-20",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Linear attention",
+      "Memory"
+    ],
+    "note": "Looped Transformers with linear or sparse attention so each loop costs linear time.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.20670",
+      "github": "https://github.com/chili-lab/LT2",
+      "hf": "https://huggingface.co/chili-lab/Ouro-hybrid-1.4B"
+    }
+  },
+  {
+    "id": "2605.20613",
+    "title": "HRM-Text: Efficient Pretraining Beyond Scaling",
+    "authors": [
+      "Guan Wang",
+      "Changling Liu",
+      "Chenyu Wang",
+      "Cai Zhou",
+      "Yuhao Sun",
+      "Yifei Wu",
+      "Shuai Zhen",
+      "Luca Scimeca",
+      "Yasin Abbasi Yadkori"
+    ],
+    "date": "2026-05-20",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Training cost"
+    ],
+    "note": "1B hierarchical recurrent LM aimed at cheaper pretraining.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.20613",
+      "github": "https://github.com/sapientinc/HRM-Text",
+      "hf": "https://huggingface.co/sapientinc/HRM-Text-1B"
+    }
+  },
+  {
+    "id": "2605.12466",
+    "title": "Solve the Loop: Attractor Models for Language and Reasoning",
+    "authors": [
+      "Jacob Fein-Ashley",
+      "Paria Rashidinejad"
+    ],
+    "date": "2026-05-12",
+    "venue": "FoGen Workshop @ ICML 2026",
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Fixed-point attractor module trained with implicit differentiation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.12466",
+      "openreview": "https://openreview.net/forum?id=AlZtpLVXKf",
+      "github": "https://github.com/jacobfa/Attractor",
+      "project": "https://attractor-models.github.io/",
+      "hf": "https://huggingface.co/jacobfa1/attractor-770m"
+    }
+  },
+  {
+    "id": "2605.10661",
+    "title": "Investigating Single-Block Recurrence in Vision Transformers for Image Recognition",
+    "authors": [
+      "Michal Byra",
+      "Pawel Olszowiec",
+      "Grzegorz Stefanski",
+      "Grzegorz Gruszczynski",
+      "Alberto Presta"
+    ],
+    "date": "2026-05-11",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Vision"
+    ],
+    "note": "One wide recurrent block recovers much of ViT depth performance.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.10661"
+    }
+  },
+  {
+    "id": "2605.09948",
+    "title": "LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models",
+    "authors": [
+      "Boyang Shen",
+      "Kaixiang Yang",
+      "Hao Wang",
+      "Qiuyu Yu",
+      "Qiang Xie",
+      "Qiang Li",
+      "Zhiwei Wang"
+    ],
+    "date": "2026-05-11",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Early exit",
+      "Embodied"
+    ],
+    "note": "VLA with a learned sufficiency exit: 45% fewer parameters, up to 1.7x throughput.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.09948"
+    }
+  },
+  {
+    "id": "2605.11011",
+    "title": "LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models",
+    "authors": [
+      "Taekhyun Park",
+      "Yongjae Lee",
+      "Dohee Kim",
+      "Hyerim Bae"
+    ],
+    "date": "2026-05-10",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit"
+    ],
+    "note": "Recasts pretrained LLMs as looped latent-refinement models without recurrent pretraining.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.11011",
+      "project": "https://thrillcrazyer.github.io/LoopUS",
+      "github": "https://github.com/Thrillcrazyer/LoopUS",
+      "hf": "https://huggingface.co/Thrillcrazyer/Qwen3_1.7B_LoopUS"
+    }
+  },
+  {
+    "id": "2605.09165",
+    "title": "Sparse Layers are Critical to Scaling Looped Language Models",
+    "authors": [
+      "Ryan Lee",
+      "Jacob Biloki",
+      "Edward J. Hu",
+      "Jonathan May"
+    ],
+    "date": "2026-05-09",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "MoE",
+      "Scaling law"
+    ],
+    "note": "Sparse MoE layers let looped LMs scale better than dense looped ones.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.09165",
+      "github": "https://github.com/ml-ryanlee/looped-moe-scaling"
+    }
+  },
+  {
+    "id": "2605.16343",
+    "title": "LoopQ: Quantization for Looped Language Models",
+    "authors": [
+      "Rui Fang",
+      "Hsi-Wen Chen",
+      "Chia-Ming Cheng",
+      "Ming-Syan Chen"
+    ],
+    "date": "2026-05-08",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Quantization"
+    ],
+    "note": "Loop-aware PTQ that keeps one shared quantized backbone.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.16343"
+    }
+  },
+  {
+    "id": "2605.07721",
+    "title": "Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models",
+    "authors": [
+      "Victor Conchello Vendrell",
+      "Arnau Padres Masdemont",
+      "Niccolò Grillo",
+      "Jordi Ros-Giralt",
+      "Arash Behboodi",
+      "Fabio Valerio Massoli"
+    ],
+    "date": "2026-05-08",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache"
+    ],
+    "note": "MELT: one fixed-size KV cache per layer across loops, updated by learned gating.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.07721"
+    }
+  },
+  {
+    "id": "2605.06510",
+    "title": "Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models",
+    "authors": [
+      "Amir Rezaei Balef",
+      "Mykhailo Koshil",
+      "Katharina Eggensperger"
+    ],
+    "date": "2026-05-07",
+    "venue": "ICML 2026",
+    "category": "retrofit",
+    "tags": [
+      "Tabular",
+      "Analysis"
+    ],
+    "note": "Finds depthwise redundancy in six tabular foundation models and studies replacing the stack with a repeated layer.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.06510",
+      "github": "https://github.com/amirbalef/is_one_layer_enough"
+    }
+  },
+  {
+    "id": "2605.03999",
+    "title": "RD-ViT: Recurrent-Depth Vision Transformer for Semantic Segmentation with Reduced Data Dependence Extending the Recurrent-Depth Transformer Architecture to Dense Prediction",
+    "authors": [
+      "Renjie He"
+    ],
+    "date": "2026-05-05",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Adaptive depth"
+    ],
+    "note": "RD-ViT: a single shared block with ACT and depth-wise LoRA for 2D and 3D segmentation.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.03999"
+    }
+  },
+  {
+    "id": "2605.01220",
+    "title": "Visual Implicit Autoregressive Modeling",
+    "authors": [
+      "Pengfei Jiang",
+      "Jixiang Luo",
+      "Luxi Lin",
+      "Zhaohong Huang",
+      "Xuelong Li"
+    ],
+    "date": "2026-05-02",
+    "venue": "ICML 2026",
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Memory"
+    ],
+    "note": "VIAR: an implicit equilibrium layer in next-scale AR generation; constant training memory and a per-scale iteration knob.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.01220"
+    }
+  },
+  {
+    "id": "2604.21254",
+    "title": "Hyperloop Transformers",
+    "authors": [
+      "Abbas Zeitoun",
+      "Lucas Torroba-Hennigen",
+      "Yoon Kim"
+    ],
+    "date": "2026-04-23",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Loops only a middle block and adds hyper-connections between loops.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.21254"
+    }
+  },
+  {
+    "id": "2604.21106",
+    "title": "How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models",
+    "authors": [
+      "Kristian Schwethelm",
+      "Daniel Rueckert",
+      "Georgios Kaissis"
+    ],
+    "date": "2026-04-22",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Scaling law"
+    ],
+    "note": "Iso-depth laws: what one extra recurrence is worth in parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.21106",
+      "github": "https://github.com/kschwethelm/looped-lm-scaling"
+    }
+  },
+  {
+    "id": "2604.17224",
+    "title": "LASER: Low-Rank Activation SVD for Efficient Recursion",
+    "authors": [
+      "Ege Çakar",
+      "Ketan Ali Raghu",
+      "Lia Zheng"
+    ],
+    "date": "2026-04-19",
+    "venue": "LIT Workshop @ ICLR 2026",
+    "category": "training",
+    "tags": [
+      "Memory"
+    ],
+    "note": "LASER: low-rank compression of stored training activations in TRM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.17224",
+      "openreview": "https://openreview.net/forum?id=ApxoeCZByZ"
+    }
+  },
+  {
+    "id": "2604.12946",
+    "title": "Parcae: Scaling Laws For Stable Looped Language Models",
+    "authors": [
+      "Hayden Prairie",
+      "Zachary Novack",
+      "Taylor Berg-Kirkpatrick",
+      "Daniel Y. Fu"
+    ],
+    "date": "2026-04-14",
+    "venue": "LIT Workshop @ ICLR 2026",
+    "category": "scaling",
+    "tags": [
+      "Scaling law"
+    ],
+    "note": "Parcae: isoFLOP-style training- and test-time scaling laws for stable looped LMs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.12946",
+      "openreview": "https://openreview.net/forum?id=ri0LAMdhd9",
+      "github": "https://github.com/sandyresearch/parcae"
+    }
+  },
+  {
+    "id": "2604.09168",
+    "title": "ELT: Elastic Looped Transformers for Visual Generation",
+    "authors": [
+      "Sahil Goyal",
+      "Swayam Agrawal",
+      "Gautham Govind Anil",
+      "Prateek Jain",
+      "Sujoy Paul",
+      "Aditya Kusupati"
+    ],
+    "date": "2026-04-10",
+    "venue": "EDGE 2026",
+    "category": "beyond",
+    "tags": [
+      "Elastic depth",
+      "Diffusion"
+    ],
+    "note": "Any-time image and video generation from one training run.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.09168",
+      "openreview": "https://openreview.net/forum?id=7DB1Xc8e7o"
+    }
+  },
+  {
+    "id": "2604.02051",
+    "title": "Ouroboros: Dynamic Weight Generation for Recursive Transformers via Input-Conditioned LoRA Modulation",
+    "authors": [
+      "Jaber Jaber",
+      "Osama Jaber"
+    ],
+    "date": "2026-04-02",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Negative result"
+    ],
+    "note": "Input-conditioned LoRA per recursion step; no gain yet on held-out text.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2604.02051",
+      "github": "https://github.com/RightNow-AI/ouroboros"
+    }
+  },
+  {
+    "id": "2603.19714",
+    "title": "LoopRPT: Reinforcement Pre-Training for Looped Language Models",
+    "authors": [
+      "Guo Tang",
+      "Shixin Jiang",
+      "Heng Chang",
+      "Zihan Zhang",
+      "Nuo Chen",
+      "Yuhan Li",
+      "Huiming Fan",
+      "Jia Li",
+      "Ming Liu",
+      "Bing Qin"
+    ],
+    "date": "2026-03-20",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "RL post-training"
+    ],
+    "note": "LoopRPT: reinforcement pre-training that assigns reward to latent loop steps via an EMA teacher and noisy latent rollouts.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.19714"
+    }
+  },
+  {
+    "id": "2603.19503",
+    "title": "Vision Tiny Recursion Model (ViTRM): Parameter-Efficient Image Classification via Recursive State Refinement",
+    "authors": [
+      "Ange-Clément Akazan",
+      "Abdoulaye Koroko",
+      "Verlon Roel Mbingui",
+      "Choukouriyah Arinloye",
+      "Hassan Fifen",
+      "Rose Bandolo"
+    ],
+    "date": "2026-03-19",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Param sharing"
+    ],
+    "note": "ViTRM: replaces the L-layer ViT encoder with a tiny recursively applied block.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.19503"
+    }
+  },
+  {
+    "id": "2603.14593",
+    "title": "Parameter-Efficient Quality Estimation via Frozen Recursive Models",
+    "authors": [
+      "Umar Abubacar",
+      "Roman Bauer",
+      "Diptesh Kanojia"
+    ],
+    "date": "2026-03-15",
+    "venue": "LowResLM @ EACL 2026",
+    "category": "param",
+    "tags": [
+      "Negative result",
+      "Param sharing"
+    ],
+    "note": "TRM-style recursion does not transfer to low-resource quality estimation; frozen embeddings matter more.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.14593",
+      "github": "https://github.com/surrey-nlp/TRMQE"
+    }
+  },
+  {
+    "id": "2603.10544",
+    "title": "SCORE: Replacing Layer Stacking with Contractive Recurrent Depth",
+    "authors": [
+      "Guillaume Godin"
+    ],
+    "date": "2026-03-11",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "SCORE: one shared block iterated with a contractive ODE-style update in place of layer stacking.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.10544"
+    }
+  },
+  {
+    "id": "2603.08391",
+    "title": "Adaptive Loops and Memory in Transformers: Think Harder or Know More?",
+    "authors": [
+      "Markus Frey",
+      "Behzad Shomali",
+      "Ali Hamza Bashir",
+      "David Berghaus",
+      "Joachim Koehler",
+      "Mehdi Ali"
+    ],
+    "date": "2026-03-09",
+    "venue": "LIT Workshop @ ICLR 2026",
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth"
+    ],
+    "note": "Per-layer adaptive looping combined with gated memory banks at matched budgets.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.08391",
+      "openreview": "https://openreview.net/forum?id=F87X9c107e"
+    }
+  },
+  {
+    "id": "2603.08082",
+    "title": "Tiny Autoregressive Recursive Models",
+    "authors": [
+      "Paulius Rauba",
+      "Claudio Fanconi",
+      "Mihaela van der Schaar"
+    ],
+    "date": "2026-03-09",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis"
+    ],
+    "note": "Where to place compute in autoregressive Transformers at matched block-pass budgets.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.08082",
+      "github": "https://github.com/pauliusrauba/autoregressive-TRM"
+    }
+  },
+  {
+    "id": "2603.02023",
+    "title": "PonderLM-3: Adaptive Token-Wise Pondering with Differentiable Masking",
+    "authors": [
+      "He Li",
+      "Feichen Song",
+      "Boyi Zeng",
+      "Shixiang Song",
+      "Zhiqin John Xu",
+      "Ziwei He",
+      "Zhouhan Lin"
+    ],
+    "date": "2026-03-02",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth"
+    ],
+    "note": "Differentiable masking for train-inference-consistent token-wise pondering.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.02023"
+    }
+  },
+  {
+    "id": "2603.01914",
+    "title": "AdaPonderLM: Gated Pondering Language Models with Token-Wise Adaptive Depth",
+    "authors": [
+      "Shixiang Song",
+      "He Li",
+      "Zitong Wang",
+      "Boyi Zeng",
+      "Feichen Song",
+      "Yixuan Wang",
+      "Zhiqin John Xu",
+      "Ziwei He",
+      "Zhouhan Lin"
+    ],
+    "date": "2026-03-02",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth",
+      "KV cache"
+    ],
+    "note": "Token-wise halting gates with KV reuse under a fixed compute budget.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2603.01914"
+    }
+  },
+  {
+    "id": "2602.11698",
+    "title": "SpiralFormer: Looped Transformers Can Learn Hierarchical Dependencies via Multi-Resolution Recursion",
+    "authors": [
+      "Chengting Yu",
+      "Xiaobo Shu",
+      "Yadao Wang",
+      "Yizhen Zhang",
+      "Haoyi Wu",
+      "You Wu",
+      "Rujiao Long",
+      "Ziheng Chen",
+      "Yuchi Xu",
+      "Wenbo Su",
+      "Bo Zheng"
+    ],
+    "date": "2026-02-12",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Token compression"
+    ],
+    "note": "SpiralFormer: runs recurrence over compressed multi-resolution token sequences instead of full resolution every loop.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.11698"
+    }
+  },
+  {
+    "id": "2602.11451",
+    "title": "LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation",
+    "authors": [
+      "Ahmadreza Jeddi",
+      "Marco Ciccone",
+      "Babak Taati"
+    ],
+    "date": "2026-02-11",
+    "venue": "ICLR 2026",
+    "category": "adaptive",
+    "tags": [
+      "Elastic depth"
+    ],
+    "note": "Shortcut-consistency training for budget-conditioned loop counts.",
+    "must_read": 5,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.11451",
+      "openreview": "https://openreview.net/forum?id=RzYXb5YWBs",
+      "github": "https://github.com/armenjeddi/loopformer",
+      "project": "https://loopformer.github.io/"
+    }
+  },
+  {
+    "id": "2602.09080",
+    "title": "Looping Back to Move Forward: Recursive Transformers for Efficient and Flexible Large Multimodal Models",
+    "authors": [
+      "Ruihan Xu",
+      "Yuting Gao",
+      "Lan Wang",
+      "Jianing Li",
+      "Weihao Chen",
+      "Qingpei Guo",
+      "Ming Yang",
+      "Shiliang Zhang"
+    ],
+    "date": "2026-02-09",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Multimodal"
+    ],
+    "note": "Recursive multimodal Transformer with on-demand extra refinement under a compute budget.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.09080"
+    }
+  },
+  {
+    "id": "2602.07845",
+    "title": "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning",
+    "authors": [
+      "Yalcin Tur",
+      "Jalal Naghiyev",
+      "Haoquan Fang",
+      "Wei-Chuan Tsai",
+      "Jiafei Duan",
+      "Dieter Fox",
+      "Ranjay Krishna"
+    ],
+    "date": "2026-02-08",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Adaptive depth",
+      "Embodied"
+    ],
+    "note": "Weight-tied recurrent action head with adaptive stopping at constant memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.07845",
+      "github": "https://github.com/rd-vla/rd-vla",
+      "project": "https://rd-vla.github.io/"
+    }
+  },
+  {
+    "id": "2602.03024",
+    "title": "Consistency Deep Equilibrium Models",
+    "authors": [
+      "Junchao Lin",
+      "Zenan Ling",
+      "Jingwen Xu",
+      "Robert C. Qiu"
+    ],
+    "date": "2026-02-03",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Distillation",
+      "Few-step"
+    ],
+    "note": "Consistency distillation for few-step DEQ inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.03024",
+      "github": "https://github.com/landrarwolf/CDEQ"
+    }
+  },
+  {
+    "id": "2602.02156",
+    "title": "LoopViT: Scaling Visual ARC with Looped Transformers",
+    "authors": [
+      "Wen-Jie Shu",
+      "Xuerui Qiu",
+      "Rui-Jie Zhu",
+      "Harold Haodong Chen",
+      "Yexin Liu",
+      "Harry Yang"
+    ],
+    "date": "2026-02-02",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Early exit"
+    ],
+    "note": "Loop-ViT: a weight-tied hybrid block with a parameter-free dynamic exit for visual ARC.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2602.02156",
+      "github": "https://github.com/WenjieShu/LoopViT"
+    }
+  },
+  {
+    "id": "2601.21582",
+    "title": "Depth-Recurrent Attention Mixture (Dreamer): Giving Latent Reasoning the Attention it Deserves",
+    "authors": [
+      "Jonas Knupp",
+      "Jan Hendrik Metzen",
+      "Jeremias Bohn",
+      "Georg Groh",
+      "Kristian Kersting"
+    ],
+    "date": "2026-01-29",
+    "venue": "NeurIPS 2026",
+    "category": "param",
+    "tags": [
+      "MoE",
+      "Cost analysis"
+    ],
+    "note": "Dreamer: depth-recurrent attention mixtures with attention along depth, compared against FLOP-, parameter- and memory-matched baselines.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2601.21582"
+    }
+  },
+  {
+    "id": "2512.12880",
+    "title": "Improving Recursive Transformers with Mixture of LoRAs",
+    "authors": [
+      "Mohammadmahdi Nouriborji",
+      "Morteza Rohanian",
+      "Omid Rohanian"
+    ],
+    "date": "2025-12-14",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Mixture of LoRAs restores expressivity under sharing and merges into one adapter at inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2512.12880",
+      "hf": "https://huggingface.co/collections/nlpie/modern-recursive-transformers"
+    }
+  },
+  {
+    "id": "2511.08653",
+    "title": "Accelerating Training Speed of Tiny Recursive Models with Curriculum Guided Adaptive Recursion",
+    "authors": [
+      "Kaleem Ullah Qasim",
+      "Jiashu Zhang"
+    ],
+    "date": "2025-11-11",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Recursion-depth curriculum speeds up TRM training.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2511.08653",
+      "github": "https://github.com/Kaleemullahqasim/CGAR",
+      "hf": "https://huggingface.co/Kaleemullah/trm-cgar-sudoku"
+    }
+  },
+  {
+    "id": "2511.08577",
+    "title": "Think-at-Hard: Dynamic Looped Transformers for Improved Reasoning",
+    "authors": [
+      "Tianyu Fu",
+      "Yichen You",
+      "Zekai Chen",
+      "Guohao Dai",
+      "Huazhong Yang",
+      "Yu Wang"
+    ],
+    "date": "2025-11-11",
+    "venue": "ICML 2026",
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth"
+    ],
+    "note": "Extra latent iterations only for tokens a learned decider marks as hard.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2511.08577",
+      "openreview": "https://openreview.net/forum?id=eQaJSRZiGn",
+      "github": "https://github.com/thu-nics/TaH"
+    }
+  },
+  {
+    "id": "2511.07384",
+    "title": "Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence",
+    "authors": [
+      "Sean McLeish",
+      "Ang Li",
+      "John Kirchenbauer",
+      "Dayal Singh Kalra",
+      "Brian R. Bartoldson",
+      "Bhavya Kailkhura",
+      "Avi Schwarzschild",
+      "Jonas Geiping",
+      "Tom Goldstein",
+      "Micah Goldblum"
+    ],
+    "date": "2025-11-10",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit"
+    ],
+    "note": "Adds depth recurrence to pretrained LMs with less total training compute.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2511.07384",
+      "github": "https://github.com/mcleish7/retrofitting-recurrence",
+      "hf": "https://huggingface.co/collections/tomg-group-umd/retrofitting-recurrence"
+    }
+  },
+  {
+    "id": "2510.25741",
+    "title": "Scaling Latent Reasoning via Looped Language Models",
+    "authors": [
+      "Rui-Jie Zhu",
+      "Zixuan Wang",
+      "Kai Hua",
+      "Tianyu Zhang",
+      "Ziniu Li",
+      "Haoran Que",
+      "Boyi Wei",
+      "Zixin Wen",
+      "Fan Yin",
+      "He Xing",
+      "Lu Li",
+      "Jiajun Shi",
+      "Kaijing Ma",
+      "Shanda Li",
+      "Taylor Kergan",
+      "Andrew Smith",
+      "Xingwei Qu",
+      "Mude Hui",
+      "Bohong Wu",
+      "Qiyang Min",
+      "Hongzhi Huang",
+      "Xun Zhou",
+      "Wei Ye",
+      "Jiaheng Liu",
+      "Jian Yang",
+      "Yunfeng Shi",
+      "Chenghua Lin",
+      "Enduo Zhao",
+      "Tianle Cai",
+      "Ge Zhang",
+      "Wenhao Huang",
+      "Yoshua Bengio",
+      "Jason Eshraghian"
+    ],
+    "date": "2025-10-29",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Param sharing",
+      "Early exit"
+    ],
+    "note": "Ouro: 1.4B/2.6B looped LMs with a learned exit gate; the other common acceleration target.",
+    "must_read": 3,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.25741",
+      "project": "https://ouro-llm.github.io/",
+      "hf": "https://huggingface.co/ByteDance/Ouro-1.4B"
+    }
+  },
+  {
+    "id": "2510.24824",
+    "title": "Parallel Loop Transformer for Efficient Test-Time Computation Scaling",
+    "authors": [
+      "Bohong Wu",
+      "Mengzhao Chen",
+      "Xiang Luo",
+      "Shen Yan",
+      "Qifan Yu",
+      "Fan Xia",
+      "Tianqi Zhang",
+      "Hongrui Zhan",
+      "Zheng Zhong",
+      "Xun Zhou",
+      "Siyuan Qiao",
+      "Xingyan Bin"
+    ],
+    "date": "2025-10-28",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Parallel loops",
+      "KV cache"
+    ],
+    "note": "PLT: cross-loop parallelism and shared-loop KV cut latency and memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.24824"
+    }
+  },
+  {
+    "id": "2510.14961",
+    "title": "Efficient Parallel Samplers for Recurrent-Depth Models and Their Connection to Diffusion Language Models",
+    "authors": [
+      "Jonas Geiping",
+      "Xinyu Yang",
+      "Guinan Su"
+    ],
+    "date": "2025-10-16",
+    "venue": "ICML 2026",
+    "category": "decoding",
+    "tags": [
+      "Parallel loops"
+    ],
+    "note": "Diffusion-forcing sampler refines new tokens' latents in parallel; up to 5x, no retraining.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.14961",
+      "openreview": "https://openreview.net/forum?id=h7WBYYJF1Q",
+      "github": "https://github.com/seal-rg/recurrent-pretraining"
+    }
+  },
+  {
+    "id": "2510.07739",
+    "title": "MeSH: Memory-as-State-Highways for Recursive Transformers",
+    "authors": [
+      "Chengting Yu",
+      "Xiaobo Shu",
+      "Yadao Wang",
+      "Yizhen Zhang",
+      "Haoyi Wu",
+      "Jiaang Li",
+      "Rujiao Long",
+      "Ziheng Chen",
+      "Yuchi Xu",
+      "Wenbo Su",
+      "Bo Zheng"
+    ],
+    "date": "2025-10-09",
+    "venue": "ICLR 2026",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Memory-as-state-highways: better accuracy with 33% fewer non-embedding parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.07739",
+      "github": "https://github.com/LivingFutureLab/MeSH"
+    }
+  },
+  {
+    "id": "2510.04871",
+    "title": "Less is More: Recursive Reasoning with Tiny Networks",
+    "authors": [
+      "Alexia Jolicoeur-Martineau"
+    ],
+    "date": "2025-10-06",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "TRM: one tiny two-layer network recursed many times.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.04871",
+      "github": "https://github.com/SamsungSAILMontreal/TinyRecursiveModels"
+    }
+  },
+  {
+    "id": "2509.23314",
+    "title": "Two-Scale Latent Dynamics for Recurrent-Depth Transformers",
+    "authors": [
+      "Francesco Pappone",
+      "Donato Crisostomi",
+      "Emanuele Rodolà"
+    ],
+    "date": "2025-09-27",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "Second-order early-exit criterion derived from loop-update geometry.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2509.23314"
+    }
+  },
+  {
+    "id": "2507.10524",
+    "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation",
+    "authors": [
+      "Sangmin Bae",
+      "Yujin Kim",
+      "Reza Bayat",
+      "Sungnyun Kim",
+      "Jiyoun Ha",
+      "Tal Schuster",
+      "Adam Fisch",
+      "Hrayr Harutyunyan",
+      "Ziwei Ji",
+      "Aaron Courville",
+      "Se-Young Yun"
+    ],
+    "date": "2025-07-14",
+    "venue": "NeurIPS 2025",
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth",
+      "KV cache"
+    ],
+    "note": "MoR: routes each token to its own recursion depth and caches KV only where needed.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2507.10524",
+      "github": "https://github.com/raymin0223/mixture_of_recursions"
+    }
+  },
+  {
+    "id": "2507.07996",
+    "title": "Skip a Layer or Loop it? Test-Time Depth Adaptation of Pretrained LLMs",
+    "authors": [
+      "Ziyue Li",
+      "Yang Li",
+      "Tianyi Zhou"
+    ],
+    "date": "2025-07-10",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Adaptive depth"
+    ],
+    "note": "CoLa: per-sample MCTS over skipping or repeating pretrained layers.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2507.07996"
+    }
+  },
+  {
+    "id": "2506.21734",
+    "title": "Hierarchical Reasoning Model",
+    "authors": [
+      "Guan Wang",
+      "Jin Li",
+      "Yuhao Sun",
+      "Xing Chen",
+      "Changling Liu",
+      "Yue Wu",
+      "Meng Lu",
+      "Sen Song",
+      "Yasin Abbasi Yadkori"
+    ],
+    "date": "2025-06-26",
+    "venue": null,
+    "category": "foundations",
+    "tags": [
+      "Param sharing",
+      "Adaptive depth"
+    ],
+    "note": "HRM: two coupled recurrent modules with ACT-style halting and one-step gradients.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2506.21734",
+      "github": "https://github.com/sapientinc/HRM"
+    }
+  },
+  {
+    "id": "2502.17416",
+    "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
+    "authors": [
+      "Nikunj Saunshi",
+      "Nishanth Dikkala",
+      "Zhiyuan Li",
+      "Sanjiv Kumar",
+      "Sashank J. Reddi"
+    ],
+    "date": "2025-02-24",
+    "venue": "ICLR 2025",
+    "category": "foundations",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Looping gives effective depth for reasoning without adding parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.17416",
+      "openreview": "https://openreview.net/forum?id=din0lGfZFd"
+    }
+  },
+  {
+    "id": "2502.13842",
+    "title": "Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking",
+    "authors": [
+      "Yilong Chen",
+      "Junyuan Shang",
+      "Zhenyu Zhang",
+      "Yanxi Xie",
+      "Jiawei Sheng",
+      "Tingwen Liu",
+      "Shuohuan Wang",
+      "Yu Sun",
+      "Hua Wu",
+      "Haifeng Wang"
+    ],
+    "date": "2025-02-19",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth"
+    ],
+    "note": "Routes critical tokens to extra inner-thinking steps; elastic compute at inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.13842"
+    }
+  },
+  {
+    "id": "2502.13181",
+    "title": "RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals",
+    "authors": [
+      "Jaemu Heo",
+      "Eldor Fozilov",
+      "Hyunmin Song",
+      "Taehwan Kim"
+    ],
+    "date": "2025-02-18",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "One shared block with low-rank, input-dependent level signals.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.13181",
+      "github": "https://github.com/eldor-fozilov/ringformer"
+    }
+  },
+  {
+    "id": "2502.07503",
+    "title": "Recursive Inference Scaling: A Winning Path to Scalable Inference in Language and Multimodal Systems",
+    "authors": [
+      "Ibrahim Alabdulmohsin",
+      "Xiaohua Zhai"
+    ],
+    "date": "2025-02-11",
+    "venue": null,
+    "category": "scaling",
+    "tags": [
+      "Cost analysis"
+    ],
+    "note": "RINS: recursion as a plug-in that wins at matched training compute, parameters and inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.07503"
+    }
+  },
+  {
+    "id": "2502.05171",
+    "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+    "authors": [
+      "Jonas Geiping",
+      "Sean McLeish",
+      "Neel Jain",
+      "John Kirchenbauer",
+      "Siddharth Singh",
+      "Brian R. Bartoldson",
+      "Bhavya Kailkhura",
+      "Abhinav Bhatele",
+      "Tom Goldstein"
+    ],
+    "date": "2025-02-07",
+    "venue": "NeurIPS 2025",
+    "category": "foundations",
+    "tags": [
+      "Test-time scaling",
+      "Adaptive depth"
+    ],
+    "note": "Huginn: 3.5B recurrent-depth LM whose core unrolls to variable depth; the usual target of later acceleration work.",
+    "must_read": 2,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.05171",
+      "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Abstract-Conference.html",
+      "github": "https://github.com/seal-rg/recurrent-pretraining",
+      "hf": "https://huggingface.co/tomg-group-umd/huginn-0125"
+    }
+  },
+  {
+    "id": "2501.18596",
+    "title": "DeltaLLM: Compress LLMs with Low-Rank Deltas between Shared Weights",
+    "authors": [
+      "Liana Mikaelyan",
+      "Ayyoob Imani",
+      "Mathew Salvaris",
+      "Parth Pathak",
+      "Mohsen Fayyaz"
+    ],
+    "date": "2025-01-30",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Compression",
+      "Retrofit"
+    ],
+    "note": "DeltaLLM: shares weights between adjacent blocks plus low-rank deltas; 12% fewer parameters at about 90% of performance.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2501.18596"
+    }
+  },
+  {
+    "id": "2501.14713",
+    "title": "FlexiGPT: Pruning and Extending Large Language Models with Low-Rank Weight Sharing",
+    "authors": [
+      "James Seale Smith",
+      "Chi-Heng Lin",
+      "Shikhar Tuli",
+      "Haris Jeelani",
+      "Shangqian Gao",
+      "Yilin Shen",
+      "Hongxia Jin",
+      "Yen-Chang Hsu"
+    ],
+    "date": "2025-01-24",
+    "venue": "NAACL 2025",
+    "category": "retrofit",
+    "tags": [
+      "Pruning",
+      "Compression"
+    ],
+    "note": "FlexiGPT: replaces pruned blocks with weight-shared unpruned blocks plus block-specific low-rank adapters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2501.14713"
+    }
+  },
+  {
+    "id": "2410.20672",
+    "title": "Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA",
+    "authors": [
+      "Sangmin Bae",
+      "Adam Fisch",
+      "Hrayr Harutyunyan",
+      "Ziwei Ji",
+      "Seungyeon Kim",
+      "Tal Schuster"
+    ],
+    "date": "2024-10-28",
+    "venue": "ICLR 2025",
+    "category": "retrofit",
+    "tags": [
+      "Retrofit",
+      "Param sharing"
+    ],
+    "note": "Converts pretrained LLMs into recursive ones with depth-specific LoRA; also proposes continuous depth-wise batching.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2410.20672",
+      "openreview": "https://openreview.net/forum?id=WwpYSOkkCt"
+    }
+  },
+  {
+    "id": "2407.00928",
+    "title": "FoldGPT: Simple and Effective Large Language Model Compression Scheme",
+    "authors": [
+      "Songwei Liu",
+      "Chao Zeng",
+      "Lianqiang Li",
+      "Chenqian Yan",
+      "Lean Fu",
+      "Xing Mei",
+      "Fangmin Chen"
+    ],
+    "date": "2024-07-01",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Compression",
+      "Edge"
+    ],
+    "note": "FoldGPT: removes redundant layers and shares parameters across the remaining blocks for mobile deployment.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2407.00928"
+    }
+  },
+  {
+    "id": "2405.16039",
+    "title": "MoEUT: Mixture-of-Experts Universal Transformers",
+    "authors": [
+      "Róbert Csordás",
+      "Kazuki Irie",
+      "Jürgen Schmidhuber",
+      "Christopher Potts",
+      "Christopher D. Manning"
+    ],
+    "date": "2024-05-25",
+    "venue": "NeurIPS 2024",
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "MoE"
+    ],
+    "note": "Universal Transformer with shared MoE layer groups; competitive at matched parameters with fewer training MACs.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2405.16039",
+      "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/321387ba926b8e58d3591c0aeb52ffc2-Abstract-Conference.html",
+      "github": "https://github.com/robertcsordas/moeut"
+    }
+  },
+  {
+    "id": "2402.14905",
+    "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+    "authors": [
+      "Zechun Liu",
+      "Changsheng Zhao",
+      "Forrest Iandola",
+      "Chen Lai",
+      "Yuandong Tian",
+      "Igor Fedorov",
+      "Yunyang Xiong",
+      "Ernie Chang",
+      "Yangyang Shi",
+      "Raghuraman Krishnamoorthi",
+      "Liangzhen Lai",
+      "Vikas Chandra"
+    ],
+    "date": "2024-02-22",
+    "venue": "ICML 2024",
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Edge"
+    ],
+    "note": "Sub-billion on-device LMs with immediate block-wise weight sharing.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2402.14905",
+      "github": "https://github.com/facebookresearch/MobileLLM"
+    }
+  },
+  {
+    "id": "2402.00976",
+    "title": "Investigating Recurrent Transformers with Dynamic Halt",
+    "authors": [
+      "Jishnu Ray Chowdhury",
+      "Cornelia Caragea"
+    ],
+    "date": "2024-02-01",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth"
+    ],
+    "note": "Compares depth-wise and chunk-wise recurrence with dynamic halting.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2402.00976",
+      "github": "https://github.com/JRC1995/InvestigatingRecurrentTransformers"
+    }
+  },
+  {
+    "id": "2401.12819",
+    "title": "Dynamic Layer Tying for Parameter-Efficient Transformers",
+    "authors": [
+      "Tamir David Hay",
+      "Lior Wolf"
+    ],
+    "date": "2024-01-23",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Memory"
+    ],
+    "note": "RL selects which layers to tie during training; up to 10x less training memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2401.12819"
+    }
+  },
+  {
+    "id": "2401.08741",
+    "title": "Fixed Point Diffusion Models",
+    "authors": [
+      "Xingjian Bai",
+      "Luke Melas-Kyriazi"
+    ],
+    "date": "2024-01-16",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Memory",
+      "Diffusion"
+    ],
+    "note": "Fixed-point layers in a diffusion model: fewer parameters and 60% less training memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2401.08741",
+      "project": "https://lukemelas.github.io/fixed-point-diffusion-models"
+    }
+  },
+  {
+    "id": "2311.12424",
+    "title": "Looped Transformers are Better at Learning Learning Algorithms",
+    "authors": [
+      "Liu Yang",
+      "Kangwook Lee",
+      "Robert Nowak",
+      "Dimitris Papailiopoulos"
+    ],
+    "date": "2023-11-21",
+    "venue": "ICLR 2024",
+    "category": "foundations",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Looped Transformers match standard ones on in-context function fitting with far fewer parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2311.12424",
+      "openreview": "https://openreview.net/forum?id=HHbRxoDTxE",
+      "github": "https://github.com/Leiay/looped_transformer"
+    }
+  },
+  {
+    "id": "2310.18605",
+    "title": "TorchDEQ: A Library for Deep Equilibrium Models",
+    "authors": [
+      "Zhengyang Geng",
+      "J. Zico Kolter"
+    ],
+    "date": "2023-10-28",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Library"
+    ],
+    "note": "Solvers and backward options for DEQs in one library.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2310.18605",
+      "github": "https://github.com/locuslab/torchdeq"
+    }
+  },
+  {
+    "id": "2310.12818",
+    "title": "Boosting Inference Efficiency: Unleashing the Power of Parameter-Shared Pre-trained Language Models",
+    "authors": [
+      "Weize Chen",
+      "Xiaoyue Xu",
+      "Xu Han",
+      "Yankai Lin",
+      "Ruobing Xie",
+      "Zhiyuan Liu",
+      "Maosong Sun",
+      "Jie Zhou"
+    ],
+    "date": "2023-10-19",
+    "venue": "Findings of EMNLP 2023",
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Param sharing"
+    ],
+    "note": "Neural-ODE view of parameter-shared PLMs to cut their inference cost, which sharing alone does not reduce.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2310.12818"
+    }
+  },
+  {
+    "id": "2310.10845",
+    "title": "CoTFormer: A Chain-of-Thought Driven Architecture with Budget-Adaptive Computation Cost at Inference",
+    "authors": [
+      "Amirkeivan Mohtashami",
+      "Matteo Pagliardini",
+      "Martin Jaggi"
+    ],
+    "date": "2023-10-16",
+    "venue": "ICLR 2025",
+    "category": "adaptive",
+    "tags": [
+      "Token-level depth"
+    ],
+    "note": "Shared block with a learned token router for budget-adaptive inference.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2310.10845",
+      "openreview": "https://openreview.net/forum?id=7igPXQFupX",
+      "github": "https://github.com/epfml/cotformer"
+    }
+  },
+  {
+    "id": "2310.07096",
+    "title": "Sparse Universal Transformer",
+    "authors": [
+      "Shawn Tan",
+      "Yikang Shen",
+      "Zhenfang Chen",
+      "Aaron Courville",
+      "Chuang Gan"
+    ],
+    "date": "2023-10-11",
+    "venue": "EMNLP 2023",
+    "category": "adaptive",
+    "tags": [
+      "Adaptive depth",
+      "MoE"
+    ],
+    "note": "Shared block with sparse experts and stick-breaking halting.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2310.07096",
+      "paper": "https://aclanthology.org/2023.emnlp-main.12/",
+      "github": "https://github.com/shawntan/SUT"
+    }
+  },
+  {
+    "id": "2310.02489",
+    "title": "ResidualTransformer: Residual Low-Rank Learning with Weight-Sharing for Transformer Layers",
+    "authors": [
+      "Yiming Wang",
+      "Jinyu Li"
+    ],
+    "date": "2023-10-03",
+    "venue": "ICASSP 2024",
+    "category": "beyond",
+    "tags": [
+      "Speech",
+      "Param sharing"
+    ],
+    "note": "ResidualTransformer: each layer's weights are a shared full-rank component plus a layer-specific low-rank residual.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2310.02489"
+    }
+  },
+  {
+    "id": "2303.13072",
+    "title": "Beyond Universal Transformer: block reusing with adaptor in Transformer for automatic speech recognition",
+    "authors": [
+      "Haoyu Tang",
+      "Zhaoyi Liu",
+      "Chang Zeng",
+      "Xinfeng Li"
+    ],
+    "date": "2023-03-23",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Speech"
+    ],
+    "note": "Block reuse with adapters for small ASR models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2303.13072"
+    }
+  },
+  {
+    "id": "2210.06425",
+    "title": "MiniALBERT: Model Distillation via Parameter-Efficient Recursive Transformers",
+    "authors": [
+      "Mohammadmahdi Nouriborji",
+      "Omid Rohanian",
+      "Samaneh Kouchaki",
+      "David A. Clifton"
+    ],
+    "date": "2022-10-12",
+    "venue": null,
+    "category": "retrofit",
+    "tags": [
+      "Distillation",
+      "Param sharing"
+    ],
+    "note": "Distills BERT into recursive shared-layer students.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2210.06425",
+      "github": "https://github.com/nlpie-research/MiniALBERT",
+      "hf": "https://huggingface.co/nlpie"
+    }
+  },
+  {
+    "id": "2209.08326",
+    "title": "Parameter-Efficient Conformers via Sharing Sparsely-Gated Experts for End-to-End Speech Recognition",
+    "authors": [
+      "Ye Bai",
+      "Jie Li",
+      "Wenjing Han",
+      "Hao Ni",
+      "Kaituo Xu",
+      "Zhuo Zhang",
+      "Cheng Yi",
+      "Xiaorui Wang"
+    ],
+    "date": "2022-09-17",
+    "venue": "Interspeech 2022",
+    "category": "beyond",
+    "tags": [
+      "Speech",
+      "MoE",
+      "Param sharing"
+    ],
+    "note": "Shares grouped conformer blocks and restores capacity with sparsely-gated experts.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2209.08326"
+    }
+  },
+  {
+    "id": "2204.03276",
+    "title": "PALBERT: Teaching ALBERT to Ponder",
+    "authors": [
+      "Nikita Balagansky",
+      "Daniil Gavrilov"
+    ],
+    "date": "2022-04-07",
+    "venue": "NeurIPS 2022",
+    "category": "adaptive",
+    "tags": [
+      "Early exit"
+    ],
+    "note": "PonderNet-style exit on weight-shared ALBERT.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2204.03276",
+      "github": "https://github.com/tinkoff-ai/palbert"
+    }
+  },
+  {
+    "id": "2202.07959",
+    "title": "EdgeFormer: A Parameter-Efficient Transformer for On-Device Seq2seq Generation",
+    "authors": [
+      "Tao Ge",
+      "Si-Qing Chen",
+      "Furu Wei"
+    ],
+    "date": "2022-02-16",
+    "venue": "EMNLP 2022",
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Edge"
+    ],
+    "note": "Interleaved sharing with layer adaptation under on-device constraints.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2202.07959",
+      "github": "https://github.com/microsoft/unilm/tree/master/edgelm"
+    }
+  },
+  {
+    "id": "2202.05451",
+    "title": "ACORT: A Compact Object Relation Transformer for Parameter Efficient Image Captioning",
+    "authors": [
+      "Jia Huei Tan",
+      "Ying Hua Tan",
+      "Chee Seng Chan",
+      "Joon Huang Chuah"
+    ],
+    "date": "2022-02-11",
+    "venue": "Neurocomputing 2022",
+    "category": "beyond",
+    "tags": [
+      "Vision",
+      "Multimodal",
+      "Param sharing"
+    ],
+    "note": "ACORT: cross-layer and attention parameter sharing give 3.7x to 21.6x smaller captioning transformers.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2202.05451",
+      "github": "https://github.com/jiahuei/sparse-image-captioning"
+    }
+  },
+  {
+    "id": "2111.05297",
+    "title": "Sliced Recursive Transformer",
+    "authors": [
+      "Zhiqiang Shen",
+      "Zechun Liu",
+      "Eric Xing"
+    ],
+    "date": "2021-11-09",
+    "venue": "ECCV 2022",
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "Vision"
+    ],
+    "note": "Recursive ViT blocks with sliced group attention to cut the cost of recursion.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2111.05297",
+      "paper": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136840716.pdf",
+      "github": "https://github.com/szq0214/SReT"
+    }
+  },
+  {
+    "id": "2111.05177",
+    "title": "On Training Implicit Models",
+    "authors": [
+      "Zhengyang Geng",
+      "Xin-Yu Zhang",
+      "Shaojie Bai",
+      "Yisen Wang",
+      "Zhouchen Lin"
+    ],
+    "date": "2021-11-09",
+    "venue": "NeurIPS 2021",
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Phantom gradient: cheap backward estimator for implicit models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2111.05177",
+      "paper": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/cb8da6767461f2812ae4290eac7cbc42-Abstract.html",
+      "github": "https://github.com/Gsunshine/phantom_grad"
+    }
+  },
+  {
+    "id": "2108.10417",
+    "title": "Recurrent multiple shared layers in Depth for Neural Machine Translation",
+    "authors": [
+      "GuoLiang Li",
+      "Yiyang Li"
+    ],
+    "date": "2021-08-23",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Loops a shared multi-layer block for NMT at about half the parameters of a deep baseline.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2108.10417"
+    }
+  },
+  {
+    "id": "2107.11817",
+    "title": "Go Wider Instead of Deeper",
+    "authors": [
+      "Fuzhao Xue",
+      "Ziji Shi",
+      "Futao Wei",
+      "Yuxuan Lou",
+      "Yong Liu",
+      "Yang You"
+    ],
+    "date": "2021-07-25",
+    "venue": "AAAI 2022",
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "MoE",
+      "Vision"
+    ],
+    "note": "WideNet: shares one transformer block across depth and widens it with a mixture of experts.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2107.11817"
+    }
+  },
+  {
+    "id": "2107.00175",
+    "title": "Elbert: Fast Albert with Confidence-Window Based Early Exit",
+    "authors": [
+      "Keli Xie",
+      "Siyuan Lu",
+      "Meiqi Wang",
+      "Zhongfeng Wang"
+    ],
+    "date": "2021-07-01",
+    "venue": null,
+    "category": "adaptive",
+    "tags": [
+      "Early exit",
+      "Param sharing"
+    ],
+    "note": "ELBERT: confidence-window early exit for ALBERT, raising average inference speed without extra parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2107.00175"
+    }
+  },
+  {
+    "id": "2106.14342",
+    "title": "Stabilizing Equilibrium Models by Jacobian Regularization",
+    "authors": [
+      "Shaojie Bai",
+      "Vladlen Koltun",
+      "J. Zico Kolter"
+    ],
+    "date": "2021-06-28",
+    "venue": "ICML 2021",
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "Jacobian regularization makes fixed-point solves cheaper and more stable.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2106.14342",
+      "paper": "https://proceedings.mlr.press/v139/bai21b.html",
+      "github": "https://github.com/locuslab/deq"
+    }
+  },
+  {
+    "id": "2104.06022",
+    "title": "Lessons on Parameter Sharing across Layers in Transformers",
+    "authors": [
+      "Sho Takase",
+      "Shun Kiyono"
+    ],
+    "date": "2021-04-13",
+    "venue": "Fourth Workshop on Simple and Efficient Natural Language Processing (SustaiNLP) 2023",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Sequence, cycle and cycle-reverse layer reuse; trades parameters, time and quality.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2104.06022",
+      "paper": "https://aclanthology.org/2023.sustainlp-1.5/",
+      "github": "https://github.com/takase/share_layer_params"
+    }
+  },
+  {
+    "id": "2101.00234",
+    "title": "Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers",
+    "authors": [
+      "Machel Reid",
+      "Edison Marrese-Taylor",
+      "Yutaka Matsuo"
+    ],
+    "date": "2021-01-01",
+    "venue": "Findings of EMNLP 2021",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Sandwich-style sharing plus factorized embeddings for generative Transformers.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2101.00234",
+      "paper": "https://aclanthology.org/2021.findings-emnlp.344/",
+      "github": "https://github.com/machelreid/subformer"
+    }
+  },
+  {
+    "id": "2012.04124",
+    "title": "Parameter Efficient Multimodal Transformers for Video Representation Learning",
+    "authors": [
+      "Sangho Lee",
+      "Youngjae Yu",
+      "Gunhee Kim",
+      "Thomas Breuel",
+      "Jan Kautz",
+      "Yale Song"
+    ],
+    "date": "2020-12-08",
+    "venue": "ICLR 2021",
+    "category": "beyond",
+    "tags": [
+      "Param sharing",
+      "Multimodal"
+    ],
+    "note": "Shares parameters across depth and modalities for audio-visual video models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2012.04124",
+      "openreview": "https://openreview.net/forum?id=6UdQLhqJyFD"
+    }
+  },
+  {
+    "id": "1909.11942",
+    "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+    "authors": [
+      "Zhenzhong Lan",
+      "Mingda Chen",
+      "Sebastian Goodman",
+      "Kevin Gimpel",
+      "Piyush Sharma",
+      "Radu Soricut"
+    ],
+    "date": "2019-09-26",
+    "venue": "ICLR 2020",
+    "category": "foundations",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Cross-layer sharing and factorized embeddings shrink BERT's parameter count.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/1909.11942",
+      "openreview": "https://openreview.net/forum?id=H1eA7AEtvS",
+      "github": "https://github.com/google-research/ALBERT"
+    }
+  },
+  {
+    "id": "1909.01377",
+    "title": "Deep Equilibrium Models",
+    "authors": [
+      "Shaojie Bai",
+      "J. Zico Kolter",
+      "Vladlen Koltun"
+    ],
+    "date": "2019-09-03",
+    "venue": "NeurIPS 2019",
+    "category": "foundations",
+    "tags": [
+      "Memory",
+      "Training cost"
+    ],
+    "note": "Solves the fixed point of a weight-tied network; implicit differentiation gives constant training memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/1909.01377",
+      "paper": "https://proceedings.neurips.cc/paper/2019/hash/01386bd6d8e091c2ab4c7c7de644d37b-Abstract.html",
+      "github": "https://github.com/locuslab/deq"
+    }
+  },
+  {
+    "id": "1807.05353",
+    "title": "Recurrent Stacking of Layers for Compact Neural Machine Translation Models",
+    "authors": [
+      "Raj Dabre",
+      "Atsushi Fujita"
+    ],
+    "date": "2018-07-14",
+    "venue": "AAAI 2019",
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "One NMT layer reused at every depth approaches a six-distinct-layer baseline.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/1807.05353",
+      "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/4590"
+    }
+  },
+  {
+    "id": "1807.03819",
+    "title": "Universal Transformers",
+    "authors": [
+      "Mostafa Dehghani",
+      "Stephan Gouws",
+      "Oriol Vinyals",
+      "Jakob Uszkoreit",
+      "Łukasz Kaiser"
+    ],
+    "date": "2018-07-10",
+    "venue": "ICLR 2019",
+    "category": "foundations",
+    "tags": [
+      "Param sharing",
+      "Adaptive depth"
+    ],
+    "note": "One shared block applied over depth, with optional per-position ACT halting.",
+    "must_read": 1,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/1807.03819",
+      "openreview": "https://openreview.net/forum?id=HyzdRiR9Y7",
+      "github": "https://github.com/tensorflow/tensor2tensor"
+    }
+  }
+]
