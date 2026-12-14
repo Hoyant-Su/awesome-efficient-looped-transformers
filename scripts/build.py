@@ -114,12 +114,12 @@ def render(papers):
     must = sorted((p for p in papers if p.get("must_read")), key=lambda p: p["must_read"])
     if must:
         out += ["## 🔥 Must-Read", ""]
-        out += [entry(p) for p in must]
-        out.append("")
+        for p in must:
+            out += [entry(p), ""]
     for key, heading, desc in CATEGORIES:
         out += [f"## {heading}", "", desc, ""]
-        out += [entry(p) for p in by_cat[key]]
-        out.append("")
+        for p in by_cat[key]:
+            out += [entry(p), ""]
     return "\n".join(out).rstrip() + "\n"
 
 
