@@ -10,9 +10,9 @@ from html import escape
 
 THEMES = {
     "light": {"panel": "#f6f8fa", "ink": "#191919", "muted": "#666666",
-              "bar": "#708DB4", "partial": "#BCC9DC", "track": "#e3e6ea"},
+              "bar": "#708DB4", "partial": "#BCC9DC", "track": "#e3e6ea", "line": "#2F4A73"},
     "dark": {"panel": "#161b22", "ink": "#efefef", "muted": "#9c9c9c",
-             "bar": "#708DB4", "partial": "#3E4F68", "track": "#2a3038"},
+             "bar": "#708DB4", "partial": "#3E4F68", "track": "#2a3038", "line": "#C9D7EA"},
 }
 W = 840          # drawing width
 PAD = 24         # panel inner padding
@@ -60,11 +60,11 @@ class Panel:
 
     def __init__(self, theme, title, subtitle):
         self.t = theme
-        self.parts = [
-            f'<text x="{PAD}" y="34" font-size="20" fill="{theme["ink"]}">{escape(title)}</text>',
-            f'<text x="{PAD}" y="56" font-size="13" fill="{theme["muted"]}">{escape(subtitle)}</text>',
-        ]
-        self.y = 76
+        self.parts = [f'<text x="{PAD}" y="34" font-size="20" fill="{theme["ink"]}">{escape(title)}</text>']
+        if subtitle:
+            self.parts.append(f'<text x="{PAD}" y="56" font-size="13" fill="{theme["muted"]}">'
+                              f'{escape(subtitle)}</text>')
+        self.y = 76 if subtitle else 58
 
     def text(self, x, y, s, size=14, fill=None, anchor="start"):
         fill = fill or self.t["ink"]
@@ -97,27 +97,81 @@ def hbar_panel(theme, title, subtitle, rows, total, label_w=400):
     return p
 
 
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def nice_step(top, lines=4):
+    """Smallest 1/2/5 x 10^k step that covers `top` in at most `lines` steps."""
+    step = 1
+    while True:
+        for mult in (1, 2, 5):
+            if step * mult * lines >= top:
+                return step * mult
+        step *= 10
+
+
+def month_name(ym):
+    return f"{MONTHS[int(ym[5:7]) - 1]} {ym[:4]}"
+
+
 def month_panel(theme, papers, latest):
     months = [month_add(latest[:7], -i) for i in range(11, -1, -1)]
     counts = Counter(q["date"][:7] for q in papers)
-    earlier = sum(n for m, n in counts.items() if m < months[0])
-    p = Panel(theme, "Papers in this list by month",
-              f"The last 12 months · {earlier} earlier papers are not shown")
-    base, height = p.y + 150, 120
-    top = max(counts[m] for m in months) or 1
-    slot = (W - 2 * PAD) / len(months)
+    p = Panel(theme, "Papers in this list by month", "")
+
+    # Legend: bar swatch, line sample, and the partial-month note at the right.
+    ly = p.y + 2
+    p.rect(PAD, ly - 10, 22, 11, theme["bar"], r=2)
+    p.text(PAD + 30, ly, "Monthly count", 12, theme["muted"])
+    lx = PAD + 138
+    p.parts.append(f'<line x1="{lx}" y1="{ly - 4.5}" x2="{lx + 22}" y2="{ly - 4.5}" '
+                   f'stroke="{theme["line"]}" stroke-width="3.5" stroke-linecap="round"/>')
+    p.text(lx + 30, ly, "3-month trailing average", 12, theme["muted"])
+    p.rect(W - PAD - 134, ly - 10, 22, 11, theme["partial"], r=2)
+    p.text(W - PAD, ly, f"{month_name(months[-1])} is partial", 12, theme["muted"], anchor="end")
+
+    # Plot area with a labelled y axis.
+    left, right = PAD + 34, W - PAD
+    plot_top, height = p.y + 26, 150
+    base = plot_top + height
+    step = nice_step(max(counts[m] for m in months) or 1)
+    top = step * 4
+    for k in range(5):
+        y = base - height * k / 4
+        p.parts.append(f'<line x1="{left}" y1="{y:.1f}" x2="{right}" y2="{y:.1f}" '
+                       f'stroke="{theme["track"]}" stroke-width="1"/>')
+        p.text(left - 8, y + 4, step * k, 11, theme["muted"], anchor="end")
+
+    slot = (right - left) / len(months)
+
+    def centre(i):
+        return left + slot * (i + 0.5)
+
     for i, m in enumerate(months):
         n = counts[m]
-        cx = PAD + slot * (i + 0.5)
         h = height * n / top
         fill = theme["partial"] if m == latest[:7] else theme["bar"]
         if n:
-            p.rect(cx - 20, base - h, 40, h, fill, r=3)
-        p.text(cx, base - h - 7, n, 13, anchor="middle")
-        p.text(cx, base + 18, m, 11, theme["muted"], anchor="middle")
-    p.text(PAD, base + 46, "Counts use the date of first submission. The latest month is partial.",
-           12, theme["muted"])
-    p.y = base + 54
+            p.rect(centre(i) - 19, base - h, 38, h, fill, r=3)
+            if h > 3:   # square the bottom so the bar sits on the baseline
+                p.rect(centre(i) - 19, base - 3, 38, 3, fill, r=0)
+        p.text(centre(i), base + 18, MONTHS[int(m[5:7]) - 1], 12, theme["muted"], anchor="middle")
+        p.parts.append(f'<text x="{centre(i):.1f}" y="{base + 37:.1f}" font-size="14" font-weight="600" '
+                       f'fill="{theme["ink"]}" text-anchor="middle">{n}</text>')
+
+    # Trailing three-month average over complete months only.
+    pts = []
+    for i, m in enumerate(months[:-1]):
+        avg = sum(counts[month_add(m, -k)] for k in range(3)) / 3
+        pts.append((centre(i), base - height * avg / top))
+    path = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    p.parts.append(f'<polyline points="{path}" fill="none" stroke="{theme["line"]}" stroke-width="3.5" '
+                   f'stroke-linejoin="round" stroke-linecap="round"/>')
+    ex, ey = pts[-1]
+    p.parts.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="{theme["line"]}" '
+                   f'stroke="{theme["panel"]}" stroke-width="2"/>')
+
+    p.y = base + 46
     return p
 
 
