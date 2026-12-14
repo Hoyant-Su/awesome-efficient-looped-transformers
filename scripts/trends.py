@@ -168,8 +168,7 @@ def month_panel(theme, papers, latest):
     p.parts.append(f'<polyline points="{path}" fill="none" stroke="{theme["line"]}" stroke-width="3.5" '
                    f'stroke-linejoin="round" stroke-linecap="round"/>')
     ex, ey = pts[-1]
-    p.parts.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="{theme["line"]}" '
-                   f'stroke="{theme["panel"]}" stroke-width="2"/>')
+    p.parts.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6" fill="{theme["line"]}"/>')
 
     p.y = base + 46
     return p

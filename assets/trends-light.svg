@@ -66,7 +66,7 @@
 <text x="784.4" y="252.0" font-size="12" fill="#666666" text-anchor="middle">Dec</text>
 <text x="784.4" y="271.0" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">34</text>
 <polyline points="89.6,230.9 152.8,229.0 215.9,224.6 279.1,221.5 342.2,213.4 405.4,209.0 468.6,207.8 531.8,214.0 594.9,204.6 658.1,173.4 721.2,137.8" fill="none" stroke="#2F4A73" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="721.2" cy="137.8" r="6" fill="#2F4A73" stroke="#f6f8fa" stroke-width="2"/>
+<circle cx="721.2" cy="137.8" r="6" fill="#2F4A73"/>
 </g>
 <g transform="translate(0,316)">
 <rect width="840" height="454" rx="6" fill="#f6f8fa"/>
