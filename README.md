@@ -28,7 +28,7 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 ## Browse by topic
 
 <!-- BEGIN:papers -->
-**315 papers** · 137 with public code · latest entry 2026-12-13
+**315 papers** · 139 with public code · latest entry 2026-12-13
 
 | Topic | Papers | What it covers |
 |:--|--:|:--|
@@ -416,7 +416,7 @@ Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level 
 
 Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself.
 
-- Coherent Parallel Drafting for Speculative Decoding in Looped Language Models [[arXiv 2026.12.11](https://arxiv.org/abs/2612.19421)]
+- 🌟Coherent Parallel Drafting for Speculative Decoding in Looped Language Models [[arXiv 2026.12.11](https://arxiv.org/abs/2612.19421)] [[GitHub](https://github.com/Aliciaa-svg/coherent_parallel_drafting)]
 
 - 🌟LoopMax: Aggressive Speculative Decoding for Looped Transformers [[arXiv 2026.12.07](https://arxiv.org/abs/2612.11533)] [[GitHub](https://github.com/haiquanlu/LoopMax)] [[Hugging Face](https://huggingface.co/collections/haiquanlu/loopmax)]
 
@@ -518,7 +518,7 @@ Stopping the KV cache from growing with the loop count: sharing, compressing or 
 
 Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs.
 
-- The Cost of Pruning Looped Language Models [[arXiv 2026.12.13](https://arxiv.org/abs/2612.20448)]
+- 🌟The Cost of Pruning Looped Language Models [[arXiv 2026.12.13](https://arxiv.org/abs/2612.20448)] [[GitHub](https://github.com/wandb/looped_language_models)]
 
 - LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine [[arXiv 2026.12.10](https://arxiv.org/abs/2612.15928)]
 

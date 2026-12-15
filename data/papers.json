@@ -39,7 +39,8 @@
     ],
     "note": "Compares loop removal with per-loop layer pruning at equal saved compute in Ouro, Huginn and Qwen3; removing loops costs far less.",
     "links": {
-      "arxiv": "https://arxiv.org/abs/2612.20448"
+      "arxiv": "https://arxiv.org/abs/2612.20448",
+      "github": "https://github.com/wandb/looped_language_models"
     }
   },
   {
@@ -58,7 +59,8 @@
     ],
     "note": "CPD: couples stochastic refinement with recurrent parallel drafting so drafts stay on the loop's trajectory; lossless under sampling.",
     "links": {
-      "arxiv": "https://arxiv.org/abs/2612.19421"
+      "arxiv": "https://arxiv.org/abs/2612.19421",
+      "github": "https://github.com/Aliciaa-svg/coherent_parallel_drafting"
     }
   },
   {
