@@ -1,5 +1,67 @@
 [
   {
+    "id": "2612.20507",
+    "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+    "authors": [
+      "Sukmin Cho",
+      "Jihoon Kim",
+      "Seungjae Moon",
+      "Sangjin Choi",
+      "Youngjin Kwon"
+    ],
+    "date": "2026-12-13",
+    "venue": null,
+    "category": "serving",
+    "tags": [
+      "Serving",
+      "Batching",
+      "Adaptive depth"
+    ],
+    "note": "LoopServe: schedules looped LMs at loop-step granularity with a step layer under vLLM's token layer; 1.69x geomean capacity over fixed-depth vLLM.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.20507"
+    }
+  },
+  {
+    "id": "2612.20448",
+    "title": "The Cost of Pruning Looped Language Models",
+    "authors": [
+      "Aakash Kumar Nain",
+      "Ayush Thakur",
+      "Anmol Sharma"
+    ],
+    "date": "2026-12-13",
+    "venue": null,
+    "category": "quant",
+    "tags": [
+      "Pruning",
+      "Analysis"
+    ],
+    "note": "Compares loop removal with per-loop layer pruning at equal saved compute in Ouro, Huginn and Qwen3; removing loops costs far less.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.20448"
+    }
+  },
+  {
+    "id": "2612.19421",
+    "title": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
+    "authors": [
+      "Tianyi Zhao",
+      "Chen Chen"
+    ],
+    "date": "2026-12-11",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Training-free"
+    ],
+    "note": "CPD: couples stochastic refinement with recurrent parallel drafting so drafts stay on the loop's trajectory; lossless under sampling.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.19421"
+    }
+  },
+  {
     "id": "2612.17080",
     "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
     "authors": [

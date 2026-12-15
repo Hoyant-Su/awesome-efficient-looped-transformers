@@ -28,7 +28,7 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 ## Browse by topic
 
 <!-- BEGIN:papers -->
-**312 papers** · 137 with public code · latest entry 2026-12-10
+**315 papers** · 137 with public code · latest entry 2026-12-13
 
 | Topic | Papers | What it covers |
 |:--|--:|:--|
@@ -38,10 +38,10 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 | [Retrofitting and Compressing Pretrained Models](#retrofitting-and-compressing-pretrained-models) | 25 | Turning a pretrained untied model into a looped one, to shrink it or to give it adjustable depth. |
 | [Efficient Training](#efficient-training) | 20 | Cheaper gradients, shorter schedules and training systems for looped and implicit models. |
 | [Adaptive Depth and Early Exit](#adaptive-depth-and-early-exit) | 41 | Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level routing and elastic depth. |
-| [Parallel Loops and Speculative Decoding](#parallel-loops-and-speculative-decoding) | 22 | Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself. |
+| [Parallel Loops and Speculative Decoding](#parallel-loops-and-speculative-decoding) | 23 | Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself. |
 | [KV Cache and Memory](#kv-cache-and-memory) | 24 | Stopping the KV cache from growing with the loop count: sharing, compressing or quantizing per-loop keys and values. |
-| [Quantization, Pruning and Edge Deployment](#quantization-pruning-and-edge-deployment) | 18 | Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs. |
-| [Serving Systems](#serving-systems) | 4 | Batching, scheduling and measuring looped models in a serving engine. |
+| [Quantization, Pruning and Edge Deployment](#quantization-pruning-and-edge-deployment) | 19 | Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs. |
+| [Serving Systems](#serving-systems) | 5 | Batching, scheduling and measuring looped models in a serving engine. |
 | [Beyond Language: Vision, Diffusion, Speech and Embodied](#beyond-language-vision-diffusion-speech-and-embodied) | 81 | Efficiency-motivated looped models outside text. |
 
 ## 🔥 Must-Read
@@ -416,6 +416,8 @@ Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level 
 
 Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself.
 
+- Coherent Parallel Drafting for Speculative Decoding in Looped Language Models [[arXiv 2026.12.11](https://arxiv.org/abs/2612.19421)]
+
 - 🌟LoopMax: Aggressive Speculative Decoding for Looped Transformers [[arXiv 2026.12.07](https://arxiv.org/abs/2612.11533)] [[GitHub](https://github.com/haiquanlu/LoopMax)] [[Hugging Face](https://huggingface.co/collections/haiquanlu/loopmax)]
 
 - 🌟LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models [[arXiv 2026.12.07](https://arxiv.org/abs/2612.10513)] [[GitHub](https://github.com/Susuguro/LoopSeer)]
@@ -516,6 +518,8 @@ Stopping the KV cache from growing with the loop count: sharing, compressing or 
 
 Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs.
 
+- The Cost of Pruning Looped Language Models [[arXiv 2026.12.13](https://arxiv.org/abs/2612.20448)]
+
 - LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine [[arXiv 2026.12.10](https://arxiv.org/abs/2612.15928)]
 
 - LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models [[arXiv 2026.12.09](https://arxiv.org/abs/2612.15005)]
@@ -555,6 +559,8 @@ Compressing a model whose errors feed back into itself, and running looped model
 ## Serving Systems
 
 Batching, scheduling and measuring looped models in a serving engine.
+
+- LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity [[arXiv 2026.12.13](https://arxiv.org/abs/2612.20507)]
 
 - MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design [[arXiv 2026.12.09](https://arxiv.org/abs/2612.15467)]
 
