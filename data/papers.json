@@ -1,5 +1,111 @@
 [
   {
+    "id": "2612.24815",
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+    "authors": [
+      "Emmanouil Angelis",
+      "Tobias Höppe",
+      "Vincent Pauline",
+      "Kalyan Varma Nadimpalli",
+      "Stefan Bauer"
+    ],
+    "date": "2026-12-15",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Caching"
+    ],
+    "note": "Carries hidden states and loop state across denoising steps in looped diffusion LMs, letting the model loop less and giving the best quality at lower cost per denoising step up to 1.3B parameters.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.24815"
+    }
+  },
+  {
+    "id": "2612.24497",
+    "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+    "authors": [
+      "Muhan Xiao",
+      "Shijian Li"
+    ],
+    "date": "2026-12-15",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing",
+      "KV cache"
+    ],
+    "note": "HelixLoop: wraps an attention core with unshared prelude and coda layers and a Loop Transition Block at each pass exit; at 370M it nearly matches a 48-layer ARLoop baseline with 22.6% fewer FLOPs and 25% less KV cache.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.24497"
+    }
+  },
+  {
+    "id": "2612.24410",
+    "title": "Orthogonal Looped Transformer",
+    "authors": [
+      "Zijie Yu",
+      "Teng Long",
+      "Yue Song"
+    ],
+    "date": "2026-12-15",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "OLT: constrains each attention and MLP update to be orthogonal to its input hidden state, so 4 loops reach 8-loop perplexity with 65-67% higher decoding throughput.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.24410"
+    }
+  },
+  {
+    "id": "2612.23492",
+    "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+    "authors": [
+      "Shufan Li",
+      "Akash Gokul",
+      "Konstantinos Kallidromitis",
+      "Aditya Grover"
+    ],
+    "date": "2026-12-15",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Vision",
+      "Token compression"
+    ],
+    "note": "C-Looped-DiTs: compresses image tokens with an entropy-based region grouping before the loop and decompresses after it, cutting sampling compute by 40% at comparable GenEval and DPG scores.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.23492"
+    }
+  },
+  {
+    "id": "2612.21564",
+    "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
+    "authors": [
+      "Yihan Xia",
+      "Deen Ma",
+      "Yuekun Tang",
+      "Zibin Lin",
+      "Shengli Zhang",
+      "Qing Yang",
+      "Taotao Wang"
+    ],
+    "date": "2026-12-14",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Quantization"
+    ],
+    "note": "LoopDelta: splits a fixed bit budget between a shared anchor and cross-loop KV residuals by weighting reconstruction error with per-loop output sensitivity, matching exhaustive search on two Ouro models.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.21564"
+    }
+  },
+  {
     "id": "2612.20507",
     "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
     "authors": [
@@ -61,6 +167,25 @@
     "links": {
       "arxiv": "https://arxiv.org/abs/2612.19421",
       "github": "https://github.com/Aliciaa-svg/coherent_parallel_drafting"
+    }
+  },
+  {
+    "id": "2612.19383",
+    "title": "Adaptive Supervision Helps Tiny Recursive Models Learn Better",
+    "authors": [
+      "Zhe Wang",
+      "Siqi Liu",
+      "Linyi Li"
+    ],
+    "date": "2026-12-11",
+    "venue": null,
+    "category": "training",
+    "tags": [
+      "Training cost"
+    ],
+    "note": "AS-TRM: partitions per-step supervision of tiny recursive models into focus and non-focus sets by each step's outcome, speeding training up to 1.79x on Sudoku-Extreme and 1.51x on ARC-AGI-1.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.19383"
     }
   },
   {
