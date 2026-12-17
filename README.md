@@ -28,17 +28,17 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 ## Browse by topic
 
 <!-- BEGIN:papers -->
-**323 papers** · 139 with public code · latest entry 2026-12-16
+**326 papers** · 140 with public code · latest entry 2026-12-16
 
 | Topic | Papers | What it covers |
 |:--|--:|:--|
 | [Foundations and Backbone Models](#foundations-and-backbone-models) | 14 | The looped models and halting mechanisms that the efficiency work below builds on or accelerates. |
-| [Scaling Laws and Cost Analysis](#scaling-laws-and-cost-analysis) | 20 | What a loop costs and what it buys: iso-parameter, iso-depth and iso-FLOP comparisons, scaling laws, and negative results. |
+| [Scaling Laws and Cost Analysis](#scaling-laws-and-cost-analysis) | 22 | What a loop costs and what it buys: iso-parameter, iso-depth and iso-FLOP comparisons, scaling laws, and negative results. |
 | [Parameter-Efficient Looped Architectures](#parameter-efficient-looped-architectures) | 45 | Architectures that trade unique parameters for reused computation, including looped MoE and partial or relaxed sharing. |
 | [Retrofitting and Compressing Pretrained Models](#retrofitting-and-compressing-pretrained-models) | 25 | Turning a pretrained untied model into a looped one, to shrink it or to give it adjustable depth. |
 | [Efficient Training](#efficient-training) | 21 | Cheaper gradients, shorter schedules and training systems for looped and implicit models. |
 | [Adaptive Depth and Early Exit](#adaptive-depth-and-early-exit) | 41 | Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level routing and elastic depth. |
-| [Parallel Loops and Speculative Decoding](#parallel-loops-and-speculative-decoding) | 24 | Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself. |
+| [Parallel Loops and Speculative Decoding](#parallel-loops-and-speculative-decoding) | 25 | Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself. |
 | [KV Cache and Memory](#kv-cache-and-memory) | 26 | Stopping the KV cache from growing with the loop count: sharing, compressing or quantizing per-loop keys and values. |
 | [Quantization, Pruning and Edge Deployment](#quantization-pruning-and-edge-deployment) | 19 | Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs. |
 | [Serving Systems](#serving-systems) | 5 | Batching, scheduling and measuring looped models in a serving engine. |
@@ -97,6 +97,10 @@ The looped models and halting mechanisms that the efficiency work below builds o
 ## Scaling Laws and Cost Analysis
 
 What a loop costs and what it buys: iso-parameter, iso-depth and iso-FLOP comparisons, scaling laws, and negative results.
+
+- Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models [[arXiv 2026.12.15](https://arxiv.org/abs/2612.25599)]
+
+- 🌟Looped Transformers: From Parameter Efficiency to Inference-Time Scaling [[arXiv 2026.12.14](https://arxiv.org/abs/2612.21644)] [[GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers)]
 
 - Scaling Looped Language Models: Regularization and Efficiency in Depth [[arXiv 2026.12.08](https://arxiv.org/abs/2612.13385)]
 
@@ -423,6 +427,8 @@ Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level 
 Removing the latency of sequential loops: cross-loop parallelism and drafting with shallow passes of the looped model itself.
 
 - LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models [[arXiv 2026.12.16](https://arxiv.org/abs/2612.26350)]
+
+- When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE [[arXiv 2026.12.12](https://arxiv.org/abs/2612.19754)]
 
 - 🌟Coherent Parallel Drafting for Speculative Decoding in Looped Language Models [[arXiv 2026.12.11](https://arxiv.org/abs/2612.19421)] [[GitHub](https://github.com/Aliciaa-svg/coherent_parallel_drafting)]
 

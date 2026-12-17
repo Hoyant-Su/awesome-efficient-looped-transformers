@@ -7433,5 +7433,65 @@
       "openreview": "https://openreview.net/forum?id=HyzdRiR9Y7",
       "github": "https://github.com/tensorflow/tensor2tensor"
     }
+  },
+  {
+    "id": "2612.19754",
+    "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+    "authors": [
+      "Fanzhe Wei",
+      "Tong Li",
+      "Xing Fang",
+      "Chenyu Wang"
+    ],
+    "date": "2026-12-12",
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Serving",
+      "MoE"
+    ],
+    "note": "Step-level and teacher-forced gains of self-speculative decoding and zero-writeback recurrence largely fail to carry over to free-running serving of a 35B hybrid MoE.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.19754"
+    }
+  },
+  {
+    "id": "2612.25599",
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "authors": [
+      "Siqi Zhu",
+      "Zhanyang Jin",
+      "Suozhi Huang",
+      "Jiaxuan You"
+    ],
+    "date": "2026-12-15",
+    "category": "scaling",
+    "tags": [
+      "Analysis",
+      "Cost analysis",
+      "Speculative decoding"
+    ],
+    "note": "Later loops mostly refine an existing prediction; longer chains of thought beat extra loops at matched compute, while early-loop speculative decoding and cross-loop KV sharing cut latency and memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.25599"
+    }
+  },
+  {
+    "id": "2612.21644",
+    "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
+    "authors": [
+      "Yulin Li"
+    ],
+    "date": "2026-12-14",
+    "category": "scaling",
+    "tags": [
+      "Survey",
+      "Test-time scaling"
+    ],
+    "note": "Survey of looped transformers from parameter sharing to inference-time scaling across language, vision, multimodal and embodied settings.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.21644",
+      "github": "https://github.com/Mrkkew/Awesome-Loop-Transformers"
+    }
   }
 ]
