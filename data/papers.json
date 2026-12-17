@@ -1,5 +1,49 @@
 [
   {
+    "id": "2612.26528",
+    "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models",
+    "authors": [
+      "Zuowei Zhang",
+      "Xiaotian Li",
+      "Siyuan Li",
+      "Te Sun",
+      "Shipeng Luo",
+      "Chenghao Sun",
+      "Hanbo Song"
+    ],
+    "date": "2026-12-16",
+    "venue": null,
+    "category": "kv",
+    "tags": [
+      "KV cache",
+      "Serving"
+    ],
+    "note": "Prefills long contexts with a shallow loop, keeps the first positions at full depth to preserve the attention sink and maps the remaining KV to deeper loops with a per-head scale-and-shift, removing 63-68% of prefix KV and prefill FLOPs on Ouro and Huginn.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.26528"
+    }
+  },
+  {
+    "id": "2612.26350",
+    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+    "authors": [
+      "Wenshuai Yao",
+      "Yuannuo Feng",
+      "Yizhe Chen",
+      "Wenyong Zhou"
+    ],
+    "date": "2026-12-16",
+    "venue": null,
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding"
+    ],
+    "note": "Uses low-rank adapters at temporary noise positions so the looped model's own shallow loops draft several future tokens in parallel, falls back to copying repeated continuations from the request history, and verifies drafts at full depth.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.26350"
+    }
+  },
+  {
     "id": "2612.24815",
     "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
     "authors": [
