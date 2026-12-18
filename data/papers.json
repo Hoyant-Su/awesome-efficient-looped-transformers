@@ -1,5 +1,54 @@
 [
   {
+    "id": "2612.28420",
+    "title": "OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers",
+    "authors": [
+      "Jin Li",
+      "Yueye Yang",
+      "Tao Chen",
+      "Saikun Sun",
+      "Chenhui Wu"
+    ],
+    "date": "2026-12-17",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Training-free",
+      "Scheduling"
+    ],
+    "note": "Profiles a looped diffusion transformer and solves a dynamic program over step skipping and per-step loop counts to build a static schedule, matching full depth on GenEval at 4.1x speedup without training.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.28420"
+    }
+  },
+  {
+    "id": "2612.28061",
+    "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+    "authors": [
+      "Shuyao Shang",
+      "Qiushi Yang",
+      "Zihao Wang",
+      "Xiaoyuan Zhang",
+      "Lin Song",
+      "Haoyang Huang",
+      "Lue Fan",
+      "Zhaoxiang Zhang"
+    ],
+    "date": "2026-12-17",
+    "venue": null,
+    "category": "beyond",
+    "tags": [
+      "Diffusion",
+      "Adaptive depth",
+      "Vision"
+    ],
+    "note": "Trains a multi-exit looped video diffusion transformer with progressive multi-exit distillation and an autoregressive routing policy that picks the loop depth at each denoising step, reducing latency against full-depth looping at comparable quality.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.28061"
+    }
+  },
+  {
     "id": "2612.26528",
     "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models",
     "authors": [
@@ -41,6 +90,27 @@
     "note": "Uses low-rank adapters at temporary noise positions so the looped model's own shallow loops draft several future tokens in parallel, falls back to copying repeated continuations from the request history, and verifies drafts at full depth.",
     "links": {
       "arxiv": "https://arxiv.org/abs/2612.26350"
+    }
+  },
+  {
+    "id": "2612.25599",
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "authors": [
+      "Siqi Zhu",
+      "Zhanyang Jin",
+      "Suozhi Huang",
+      "Jiaxuan You"
+    ],
+    "date": "2026-12-15",
+    "category": "scaling",
+    "tags": [
+      "Analysis",
+      "Cost analysis",
+      "Speculative decoding"
+    ],
+    "note": "Later loops mostly refine an existing prediction; longer chains of thought beat extra loops at matched compute, while early-loop speculative decoding and cross-loop KV sharing cut latency and memory.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.25599"
     }
   },
   {
@@ -104,6 +174,25 @@
     }
   },
   {
+    "id": "2612.23876",
+    "title": "Graph-Looped Transformer",
+    "authors": [
+      "Michael K. Chen",
+      "Samip Dahal",
+      "Akshay Vegesna"
+    ],
+    "date": "2026-12-15",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Connects reused decoder blocks in a complete graph with learned residual connections and cycles through them several times, lowering validation loss at matched parameters and tokens so that a 180M model falls below a 1.11B sequential baseline.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.23876"
+    }
+  },
+  {
     "id": "2612.23492",
     "title": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
     "authors": [
@@ -123,6 +212,52 @@
     "note": "C-Looped-DiTs: compresses image tokens with an entropy-based region grouping before the loop and decompresses after it, cutting sampling compute by 40% at comparable GenEval and DPG scores.",
     "links": {
       "arxiv": "https://arxiv.org/abs/2612.23492"
+    }
+  },
+  {
+    "id": "2612.22671",
+    "title": "DeltaLoop: Controlling Residual Writes in Looped Transformers",
+    "authors": [
+      "Yunkai Chai",
+      "Jiasong Han",
+      "Tong Zhu",
+      "Dehong Zheng",
+      "Xuyang Hu",
+      "Zhe Xu",
+      "Zefeng He",
+      "Xiaoyang Chen",
+      "Xinyu Zhang",
+      "Yafu Li",
+      "Yun Luo",
+      "Yu Cheng"
+    ],
+    "date": "2026-12-14",
+    "venue": null,
+    "category": "param",
+    "tags": [
+      "Param sharing"
+    ],
+    "note": "Normalizes the attention context, erases overlap with the previous pass and gates each write in a looped transformer with depth routing, adding under 0.1% parameters and matching a standard looped model that uses 1.5x the compute in IsoFLOP experiments.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.22671"
+    }
+  },
+  {
+    "id": "2612.21644",
+    "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
+    "authors": [
+      "Yulin Li"
+    ],
+    "date": "2026-12-14",
+    "category": "scaling",
+    "tags": [
+      "Survey",
+      "Test-time scaling"
+    ],
+    "note": "Survey of looped transformers from parameter sharing to inference-time scaling across language, vision, multimodal and embodied settings.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.21644",
+      "github": "https://github.com/Mrkkew/Awesome-Loop-Transformers"
     }
   },
   {
@@ -191,6 +326,27 @@
     "links": {
       "arxiv": "https://arxiv.org/abs/2612.20448",
       "github": "https://github.com/wandb/looped_language_models"
+    }
+  },
+  {
+    "id": "2612.19754",
+    "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+    "authors": [
+      "Fanzhe Wei",
+      "Tong Li",
+      "Xing Fang",
+      "Chenyu Wang"
+    ],
+    "date": "2026-12-12",
+    "category": "decoding",
+    "tags": [
+      "Speculative decoding",
+      "Serving",
+      "MoE"
+    ],
+    "note": "Step-level and teacher-forced gains of self-speculative decoding and zero-writeback recurrence largely fail to carry over to free-running serving of a 35B hybrid MoE.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.19754"
     }
   },
   {
@@ -7432,66 +7588,6 @@
       "arxiv": "https://arxiv.org/abs/1807.03819",
       "openreview": "https://openreview.net/forum?id=HyzdRiR9Y7",
       "github": "https://github.com/tensorflow/tensor2tensor"
-    }
-  },
-  {
-    "id": "2612.19754",
-    "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
-    "authors": [
-      "Fanzhe Wei",
-      "Tong Li",
-      "Xing Fang",
-      "Chenyu Wang"
-    ],
-    "date": "2026-12-12",
-    "category": "decoding",
-    "tags": [
-      "Speculative decoding",
-      "Serving",
-      "MoE"
-    ],
-    "note": "Step-level and teacher-forced gains of self-speculative decoding and zero-writeback recurrence largely fail to carry over to free-running serving of a 35B hybrid MoE.",
-    "links": {
-      "arxiv": "https://arxiv.org/abs/2612.19754"
-    }
-  },
-  {
-    "id": "2612.25599",
-    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-    "authors": [
-      "Siqi Zhu",
-      "Zhanyang Jin",
-      "Suozhi Huang",
-      "Jiaxuan You"
-    ],
-    "date": "2026-12-15",
-    "category": "scaling",
-    "tags": [
-      "Analysis",
-      "Cost analysis",
-      "Speculative decoding"
-    ],
-    "note": "Later loops mostly refine an existing prediction; longer chains of thought beat extra loops at matched compute, while early-loop speculative decoding and cross-loop KV sharing cut latency and memory.",
-    "links": {
-      "arxiv": "https://arxiv.org/abs/2612.25599"
-    }
-  },
-  {
-    "id": "2612.21644",
-    "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
-    "authors": [
-      "Yulin Li"
-    ],
-    "date": "2026-12-14",
-    "category": "scaling",
-    "tags": [
-      "Survey",
-      "Test-time scaling"
-    ],
-    "note": "Survey of looped transformers from parameter sharing to inference-time scaling across language, vision, multimodal and embodied settings.",
-    "links": {
-      "arxiv": "https://arxiv.org/abs/2612.21644",
-      "github": "https://github.com/Mrkkew/Awesome-Loop-Transformers"
     }
   }
 ]

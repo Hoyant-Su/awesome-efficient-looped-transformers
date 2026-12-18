@@ -28,13 +28,13 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 ## Browse by topic
 
 <!-- BEGIN:papers -->
-**326 papers** · 140 with public code · latest entry 2026-12-16
+**330 papers** · 140 with public code · latest entry 2026-12-17
 
 | Topic | Papers | What it covers |
 |:--|--:|:--|
 | [Foundations and Backbone Models](#foundations-and-backbone-models) | 14 | The looped models and halting mechanisms that the efficiency work below builds on or accelerates. |
 | [Scaling Laws and Cost Analysis](#scaling-laws-and-cost-analysis) | 22 | What a loop costs and what it buys: iso-parameter, iso-depth and iso-FLOP comparisons, scaling laws, and negative results. |
-| [Parameter-Efficient Looped Architectures](#parameter-efficient-looped-architectures) | 45 | Architectures that trade unique parameters for reused computation, including looped MoE and partial or relaxed sharing. |
+| [Parameter-Efficient Looped Architectures](#parameter-efficient-looped-architectures) | 47 | Architectures that trade unique parameters for reused computation, including looped MoE and partial or relaxed sharing. |
 | [Retrofitting and Compressing Pretrained Models](#retrofitting-and-compressing-pretrained-models) | 25 | Turning a pretrained untied model into a looped one, to shrink it or to give it adjustable depth. |
 | [Efficient Training](#efficient-training) | 21 | Cheaper gradients, shorter schedules and training systems for looped and implicit models. |
 | [Adaptive Depth and Early Exit](#adaptive-depth-and-early-exit) | 41 | Spending fewer loops on easy inputs or tokens: halting, exit gates, token-level routing and elastic depth. |
@@ -42,7 +42,7 @@ A reading list on making looped Transformers cheap to train, store and run. A lo
 | [KV Cache and Memory](#kv-cache-and-memory) | 26 | Stopping the KV cache from growing with the loop count: sharing, compressing or quantizing per-loop keys and values. |
 | [Quantization, Pruning and Edge Deployment](#quantization-pruning-and-edge-deployment) | 19 | Compressing a model whose errors feed back into itself, and running looped models on phones and NPUs. |
 | [Serving Systems](#serving-systems) | 5 | Batching, scheduling and measuring looped models in a serving engine. |
-| [Beyond Language: Vision, Diffusion, Speech and Embodied](#beyond-language-vision-diffusion-speech-and-embodied) | 83 | Efficiency-motivated looped models outside text. |
+| [Beyond Language: Vision, Diffusion, Speech and Embodied](#beyond-language-vision-diffusion-speech-and-embodied) | 85 | Efficiency-motivated looped models outside text. |
 
 ## 🔥 Must-Read
 
@@ -149,6 +149,10 @@ Architectures that trade unique parameters for reused computation, including loo
 - HelixLoop: Scaling Looped Transformers with Loop Transition Blocks [[arXiv 2026.12.15](https://arxiv.org/abs/2612.24497)]
 
 - Orthogonal Looped Transformer [[arXiv 2026.12.15](https://arxiv.org/abs/2612.24410)]
+
+- Graph-Looped Transformer [[arXiv 2026.12.15](https://arxiv.org/abs/2612.23876)]
+
+- DeltaLoop: Controlling Residual Writes in Looped Transformers [[arXiv 2026.12.14](https://arxiv.org/abs/2612.22671)]
 
 - Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers [[arXiv 2026.12.04](https://arxiv.org/abs/2612.07682)]
 
@@ -591,6 +595,10 @@ Batching, scheduling and measuring looped models in a serving engine.
 ## Beyond Language: Vision, Diffusion, Speech and Embodied
 
 Efficiency-motivated looped models outside text.
+
+- OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers [[arXiv 2026.12.17](https://arxiv.org/abs/2612.28420)]
+
+- GenLoop: Adaptive Looped Diffusion Transformer for Video Generation [[arXiv 2026.12.17](https://arxiv.org/abs/2612.28061)]
 
 - Don't Restart the Loop: Carrying State in Looped Diffusion Language Models [[arXiv 2026.12.15](https://arxiv.org/abs/2612.24815)]
 
