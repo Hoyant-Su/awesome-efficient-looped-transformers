@@ -771,6 +771,7 @@ Efficiency-motivated looped models outside text.
 
 - [Loop-Model FLOPs and Memory in an Ablation Chain](https://huskydoge.github.io/husky-blog/posts/recursive_models/loop-cost/) · a worked cost model for looped language models.
 - [Awesome-Loop-Models](https://github.com/huskydoge/Awesome-Loop-Models) · catalog of all loop-model research.
+- [A Survey of Looped Transformers](https://github.com/Hoyant-Su/Looped-Transformers) · 250-page survey reviewing 670 works with 166 open-source repos and 77 Hugging Face checkpoints ([Preprint](https://doi.org/10.6084/m9.figshare.35397742)).
 
 ## Contributing
 
